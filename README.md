@@ -20,7 +20,8 @@ QoL and bugfix pack for SnowRunner: 23 small mods. Each can be switched off by i
 
 **While driving**
 - **Compass:** beside the fuel panel or anywhere on the screen, turned by the camera or the truck.
-- **V menu keys:** direct keys for the V menu's actions. Each works only when the menu would offer it.
+- **V menu keys:** direct keys for the V menu's actions, and for getting in and out of the crane. Each works only when the menu would offer
+  it.
 - **Winch let out:** let the winch's rope out slowly, to lower a truck down a steep hill under control.
 - **Save now:** a key that saves the game on the spot.
 - **Damage popups:** the damage number is coloured by how big it is, and 1 to 2 point hits don't show.
@@ -82,11 +83,15 @@ All of them can be changed in the MODS screen. Controller buttons (Xbox names) a
 | Unload cargo on and off | O | none |
 | Repair | K | D-pad right + X |
 | Refuel | N | D-pad right + B |
+| Crane on or off | = | D-pad right + LB |
+| Restore the crane | End | D-pad right + left stick press |
 | Recover | ] | none |
 | Change truck | ` | none |
 | Suspension mode | ; | none |
 | Strap or unstrap trucks on a carrier | ' | none |
 | Flare beacon on or off | [ | none |
+
+On a controller, the crane uses every button, so leave it with B. Restoring it works while driving.
 
 In the shops on a controller, the left stick opens the search. In the trailer shop, the right stick opens the filters.
 

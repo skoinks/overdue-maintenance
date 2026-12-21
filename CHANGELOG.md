@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8
+
+- V menu keys: a key that goes straight into the crane and back out, and one that restores the crane.
+
 ## 1.7.1
 
 - New name: Overdue Maintenance. It was SnowRunner QoL mods. The files and your settings carry over.
