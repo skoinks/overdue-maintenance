@@ -34,7 +34,8 @@ QoL and bugfix pack for SnowRunner: 23 small mods. Each can be switched off by i
 - **Excluded addons fix:** the game no longer offers trailers and addons that its designers ruled out for a truck.
 - **Fair damage:** wheel hits scale with mass and impact, and roots stop counting as boulders.
 - **JAT tyres at rank 7:** in place of open from the start.
-- **Hard mode trailer fuel:** on hard mode, a fuel trailer you deliver for a job must be at least 80% full. The game asks for 10%.
+- **Hard mode trailer fuel:** on hard mode, a fuel trailer you deliver for a job must be at least 80% full. Originally the game asks
+  for 10%.
 - **Logging guide:** a codex page on logs and log loads, under cargo operations.
 
 ## Requirements
