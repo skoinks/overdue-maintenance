@@ -2,12 +2,9 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 23 small mods for things the game should have had by now. Each one can be switched off by
-itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 23 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
-It was called SnowRunner QoL mods up to version 1.7.
-
-## What's in it
+## Mods in the pack
 
 **On the map**
 - **Recover all:** a button that recovers every truck on the map to the garage for their recovery costs, after asking.
@@ -33,39 +30,35 @@ It was called SnowRunner QoL mods up to version 1.7.
 - **Shop search:** a search box in the truck shop, the trailer shop and truck storage.
 - **Saddle swap:** swaps the truck's saddle when a trailer needs a different one. Saddles are free.
 
-**Fixes and rules**
+**Fixes and balance**
 - **Excluded addons fix:** the game no longer offers trailers and addons that its designers ruled out for a truck.
 - **Fair damage:** wheel hits scale with mass and impact, and roots stop counting as boulders.
 - **JAT tyres at rank 7:** in place of open from the start.
 - **Hard mode trailer fuel:** on hard mode, a fuel trailer you deliver for a job must be at least 80% full. The game asks for 10%.
 - **Logging guide:** a codex page on logs and log loads, under cargo operations.
 
-## What you need
+## Requirements
 
-- SnowRunner on PC. It's made for and tested on the Steam version.
-- **Ultimate ASI Loader**, 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`, next to `SnowRunner.exe`. Many mod setups already
-  have it. If yours doesn't, get it from https://github.com/ThirteenAG/Ultimate-ASI-Loader
+- SnowRunner on PC. Tested on the Steam version.
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
-Sideloader, the mod loader, is already in the zip.
+Sideloader, the mod loader, is included.
 
 ## Install
 
 1. Close the game.
-2. Download the newest zip from the Releases page, on the right.
-3. Copy the `scripts` folder from the zip into `SnowRunner\Sources\Bin`. You should have `Sources\Bin\scripts\srloader.asi` and a
-   `Sources\Bin\scripts\srmods` folder next to it.
-4. Start the game. The main menu has a **MODS** entry, where each mod can be switched off and its keys changed.
+2. Download the zip from Releases.
+3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
+4. Start the game. **MODS** in the main menu has a switch and the keys for each mod.
 
-To update, copy the new `scripts` folder over the old one. This works over the old SnowRunner QoL mods too. Your settings, truck
-names and notes are kept.
+To update, copy the new `scripts` folder over the old one, also over SnowRunner QoL mods (the old name). Your settings, truck names and
+notes are kept.
 
-To remove it, delete `scripts\srloader.asi` and the `scripts\srmods` folder. If you have other mods for Sideloader, switch these off
-in the MODS screen instead.
+To uninstall, delete `scripts\srloader.asi` and `scripts\srmods`. If you use other Sideloader mods, switch these off in MODS instead.
 
 ## Keys
 
-All of them can be changed in the MODS screen, for the keyboard and for a controller. The controller buttons are pressed together:
-hold the first and press the second. Names are for an Xbox controller.
+All of them can be changed in the MODS screen. Controller buttons (Xbox names) are pressed together: hold the first, press the second.
 
 **On the map**
 
@@ -94,28 +87,20 @@ hold the first and press the second. Names are for an Xbox controller.
 | Strap or unstrap trucks on a carrier | ' | none |
 | Flare beacon on or off | [ | none |
 
-In the shops, press the left stick to search. In the trailer shop, press the right stick for the filters: D-pad to move, A to tick,
-B to leave.
+In the shops on a controller, the left stick opens the search. In the trailer shop, the right stick opens the filters.
 
-For typing, a controller gets letters to pick from: A types, X deletes, Y is a space, LB is a capital, Menu is done and B cancels.
+## Problems
 
-## If something's wrong
+- **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
+  `Sources\Bin\scripts`.
+- **A mod is missing:** the message at startup says why. After a game update, some may need an update too.
 
-- **No MODS entry in the menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in `Sources\Bin\scripts`.
-- **A mod is missing:** the message at startup says why. The rest still load.
-- **After a game update:** a mod may switch itself off until it's updated.
+Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log`.
 
-The log is `Documents\My Games\SnowRunner\srloader.log`. Please attach it when you report a problem in Issues.
+## Terms
 
-## More mods
+Free to use. Please don't reupload or modify it. The source code is not included.
 
-- **Gearbox Overhaul**, real gear shifters: https://github.com/skoinks/gearbox-overhaul
-- **Sideloader**, the mod loader by itself: https://github.com/skoinks/sideloader
+See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul) and [Sideloader](https://github.com/skoinks/sideloader).
 
-## Source and terms
-
-This repo has the downloads and the bug reports, not the source code.
-
-Overdue Maintenance is free to use. Please don't reupload or modify it. Link here instead.
-
-It's a fan project. It isn't made or endorsed by Saber Interactive or Focus Entertainment.
+Not affiliated with Saber Interactive or Focus Entertainment.
