@@ -1,0 +1,35 @@
+# Changelog
+
+## 1.7.1
+
+- New name: Overdue Maintenance. It was SnowRunner QoL mods. The files and your settings carry over.
+
+## 1.6
+
+- Truck storage has a search box.
+- The map's truck list has trucks first, then trailers.
+- Fixed: the V menu keys left the functions menu on screen.
+- Fixed: two compasses after the pause menu.
+- Fixed: Winch let out worked in crane mode.
+
+## 1.4
+
+- Fixed: with some modded `initial.pak` files every mod with keys was switched off.
+- If you've edited a file in `initial.pak` that a mod also replaces, yours is kept and the rest of the mod still loads.
+
+## 1.3
+
+- Fixed: mods with keys were switched off if you had given Reverse gear its own key in `keymap_mr.sso`.
+- `srloader.log` says which release is installed.
+
+## 1.2
+
+- The compass can go anywhere on the screen, and can turn with the truck in place of the camera.
+
+## 1.1
+
+- Controller support for the buttons, keys, search boxes and typing.
+- The MODS screen shows each key's controller buttons, and you can change either.
+- Recover all has a key.
+- Two mods on the same key are marked in the MODS screen.
+- A key can be left unset.
