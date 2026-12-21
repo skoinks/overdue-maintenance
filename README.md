@@ -101,6 +101,7 @@ Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log
 
 Free to use. Please don't reupload or modify it. The source code is not included.
 
-See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul) and [Sideloader](https://github.com/skoinks/sideloader).
+See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul), [Tank Tracks](https://github.com/skoinks/tank-tracks) and
+[Sideloader](https://github.com/skoinks/sideloader).
 
 Not affiliated with Saber Interactive or Focus Entertainment.
