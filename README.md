@@ -51,7 +51,7 @@ Sideloader, the mod loader, is included.
 1. Close the game.
 2. Download the zip from Releases.
 3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
-4. Start the game. **MODS** in the main menu has a switch and the keys for each mod.
+4. Start the game. **MODS** in the main menu has a switch and the keys for each mod. While you play, they're in Settings > MODS.
 
 To update, copy the new `scripts` folder over the old one, also over SnowRunner QoL mods (the old name). Your settings, truck names and
 notes are kept.
@@ -60,7 +60,7 @@ To uninstall, delete `scripts\srloader.asi` and `scripts\srmods`. If you use oth
 
 ## Keys
 
-All of them can be changed in the MODS screen. Controller buttons (Xbox names) are pressed together: hold the first, press the second.
+All of them can be changed in MODS, in the main menu or the in-game Settings. Controller buttons (Xbox names) are pressed together: hold the first, press the second.
 
 **On the map**
 

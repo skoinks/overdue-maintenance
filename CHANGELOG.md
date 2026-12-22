@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10
+
+- A MODS tab in the in-game Settings: change options and keys while you play. MODS in the main menu is still there.
+- Moving the compass takes effect right away.
+- Photo mode's Wider zoom and the Logging guide's switch need a restart, so they're only in the main menu.
+
 ## 1.8
 
 - V menu keys: a key that goes straight into the crane and back out, and one that restores the crane.
