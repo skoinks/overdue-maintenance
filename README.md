@@ -2,7 +2,7 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 23 small mods. Each can be switched off by itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 24 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
 
@@ -20,6 +20,8 @@ QoL and bugfix pack for SnowRunner: 23 small mods. Each can be switched off by i
 
 **While driving**
 - **Compass:** beside the fuel panel or anywhere on the screen, turned by the camera or the truck.
+- **Inclinometer:** two dials beside the compass or anywhere on the screen, with how steeply the truck points up or down and how far it
+  leans, in degrees. The number is yellow from 30, orange from 35 and red from 40.
 - **V menu keys:** direct keys for the V menu's actions, and for getting in and out of the crane. Each works only when the menu would offer
   it.
 - **Winch let out:** let the winch's rope out slowly, to lower a truck down a steep hill under control.
@@ -51,7 +53,8 @@ Sideloader, the mod loader, is included.
 1. Close the game.
 2. Download the zip from Releases.
 3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
-4. Start the game. **MODS** in the main menu has a switch and the keys for each mod. While you play, they're in Settings > MODS.
+4. Start the game. **MODS** in the main menu has a switch and the keys for each mod. While you play, they're in Settings > MODS. The two
+   options that need a restart are greyed out there.
 
 To update, copy the new `scripts` folder over the old one, also over SnowRunner QoL mods (the old name). Your settings, truck names and
 notes are kept.

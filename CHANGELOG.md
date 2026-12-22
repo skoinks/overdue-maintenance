@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.11
+
+- Inclinometer: two dials beside the compass that show how steeply the truck points up or down and how far it leans. It can go anywhere on
+  the screen, or show only one of the two.
+- The MODS tab in the in-game Settings also lists the options that need a restart, greyed out. Change them in the main menu.
+
 ## 1.10
 
 - A MODS tab in the in-game Settings: change options and keys while you play. MODS in the main menu is still there.
