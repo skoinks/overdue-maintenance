@@ -2,6 +2,7 @@
 
 ## 1.14
 
+- Fixed: the mods didn't load ("the game's way of opening files wasn't found") with a second ASI loader or another plugin that opens files.
 - Hide winch circle: hides the green circle on the ground that shows the winch's reach. The reach and the winch points stay. Off by default.
 - No visual damage: new hits leave no dents, scrapes or broken lights. Trucks still take damage. Off by default.
 
