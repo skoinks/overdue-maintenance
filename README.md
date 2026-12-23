@@ -2,7 +2,7 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 24 small mods. Each can be switched off by itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 25 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
 
@@ -31,6 +31,7 @@ QoL and bugfix pack for SnowRunner: 24 small mods. Each can be switched off by i
 - **V menu keys:** direct keys for the V menu's actions, and for getting in and out of the crane. Each works only when the menu would offer
   it.
 - **Winch let out:** let the winch's rope out slowly, to lower a truck down a steep hill under control.
+- **Hide winch circle:** hides the green circle on the ground that shows the winch's reach. Off by default.
 - **Save now:** a key that saves the game on the spot.
 - **Damage popups:** the damage number is coloured by how big it is, and 1 to 2 point hits don't show.
 - **Photo mode keeps its settings:** and has a wider zoom. Its reset button restores the game's.

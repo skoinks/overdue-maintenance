@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.14
+
+- Hide winch circle: hides the green circle on the ground that shows the winch's reach. The reach and the winch points stay. Off by default.
+
 ## 1.11
 
 - Inclinometer: two dials beside the compass that show how steeply the truck points up or down and how far it leans. It can go anywhere on
