@@ -71,7 +71,7 @@ Sideloader, the mod loader, is included.
 To update, copy the new `scripts` folder over the old one, also over SnowRunner QoL mods (the old name). Your settings, truck names and
 notes are kept.
 
-To uninstall, delete `scripts\srloader.asi` and `scripts\srmods`. If you use other Sideloader mods, switch these off in MODS instead.
+To uninstall, delete `scripts\srloader.asi`, `scripts\sr_winch_circle.asi` and `scripts\srmods`. If you use other Sideloader mods, switch these off in MODS instead.
 
 ## Keys
 
