@@ -2,7 +2,7 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 25 small mods. Each can be switched off by itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 26 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
 
@@ -46,6 +46,8 @@ QoL and bugfix pack for SnowRunner: 25 small mods. Each can be switched off by i
 **Fixes and balance**
 - **Excluded addons fix:** the game no longer offers trailers and addons that its designers ruled out for a truck.
 - **Fair damage:** wheel hits scale with mass and impact, and roots stop counting as boulders.
+- **No visual damage:** hits leave no dents, scrapes or broken lights. Trucks still take damage. Marks a truck already has stay until it's
+  repaired in the garage. Off by default.
 - **JAT tyres at rank 7:** in place of open from the start.
 - **Hard mode trailer fuel:** on hard mode, a fuel trailer you deliver for a job must be at least 80% full. Originally the game asks
   for 10%.

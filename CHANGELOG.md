@@ -3,6 +3,7 @@
 ## 1.14
 
 - Hide winch circle: hides the green circle on the ground that shows the winch's reach. The reach and the winch points stay. Off by default.
+- No visual damage: new hits leave no dents, scrapes or broken lights. Trucks still take damage. Off by default.
 
 ## 1.11
 
