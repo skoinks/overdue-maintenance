@@ -7,6 +7,9 @@ QoL and bugfix pack for SnowRunner: 24 small mods. Each can be switched off by i
 ## Mods in the pack
 
 **On the map**
+
+![Truck names and the sorted map list, recover all, a map note and the garage button](images/map.png)
+
 - **Recover all:** a button that recovers every truck on the map to the garage for their recovery costs, after asking.
 - **Garage button:** go into the garage from the map. The same key while driving opens this map's garage without moving the truck.
 - **Truck names:** name a truck. The name shows on the map, the HUD, in the garage and in storage.
@@ -19,6 +22,9 @@ QoL and bugfix pack for SnowRunner: 24 small mods. Each can be switched off by i
 - **Map rotation:** turning the map with the right mouse button is much less sensitive.
 
 **While driving**
+
+![The compass and inclinometer, a damage popup and letting the winch out](images/driving.png)
+
 - **Compass:** beside the fuel panel or anywhere on the screen, turned by the camera or the truck.
 - **Inclinometer:** two dials beside the compass or anywhere on the screen, with how steeply the truck points up or down and how far it
   leans, in degrees. The number is yellow from 30, orange from 35 and red from 40.
@@ -30,7 +36,10 @@ QoL and bugfix pack for SnowRunner: 24 small mods. Each can be switched off by i
 - **Photo mode keeps its settings:** and has a wider zoom. Its reset button restores the game's.
 
 **Garage and shops**
-- **Shop search:** a search box in the truck shop, the trailer shop and truck storage.
+
+![Search in the truck and trailer shops, and the trailer filters](images/shops.png)
+
+- **Shop search:** a search box in the truck shop, the trailer shop and truck storage. The trailer shop also has filters.
 - **Saddle swap:** swaps the truck's saddle when a trailer needs a different one. Saddles are free.
 
 **Fixes and balance**
