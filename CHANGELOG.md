@@ -4,6 +4,7 @@
 
 - Fixed: with another plugin that gives the game its own `initial.pak`, such as Every Log Counts, that plugin's changes were lost, and a save
   that needs them could crash. The mods now go on top of them.
+- Fixed: Truck contents was cut off after one line. Each cargo now has a line of its own under the truck's name.
 
 ## 1.14
 
