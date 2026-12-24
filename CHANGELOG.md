@@ -4,7 +4,7 @@
 
 - Truck names: Show only the name. A truck you've named shows its name without the model. Off by default.
 - Compass and Inclinometer: a size option for each, from 100% to 200%.
-- In MODS, a key can have any controller button, or any two pressed together, B, X, View and the triggers too. The message that the game
+- In MODS, a key can have almost any controller button, or two pressed together, B, X, View and the triggers too. The message that the game
   uses a button is gone. On a key's row, hold left for the original button or right for none.
 - V menu keys: the Repair key also works when the truck has no repair parts on it but the V menu offers a repair, as other mods can. Not
   tested with Shared Repair yet.
