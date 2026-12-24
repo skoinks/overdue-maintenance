@@ -12,7 +12,8 @@ QoL and bugfix pack for SnowRunner: 27 small mods. Each can be switched off by i
 
 - **Recover all:** a button that recovers every truck on the map to the garage for their recovery costs, after asking.
 - **Garage button:** go into the garage from the map. The same key while driving opens this map's garage without moving the truck.
-- **Truck names:** name a truck. The name shows on the map, the HUD, in the garage and in storage.
+- **Truck names:** name a truck. The name shows on the map, the HUD, in the garage and in storage, beside the model or in
+  place of it.
 - **Map notes:** leave a note on a spot. Notes stay in their own file and never touch the save.
 - **Task briefs:** lists tasks you haven't activated yet, so you can read them first.
 - **Better mission info:** contracts and tasks show each cargo's slots and mass, and the pickup places you've found.
@@ -25,9 +26,9 @@ QoL and bugfix pack for SnowRunner: 27 small mods. Each can be switched off by i
 
 ![The compass and inclinometer, a damage popup and letting the winch out](images/driving.png)
 
-- **Compass:** beside the fuel panel or anywhere on the screen, turned by the camera or the truck.
+- **Compass:** beside the fuel panel or anywhere on the screen, turned by the camera or the truck. Its size goes up to 200%.
 - **Inclinometer:** two dials beside the compass or anywhere on the screen, with how steeply the truck points up or down and how far it
-  leans, in degrees. The number is yellow from 30, orange from 35 and red from 40.
+  leans, in degrees. The number is yellow from 30, orange from 35 and red from 40. Its size goes up to 200%.
 - **V menu keys:** direct keys for the V menu's actions, and for getting in and out of the crane. Each works only when the menu would offer
   it.
 - **Winch let out:** let the winch's rope out slowly, to lower a truck down a steep hill under control.
@@ -84,6 +85,10 @@ To uninstall, delete `scripts\srloader.asi`, `scripts\sr_winch_circle.asi` and `
 ## Keys
 
 All of them can be changed in MODS, in the main menu or the in-game Settings. Controller buttons (Xbox names) are pressed together: hold the first, press the second.
+
+To change one, pick the key's row, go to its controller side with right, press A and then the new button. For two together, hold the first and
+press the second. A button on its own stops doing what the game uses it for while you drive. Hold left on the row for the original or right
+for none.
 
 **On the map**
 
