@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.16
+
+- Fixed: with another plugin that gives the game its own `initial.pak`, such as Every Log Counts, that plugin's changes were lost, and a save
+  that needs them could crash. The mods now go on top of them.
+
 ## 1.14
 
 - Fixed: the mods didn't load ("the game's way of opening files wasn't found") with a second ASI loader or another plugin that opens files.
