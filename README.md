@@ -2,7 +2,7 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 26 small mods. Each can be switched off by itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 27 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
 
@@ -35,6 +35,14 @@ QoL and bugfix pack for SnowRunner: 26 small mods. Each can be switched off by i
 - **Save now:** a key that saves the game on the spot.
 - **Damage popups:** the damage number is coloured by how big it is, and 1 to 2 point hits don't show.
 - **Photo mode keeps its settings:** and has a wider zoom. Its reset button restores the game's.
+
+**Controller**
+
+![The list of controls, with a preset based on one of the game's control schemes](images/controls.png)
+
+- **Controller buttons:** choose your own button for each driving, truck, winch, crane and addon control. It can be one button, or two
+  pressed together. Keep several sets as presets, each based on one of the game's control schemes. Off by default: turn on Custom buttons in
+  Settings > Controller, then open Change buttons. The map, garage, shops and photo mode keep the game's buttons.
 
 **Garage and shops**
 

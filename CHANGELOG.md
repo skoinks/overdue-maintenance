@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.17
+
+- Controller buttons: choose your own controller buttons, one or two pressed together, and keep them as presets. Each preset is based on one
+  of the game's control schemes. Off by default: turn on Custom buttons in Settings > Controller, then open Change buttons.
+
 ## 1.16
 
 - Fixed: with another plugin that gives the game its own `initial.pak`, such as Every Log Counts, that plugin's changes were lost, and a save
