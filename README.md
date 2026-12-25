@@ -2,7 +2,7 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 28 small mods. Each can be switched off by itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 29 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
 
@@ -56,6 +56,8 @@ QoL and bugfix pack for SnowRunner: 28 small mods. Each can be switched off by i
   anywhere (P). The trailer store puts the right one on by itself. Both have an option. Saddles are free.
 
 **Fixes and balance**
+- **Speedometer fix:** the needle in the cab shows the right speed. On 75 of the game's trucks it's wrong, by 20 km/h or more on half of them,
+  often because the dial is in mph. Works with Gearbox Overhaul. Takes a restart to change.
 - **Excluded addons fix:** the game no longer offers trailers and addons that its designers ruled out for a truck.
 - **Fair damage:** wheel hits scale with mass and impact, and roots stop counting as boulders.
 - **No visual damage:** hits leave no dents, scrapes or broken lights. Trucks still take damage. Marks a truck already has stay until it's
@@ -77,7 +79,7 @@ Sideloader, the mod loader, is included.
 1. Close the game.
 2. Download the zip from Releases.
 3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
-4. Start the game. **MODS** in the main menu has a switch and the keys for each mod. While you play, they're in Settings > MODS. The two
+4. Start the game. **MODS** in the main menu has a switch and the keys for each mod. While you play, they're in Settings > MODS. The three
    options that need a restart are greyed out there.
 
 On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:

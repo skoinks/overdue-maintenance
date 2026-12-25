@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.20
+
+- New: Speedometer fix. The needle in the cab shows the right speed on 75 of the game's trucks that had it wrong. It can be switched off, from
+  the next start of the game.
+
 ## 1.19
 
 - New: Trucks through gates. When you take a gate or tunnel to another map, it asks to bring your other trucks parked beside it, with their
