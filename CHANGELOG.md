@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.19
+
+- New: Trucks through gates. When you take a gate or tunnel to another map, it asks to bring your other trucks parked beside it, with their
+  trailers and cargo.
+- Saddle swap: Change saddle in the V menu, next to Attach trailer, and a key for it (P). Each has an option, and so does the swap in the
+  trailer store.
+- Trailer store: the filters clear each time it opens, so the trailer you came with is selected to sell. Filtering or searching selects the
+  first trailer in the list.
+- The Repair key works with Shared Repair, also with parts on a truck nearby.
+- Recover all: no longer takes trucks from the garage's slots, and works with storage that only takes scouts.
+- The V menu, garage and saddle keys do nothing while a menu, the map or a cutscene is open.
+- A pair of controller buttons no longer blocks its second button in the crane.
+- Fixed: the mods didn't load with some versions of `initial.pak` rebuilt by other mods, with the message "not back to back with the entry
+  before it". Next Gen Graphics is likely one of them.
+- If one mod fails or two clash, the others keep working.
+- Truck names and notes can have <, > and &.
+- The README has the launch options for Linux and Steam Deck.
+
 ## 1.18
 
 - Truck names: Show only the name. A truck you've named shows its name without the model. Off by default.

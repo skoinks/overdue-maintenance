@@ -2,7 +2,7 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 27 small mods. Each can be switched off by itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 28 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
 
@@ -33,6 +33,8 @@ QoL and bugfix pack for SnowRunner: 27 small mods. Each can be switched off by i
   it.
 - **Winch let out:** let the winch's rope out slowly, to lower a truck down a steep hill under control.
 - **Hide winch circle:** hides the green circle on the ground that shows the winch's reach. Off by default.
+- **Trucks through gates:** when you take a gate or tunnel to another map, it asks to bring your other trucks parked within 25 m of it. Their
+  trailers and cargo come too. Winches between them come off. Single player only.
 - **Save now:** a key that saves the game on the spot.
 - **Damage popups:** the damage number is coloured by how big it is, and 1 to 2 point hits don't show.
 - **Photo mode keeps its settings:** and has a wider zoom. Its reset button restores the game's.
