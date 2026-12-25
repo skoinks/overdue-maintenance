@@ -50,7 +50,8 @@ QoL and bugfix pack for SnowRunner: 27 small mods. Each can be switched off by i
 ![Search in the truck and trailer shops, and the trailer filters](images/shops.png)
 
 - **Shop search:** a search box in the truck shop, the trailer shop and truck storage. The trailer shop also has filters.
-- **Saddle swap:** swaps the truck's saddle when a trailer needs a different one. Saddles are free.
+- **Saddle swap:** Change saddle, next to Attach trailer in the V menu, switches between the saddles that fit the truck. Its key works
+  anywhere (P). The trailer store puts the right one on by itself. Both have an option. Saddles are free.
 
 **Fixes and balance**
 - **Excluded addons fix:** the game no longer offers trailers and addons that its designers ruled out for a truck.
@@ -113,6 +114,7 @@ for none.
 | Let the winch out (hold) | T | D-pad right + Y |
 | Save the game | F5 | D-pad right + right stick press |
 | Attach or detach the trailer | Y | D-pad right + A |
+| Change the saddle | P | none |
 | Pack or unpack cargo | I | D-pad right + RB |
 | Unload cargo on and off | O | none |
 | Repair | K | D-pad right + X |
