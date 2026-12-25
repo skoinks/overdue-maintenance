@@ -89,6 +89,9 @@ WINEDLLOVERRIDES="dinput8=n,b" %command%
 To update, copy the new `scripts` folder over the old one, also over SnowRunner QoL mods (the old name). Your settings, truck names and
 notes are kept.
 
+`srloader.asi` is the same file in all my mods, so replace the one you have. The newest version is always on the
+[Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
+
 To uninstall, delete `scripts\srloader.asi`, `scripts\sr_winch_circle.asi` and `scripts\srmods`. If you use other Sideloader mods, switch these off in MODS instead.
 
 ## Keys
@@ -141,11 +144,15 @@ In the shops on a controller, the left stick opens the search. In the trailer sh
 
 Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log`.
 
+## My other mods
+
+- [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
+- [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
+- [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
+- [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
+
 ## Terms
 
 Free to use. Please don't reupload or modify it. The source code is not included.
-
-See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul), [Walk Around](https://github.com/skoinks/walk-around),
-[Tank Tracks](https://github.com/skoinks/tank-tracks) and [Sideloader](https://github.com/skoinks/sideloader).
 
 Not affiliated with Saber Interactive or Focus Entertainment.
