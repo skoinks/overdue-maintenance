@@ -77,6 +77,12 @@ Sideloader, the mod loader, is included.
 4. Start the game. **MODS** in the main menu has a switch and the keys for each mod. While you play, they're in Settings > MODS. The two
    options that need a restart are greyed out there.
 
+On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
+
+```
+WINEDLLOVERRIDES="dinput8=n,b" %command%
+```
+
 To update, copy the new `scripts` folder over the old one, also over SnowRunner QoL mods (the old name). Your settings, truck names and
 notes are kept.
 
