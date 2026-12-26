@@ -150,6 +150,7 @@ Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log
 
 - [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
 - [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
+- [Exterior Gauges](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
 
