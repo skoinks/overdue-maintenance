@@ -1,0 +1,1486 @@
+French. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Modifiable uniquement dans le menu principal, sous MODS.
+
+[core 2]
+Press a key
+Pressez une touche
+
+[core 3]
+or
+ou
+
+[core 4]
+D-pad up
+flèche haut
+
+[core 5]
+D-pad down
+flèche bas
+
+[core 6]
+D-pad left
+flèche gauche
+
+[core 7]
+D-pad right
+flèche droite
+
+[core 8]
+left stick
+stick gauche
+
+[core 9]
+right stick
+stick droit
+
+[core 10]
+Cross
+Croix
+
+[core 11]
+Circle
+Rond
+
+[core 12]
+Square
+Carré
+
+[core 13]
+Triangle
+Triangle
+
+[core 14]
+The same key is also {1}.
+La même touche sert aussi à : {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Gauche et droite choisissent le clavier ou la manette. Appuyez ensuite pour modifier.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Clavier : appuyez sur la nouvelle touche. Esc garde l'ancienne. Delete remet celle d'origine. Backspace n'en laisse aucune.
+
+[core 17]
+To change the controller button
+Pour changer le bouton de la manette,
+
+[core 18]
+Press a button
+Pressez un bouton
+
+[core 19]
+Keyboard
+Clavier
+
+[core 20]
+Controller
+Manette
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Aucun mod installé. Placez des fichiers .srmod dans le dossier scripts/srmods et redémarrez le jeu.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+appuyez sur le nouveau. Pour en combiner deux, maintenez le premier et appuyez sur le second. Attendez pour garder l'ancien. Sur cette ligne, maintenez gauche pour celui d'origine ou droite pour aucun.
+
+[core 23]
+The same controller button is also {1}.
+Le même bouton de manette sert aussi à : {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Il ne sert qu'hors du camion : ce peut donc être un bouton qui fait autre chose quand vous conduisez.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Un bouton seul perd sa fonction du jeu pendant que vous conduisez.
+
+[core 26]
+Can't use {1}
+{1} inutilisable
+
+[core 27]
+{1} had an error and is off until you load again
+{1} : erreur, désactivé jusqu'au prochain chargement
+
+[core 28]
+type
+écrire
+
+[core 29]
+delete
+effacer
+
+[core 30]
+space
+espace
+
+[core 31]
+capital
+majuscule
+
+[core 32]
+done
+terminé
+
+[core 33]
+cancel
+annuler
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Sans effet quand « Compatibilité Next Gen Gameplay » est activé.
+
+[core 36]
+Needs Clutch on.
+« Embrayage » doit être activé.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+« Embrayage » ou « Compatibilité Next Gen Gameplay » doit être activé.
+
+[core 38]
+Needs Stall in high gears on.
+« Calage sur rapports longs » doit être activé.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Quand « Embrayage » est désactivé, les pédales démarrent toujours le moteur.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Quand « Compatibilité Next Gen Gameplay » est activé, les pédales démarrent toujours le moteur.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Sans effet avec la grille de vitesses « Automatique ».
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Avec la grille de vitesses « Automatique » et « Compatibilité Next Gen Gameplay », les pédales démarrent toujours le moteur.
+
+[core 43]
+Needs Money shift damage on.
+« Dégâts de surrégime » doit être activé.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Sans effet quand « Maintenir frein pour reculer » est activé.
+
+[compass 1]
+Compass
+Boussole
+
+[compass 2]
+Shows a compass beside the fuel panel or anywhere on the screen.
+Affiche une boussole à côté du panneau de carburant ou n'importe où à l'écran.
+
+[compass 3]
+Camera
+Caméra
+
+[compass 4]
+Truck
+Camion
+
+[compass 5]
+Compass turns with
+La boussole suit
+
+[compass 6]
+Camera: north as seen from the camera like the map's compass. Truck: north as seen from the front of the truck.
+Caméra : le nord vu depuis la caméra, comme la boussole de la carte. Camion : le nord vu depuis l'avant du camion.
+
+[compass 7]
+Compass size
+Taille boussole
+
+[compass 8]
+How big the compass is.
+La taille de la boussole.
+
+[compass 9]
+Default position
+Position par défaut
+
+[compass 10]
+Custom position
+Position perso
+
+[compass 11]
+Compass position
+Position de la boussole
+
+[compass 12]
+Default position is beside the fuel panel. Custom position is where Compass X and Compass Y say.
+« Position par défaut » est à côté du panneau de carburant. « Position perso » suit « Boussole X » et « Boussole Y ».
+
+[compass 13]
+Compass X
+Boussole X
+
+[compass 14]
+How far across the screen the compass is: 0 is the left edge and 100 is the right. For Custom position.
+Position horizontale de la boussole : 0 est le bord gauche de l'écran et 100 le bord droit. Pour « Position perso ».
+
+[compass 15]
+Compass Y
+Boussole Y
+
+[compass 16]
+How far down the screen the compass is: 0 is the top and 100 is the bottom. For Custom position.
+Position verticale de la boussole : 0 est le haut de l'écran et 100 le bas. Pour « Position perso ».
+
+[inclinometer 1]
+Inclinometer
+Inclinomètre
+
+[inclinometer 2]
+Shows how steeply the truck points up or down and how far it leans left or right in degrees.
+Affiche en degrés à quel point le camion pointe vers le haut ou le bas et penche à gauche ou à droite.
+
+[inclinometer 3]
+Pitch and roll
+Tangage et roulis
+
+[inclinometer 4]
+Pitch
+Tangage
+
+[inclinometer 5]
+Roll
+Roulis
+
+[inclinometer 6]
+Inclinometer shows
+L'inclinomètre affiche
+
+[inclinometer 7]
+Pitch: nose up or down. It's below 0 with the nose down. Roll: leaning left (L) or right (R). The number is yellow from 30 degrees and orange from 35 and red from 40.
+Tangage : nez vers le haut ou le bas. Il est inférieur à 0 quand le nez pointe vers le bas. Roulis : penché à gauche (L) ou à droite (R). Le nombre est jaune à partir de 30 degrés, orange à partir de 35 et rouge à partir de 40.
+
+[inclinometer 8]
+Inclinometer size
+Taille de l'inclinomètre
+
+[inclinometer 9]
+How big the inclinometer is.
+La taille de l'inclinomètre.
+
+[inclinometer 10]
+Default position
+Position par défaut
+
+[inclinometer 11]
+Custom position
+Position perso
+
+[inclinometer 12]
+Inclinometer position
+Position de l'inclinomètre
+
+[inclinometer 13]
+Default position is beside the fuel panel and the compass. Custom position is where Inclinometer X and Inclinometer Y say.
+« Position par défaut » est à côté du panneau de carburant et de la boussole. « Position perso » suit « Inclinomètre X » et « Inclinomètre Y ».
+
+[inclinometer 14]
+Inclinometer X
+Inclinomètre X
+
+[inclinometer 15]
+How far across the screen the inclinometer is: 0 is the left edge and 100 is the right. For Custom position.
+Position horizontale de l'inclinomètre : 0 est le bord gauche de l'écran et 100 le bord droit. Pour « Position perso ».
+
+[inclinometer 16]
+Inclinometer Y
+Inclinomètre Y
+
+[inclinometer 17]
+How far down the screen the inclinometer is: 0 is the top and 100 is the bottom. For Custom position.
+Position verticale de l'inclinomètre : 0 est le haut de l'écran et 100 le bas. Pour « Position perso ».
+
+[shop_search 1]
+Shop search
+Recherche magasin
+
+[shop_search 2]
+Adds a search box to the truck shop and the trailer shop and truck storage.
+Ajoute un champ de recherche au concessionnaire, au magasin de remorques et à l'entrepôt de camions.
+
+[shop_search 3]
+Clear all
+Tout effacer
+
+[shop_search 4]
+Right stick: filters
+Stick droit : filtres
+
+[shop_search 5]
+Left stick: search
+Stick gauche : recherche
+
+[shop_search 6]
+Search
+Recherche
+
+[shop_search 7]
+Connection
+Attache
+
+[shop_search 8]
+Saddle high
+Attelage haut
+
+[shop_search 9]
+Saddle low
+Attelage bas
+
+[shop_search 10]
+Motorized saddle
+Attelage motorisé
+
+[shop_search 11]
+Special saddle
+Attelage spécial
+
+[shop_search 12]
+Hitch
+Crochet
+
+[shop_search 13]
+Scout hitch
+Crochet éclaireur
+
+[shop_search 14]
+Log hitch
+Crochet à grumes
+
+[shop_search 15]
+Coupler
+Coupleur
+
+[shop_search 16]
+Carries
+Transporte
+
+[shop_search 17]
+Cargo
+Cargaison
+
+[shop_search 18]
+Fuel
+Carburant
+
+[shop_search 19]
+Water
+Eau
+
+[shop_search 20]
+Repair points
+Points de réparation
+
+[shop_search 21]
+Short logs
+Troncs courts
+
+[shop_search 22]
+Medium logs
+Troncs moyens
+
+[shop_search 23]
+Long logs
+Troncs longs
+
+[shop_search 24]
+Features
+Équipement
+
+[shop_search 25]
+Ramps
+Rampes
+
+[shop_search 26]
+Fits truck
+Compatible camion
+
+[recover_all 1]
+Recover all
+Tout récupérer
+
+[recover_all 2]
+Adds a button to the map that recovers every truck on the map to the garage for the sum of their recovery costs.
+Ajoute à la carte un bouton qui récupère au garage tous les camions de la carte, pour la somme de leurs frais de récupération.
+
+[recover_all 3]
+RECOVER ALL
+TOUT RÉCUPÉRER
+
+[recover_all 4]
+There are no trucks here that can be recovered.
+Aucun camion ne peut être récupéré ici.
+
+[recover_all 5]
+Recovering {1} trucks costs {2} and you have {3}.
+Camions à récupérer : {1}. Coût : {2}. Vous avez {3}.
+
+[recover_all 6]
+Recover 1 truck to the garage for {1}?
+Récupérer 1 camion au garage pour {1} ?
+
+[recover_all 7]
+Recover 1 truck to the garage for free?
+Récupérer 1 camion au garage gratuitement ?
+
+[recover_all 8]
+Recover {1} trucks to the garage for {2}?
+Récupérer {1} camions au garage pour {2} ?
+
+[recover_all 9]
+Recover {1} trucks to the garage for free?
+Récupérer {1} camions au garage gratuitement ?
+
+[recover_all 10]
+Their cargo will be lost and any trailers stay behind.
+Leur cargaison sera perdue et les remorques resteront sur place.
+
+[recover_all 11]
+The truck you're in stays here.
+Le camion où vous êtes reste ici.
+
+[recover_all 12]
+You'll go to the garage on another map.
+Vous irez au garage d'une autre carte.
+
+[recover_all 13]
+The truck storage only takes scouts in this mode so {1} will stay here.
+Dans ce mode, l'entrepôt de camions n'accepte que les éclaireurs. Resteront ici : {1}.
+
+[recover_all 14]
+The truck storage is short of room so {1} will stay here.
+L'entrepôt de camions manque de place. Resteront ici : {1}.
+
+[recover_all 15]
+Recover All
+Tout récupérer
+
+[recover_all 16]
+Recover all trucks (map)
+Récupérer tous les camions (carte)
+
+[map_rotation 1]
+Map rotation
+Rotation de la carte
+
+[map_rotation 2]
+Makes turning the map with the right mouse button much less sensitive.
+Rend la rotation de la carte au clic droit beaucoup moins sensible.
+
+[map_rotation 3]
+Very slow
+Très lente
+
+[map_rotation 4]
+Slow
+Lente
+
+[map_rotation 5]
+Medium
+Moyenne
+
+[map_rotation 6]
+Fast
+Rapide
+
+[map_rotation 7]
+Turning speed
+Vitesse de rotation
+
+[map_rotation 8]
+How far the map turns for the same mouse movement.
+De combien la carte tourne pour un même mouvement de souris.
+
+[garage_button 1]
+Garage button
+Bouton garage
+
+[garage_button 2]
+Adds a button and a J key to the map that go into the garage, and J while driving opens this map's garage without moving the truck.
+Ajoute à la carte un bouton et la touche J pour entrer dans le garage. En conduisant, J ouvre le garage de cette carte sans déplacer le camion.
+
+[garage_button 3]
+GARAGE
+GARAGE
+
+[garage_button 4]
+This map has no open garage to go into.
+Cette carte n'a pas de garage ouvert où entrer.
+
+[garage_button 5]
+This map has no open garage
+Cette carte n'a pas de garage ouvert
+
+[garage_button 6]
+Garage
+Garage
+
+[garage_button 7]
+Go to the garage (map)
+Aller au garage (carte)
+
+[garage_button 8]
+Go to the garage (driving)
+Aller au garage (conduite)
+
+[task_briefs 1]
+Task briefs
+Détails des tâches
+
+[task_briefs 2]
+Lists tasks you haven't activated yet on the map so you can read them before you activate them.
+Affiche sur la carte les tâches pas encore activées, pour les lire avant de les activer.
+
+[map_list 1]
+Map list order
+Ordre de la liste
+
+[map_list 2]
+Puts the garage at the top of the map's list. Then come the trucks by name and then the trailers by name.
+Place le garage en haut de la liste de la carte. Viennent ensuite les camions par nom, puis les remorques par nom.
+
+[truck_status 1]
+Truck status
+État des camions
+
+[truck_status 2]
+A damaged truck's condition shows as a percentage when you hover over it on the map.
+Affiche l'état d'un camion endommagé en pourcentage quand vous le survolez sur la carte.
+
+[truck_contents 1]
+Truck contents
+Contenu des camions
+
+[truck_contents 2]
+Adds what a truck and its trailer are carrying to its name when you hover over it on the map.
+Ajoute au nom d'un camion ce que lui et sa remorque transportent quand vous le survolez sur la carte.
+
+[truck_names 1]
+Truck names
+Noms des camions
+
+[truck_names 2]
+Press R on the map to name a truck: the one under the mouse, or the one you're in. The name shows on the map, the HUD, the garage and storage.
+Appuyez sur R sur la carte pour nommer un camion : celui sous la souris ou celui où vous êtes. Le nom apparaît sur la carte, le HUD, au garage et à l'entrepôt.
+
+[truck_names 3]
+Show only the name
+Afficher seulement le nom
+
+[truck_names 4]
+A truck with a name shows it instead of its model on the map and HUD and in the garage and storage. Off shows both.
+Un camion nommé affiche son nom au lieu de son modèle sur la carte et le HUD, au garage et à l'entrepôt. Désactivé : affiche les deux.
+
+[truck_names 5]
+TRUCK NAMES
+NOMS DES CAMIONS
+
+[truck_names 6]
+Hover over a truck on the map to name it, or get in one.
+Survolez un camion sur la carte pour le nommer, ou montez dans un camion.
+
+[truck_names 7]
+Name the {1}: empty removes it
+Nom pour {1} : vide l'efface
+
+[truck_names 8]
+Name the {1}: Enter saves, Esc cancels, empty removes it
+Nom pour {1} : Enter enregistre, Esc annule, vide l'efface
+
+[truck_names 9]
+Name truck
+Nommer le camion
+
+[truck_names 10]
+Name a truck (map)
+Nommer un camion (carte)
+
+[mission_info 1]
+Better mission info
+Infos de mission détaillées
+
+[mission_info 2]
+Contracts and tasks on the map show each cargo's slots and mass and the places you've found where it can be picked up.
+Les contrats et tâches de la carte indiquent les emplacements et la masse de chaque cargaison, et les lieux trouvés où la charger.
+
+[mission_info 3]
+Cargo slots and mass
+Emplacements et masse
+
+[mission_info 4]
+A line under each cargo with its slots and mass.
+Une ligne sous chaque cargaison avec ses emplacements et sa masse.
+
+[mission_info 5]
+Pickup places
+Lieux de chargement
+
+[mission_info 6]
+Lines under each cargo naming the places you've found where it can be picked up.
+Des lignes sous chaque cargaison avec les lieux que vous avez trouvés où la charger.
+
+[mission_info 7]
+Pick up at {1}
+À charger : {1}
+
+[mission_info 8]
+and {1} more places
+et autres lieux : {1}
+
+[mission_info 9]
+1 slot
+1 emplacement
+
+[mission_info 10]
+{1} slots
+{1} emplacements
+
+[mission_info 11]
+{1} - {2} kg each
+{1} - {2} kg pièce
+
+[saddle_swap 1]
+Saddle swap
+Échange d'attelage
+
+[saddle_swap 2]
+Changes the truck's saddle from the V menu or with a key. The trailer store can also put the right one on by itself. Free as saddles cost nothing.
+Change l'attelage du camion depuis le menu V ou avec une touche. Le magasin de remorques peut aussi monter le bon tout seul. Gratuit, car les attelages ne coûtent rien.
+
+[saddle_swap 3]
+Swap in the trailer store
+Au magasin de remorques
+
+[saddle_swap 4]
+The trailer store puts the right saddle on when you buy or attach a trailer that needs another one.
+Le magasin de remorques monte le bon attelage quand vous achetez ou attelez une remorque qui en demande un autre.
+
+[saddle_swap 5]
+Saddle quick swap
+Attelage rapide
+
+[saddle_swap 6]
+Adds Change saddle to the V menu next to Attach trailer. The Change the saddle key does the same anywhere. It goes round the saddles that fit the truck.
+Ajoute « Changer attelage » au menu V à côté d'« Atteler remorque ». La touche « Changer l'attelage » fait de même partout. Elle fait défiler les attelages compatibles avec le camion.
+
+[saddle_swap 7]
+CHANGE SADDLE: HIGH
+CHANGER ATTELAGE : HAUT
+
+[saddle_swap 8]
+CHANGE SADDLE: LOW
+CHANGER ATTELAGE : BAS
+
+[saddle_swap 9]
+CHANGE SADDLE: MOTORIZED
+CHANGER ATTELAGE : MOTORISÉ
+
+[saddle_swap 10]
+CHANGE SADDLE
+CHANGER ATTELAGE
+
+[saddle_swap 11]
+Change the saddle
+Changer l'attelage
+
+[gate_trucks 1]
+Trucks through gates
+Camions aux passages
+
+[gate_trucks 2]
+Asks to bring your other trucks parked at a tunnel or gate when you go through to another map. Their trailers and cargo come too. Single player only.
+Quand vous changez de carte par un tunnel ou un passage, propose d'emmener vos autres camions garés à côté. Leurs remorques et cargaisons viennent aussi. Solo uniquement.
+
+[gate_trucks 3]
+Another of your trucks is parked at this gate. Bring it too?
+Un autre de vos camions est garé à ce passage. L'emmener aussi ?
+
+[gate_trucks 4]
+{1} more of your trucks are parked at this gate. Bring them too?
+{1} autres de vos camions sont garés à ce passage. Les emmener aussi ?
+
+[gate_trucks 5]
+1 more stays here because its trailer isn't straight.
+1 autre reste ici car sa remorque n'est pas droite.
+
+[gate_trucks 6]
+{1} more stay here because their trailers aren't straight.
+{1} autres restent ici car leurs remorques ne sont pas droites.
+
+[gate_trucks 7]
+TRUCKS AT THE GATE
+CAMIONS AU PASSAGE
+
+[addon_excludes 1]
+Excluded addons fix
+Correctif modules exclus
+
+[addon_excludes 2]
+Fixes the game not hiding some trailers and addons its designers ruled out for a truck.
+Corrige le jeu, qui ne masque pas certains modules et remorques que ses concepteurs ont exclus pour un camion.
+
+[jat_lock 1]
+JAT tyres at rank 7
+Pneus JAT au rang 7
+
+[jat_lock 2]
+The JAT tyres, the premium line that's open from the start, unlock at a higher rank instead.
+Les pneus JAT, la gamme premium disponible dès le début, se débloquent à un rang plus élevé.
+
+[jat_lock 3]
+Unlock rank
+Rang requis
+
+[jat_lock 4]
+The rank the JAT tyres unlock at.
+Le rang auquel les pneus JAT se débloquent.
+
+[logging_guide 1]
+Logging guide
+Guide du bois
+
+[logging_guide 2]
+Adds a page on logs and log loads to the codex under cargo operations.
+Ajoute à l'encyclopédie, dans la partie cargaison, une page sur les troncs et leurs chargements.
+
+[logging_guide 3]
+Logging
+Transport du bois
+
+[logging_guide 4]
+Logs come in three lengths: short and medium and long. A log bunk or log trailer only carries the lengths it was built for. The filters in the trailer shop show which.
+
+A load of logs is one piece of cargo. It is what a logging delivery asks for. At a log station you load a whole load in one go.
+
+A single log is not a load. Single logs are put on one at a time with a crane. Most loads take three single logs and some long log trailers take two.
+
+Once the bunk has all its logs use Pack Cargo in the V menu to turn them into a load. Deliver packed loads because single logs don't count as a load.
+Les troncs existent en trois longueurs : courts, moyens et longs. Un cadre ou une remorque à grumes ne porte que les longueurs pour lesquelles il est conçu. Les filtres du magasin de remorques indiquent lesquelles.
+
+Un chargement de troncs compte comme une seule cargaison. C'est ce que demande une livraison de bois. À un poste de bois, vous chargez un chargement entier d'un coup.
+
+Un tronc seul n'est pas un chargement. Les troncs seuls se posent un par un avec une grue. La plupart des chargements demandent trois troncs, et certaines longues remorques à grumes deux.
+
+Quand le cadre a tous ses troncs, utilisez « Empiler cargaison » dans le menu V pour en faire un chargement. Livrez des chargements empilés, car les troncs seuls ne comptent pas.
+
+[winch_let_out 1]
+Winch let out
+Dérouler le treuil
+
+[winch_let_out 2]
+Hold T to let a winch's rope out slowly so a truck can come down a steep hill under control.
+Maintenez T pour dérouler lentement le câble d'un treuil et faire descendre un camion d'une pente raide en gardant le contrôle.
+
+[winch_let_out 3]
+Let Out Winch
+Dérouler le treuil
+
+[winch_let_out 4]
+Let the winch out
+Dérouler le treuil
+
+[winch_circle 1]
+Hide winch circle
+Masquer cercle du treuil
+
+[winch_circle 2]
+Hides the green circle on the ground that shows how far the winch reaches. The winch points and the reach stay the same.
+Masque le cercle vert au sol qui montre la portée du treuil. Les points de treuil et la portée ne changent pas.
+
+[v_keys 1]
+V menu keys
+Touches du menu V
+
+[v_keys 2]
+Direct keys for the V menu: trailer and cargo and crane and repair and refuel and more. Each does what the menu would and only when the menu offers it.
+Des touches directes pour le menu V : remorque, cargaison, grue, réparation, ravitaillement et plus. Chacune fait ce que ferait le menu, et seulement quand il le propose.
+
+[v_keys 3]
+Attach or detach the trailer
+Atteler/détacher la remorque
+
+[v_keys 4]
+Pack or unpack cargo
+Empiler/déballer cargaison
+
+[v_keys 5]
+Unload cargo on and off
+Mode déchargement M/A
+
+[v_keys 6]
+Repair
+Réparer
+
+[v_keys 7]
+Refuel
+Faire le plein
+
+[v_keys 8]
+Recover
+Récupérer
+
+[v_keys 9]
+Change truck
+Changer de camion
+
+[v_keys 10]
+Suspension mode
+Mode suspension
+
+[v_keys 11]
+Strap or unstrap trucks on a carrier
+Sangler/libérer camions sur porteur
+
+[v_keys 12]
+Flare beacon on or off
+Balises M/A
+
+[v_keys 13]
+Crane on or off
+Grue M/A
+
+[v_keys 14]
+Restore the crane
+Réinitialiser la grue
+
+[save_now 1]
+Save now
+Sauvegarde rapide
+
+[save_now 2]
+A key that saves the game on the spot. F5 unless you change it below.
+Une touche qui sauvegarde le jeu sur-le-champ. F5, sauf si vous la changez ci-dessous.
+
+[save_now 3]
+Already saving
+Sauvegarde déjà en cours
+
+[save_now 4]
+The game can't save right now
+Impossible de sauvegarder maintenant
+
+[save_now 5]
+Saving is off here
+Sauvegarde désactivée ici
+
+[save_now 7]
+Game saved
+Partie sauvegardée
+
+[save_now 8]
+Your progress is saved. The map isn't yours to save
+Votre progression est sauvegardée. Vous ne pouvez pas sauvegarder la carte
+
+[save_now 6]
+Save the game
+Sauvegarder la partie
+
+[photo_keep 1]
+Photo mode keeps its settings
+Réglages photo conservés
+
+[photo_keep 2]
+Photo mode opens with the settings you left it with. Its reset button puts the game's back.
+Le mode photo s'ouvre avec les réglages que vous aviez en le quittant. Son bouton de réinitialisation remet ceux du jeu.
+
+[photo_keep 3]
+Keep time and weather
+Garder l'heure et la météo
+
+[photo_keep 4]
+Time of day and weather stay as you set them in photo mode too. Off: they start as they are in the game.
+L'heure et la météo restent aussi comme vous les avez réglées en mode photo. Désactivé : elles reprennent celles de la partie.
+
+[photo_keep 5]
+Wider zoom
+Zoom étendu
+
+[photo_keep 6]
+The zoom slider goes from 10 to 120 degrees. Takes a restart to change.
+Le curseur de zoom va de 10 à 120 degrés. Un redémarrage est nécessaire.
+
+[map_notes 1]
+Map notes
+Notes sur la carte
+
+[map_notes 2]
+Press N on the map to leave a note on a spot. Notes stay in their own file and never touch the save.
+Appuyez sur N sur la carte pour laisser une note à un endroit. Les notes ont leur propre fichier et ne touchent jamais la sauvegarde.
+
+[map_notes 3]
+MAP NOTES
+NOTES SUR LA CARTE
+
+[map_notes 4]
+This map already has {1} notes.
+Cette carte a déjà {1} notes.
+
+[map_notes 5]
+Empty text deletes.
+Un texte vide supprime.
+
+[map_notes 6]
+Enter saves. Esc cancels. Empty text deletes.
+Enter enregistre. Esc annule. Un texte vide supprime.
+
+[map_notes 7]
+Note
+Note
+
+[map_notes 8]
+Add or change a note (map)
+Ajouter/modifier une note (carte)
+
+[fair_damage 1]
+Fair damage
+Dégâts équitables
+
+[fair_damage 2]
+Wheel hits scale with how heavy the thing is and how hard the hit was, in place of the game's all-or-nothing step at 29 km/h.
+Les dégâts aux roues dépendent du poids de l'objet et de la force du choc, au lieu du tout ou rien du jeu à 29 km/h.
+
+[fair_damage 3]
+Light objects
+Objets légers
+
+[fair_damage 4]
+A wheel hitting something light does damage in proportion to its mass. The game gives a 200 kg plank 60% of a boulder's damage.
+Une roue qui heurte un objet léger prend des dégâts selon la masse de l'objet. Le jeu donne à une planche de 200 kg 60 % des dégâts d'un rocher.
+
+[fair_damage 5]
+Speed ramp
+Selon la vitesse
+
+[fair_damage 6]
+Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
+Les dégâts aux roues augmentent avec la force du choc, d'aucun à 29 km/h à la totalité à 50 km/h. Le jeu les donne en totalité dès 29 km/h.
+
+[speedometers 1]
+Speedometer fix
+Correctif compteurs
+
+[speedometers 2]
+Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
+Les compteurs de vitesse en cabine indiquent la bonne vitesse sur 75 camions du jeu. Un redémarrage est nécessaire.
+
+[no_visual_damage 1]
+No visual damage
+Aucun dégât visible
+
+[no_visual_damage 2]
+New hits leave no dents or scrapes and break no lights. The truck still takes damage. Marks it already has stay until it's repaired in the garage.
+Les nouveaux chocs ne laissent ni bosses ni rayures et ne cassent pas les feux. Le camion subit quand même des dégâts. Les marques déjà présentes restent jusqu'à sa réparation au garage.
+
+[damage_popups 1]
+Damage popups
+Chiffres de dégâts
+
+[damage_popups 2]
+The damage number beside a hit part shows yellow, orange or red by how much it is, and 1 or 2 points don't show.
+Le chiffre de dégâts près d'une pièce touchée est jaune, orange ou rouge selon son importance, et 1 ou 2 points ne s'affichent pas.
+
+[damage_popups 3]
+Hide small hits
+Masquer les petits chocs
+
+[damage_popups 4]
+1 or 2 points of damage don't pop up a number.
+1 ou 2 points de dégâts n'affichent pas de chiffre.
+
+[damage_popups 5]
+Colour by size
+Couleur selon l'ampleur
+
+[damage_popups 6]
+Yellow for 3 to 9 points, orange for 10 to 20, red over 20. The game shows them all red.
+Jaune de 3 à 9 points, orange de 10 à 20, rouge au-delà de 20. Le jeu les affiche tous en rouge.
+
+[hard_trailer_fuel 1]
+Hard mode trailer fuel
+Citerne en mode difficile
+
+[hard_trailer_fuel 2]
+On hard mode a fuel trailer delivered for a job must still be at least 80 percent full.
+En mode difficile, une remorque-citerne livrée pour une mission doit encore être pleine à au moins 80 pour cent.
+
+[controller_buttons 1]
+Controller buttons
+Boutons de la manette
+
+[controller_buttons 2]
+Choose your own controller buttons. Open Settings then the controller tab and turn on Custom buttons.
+Choisissez vos propres boutons de manette. Ouvrez les paramètres, puis l'onglet de la manette, et activez « Boutons perso ».
+
+[controller_buttons 3]
+Custom buttons
+Boutons perso
+
+[controller_buttons 4]
+Uses your own buttons in place of the game's control scheme. Choose them under Change buttons.
+Utilise vos propres boutons au lieu de la configuration du jeu. Choisissez-les sous « Changer les boutons ».
+
+[controller_buttons 5]
+To change it
+Pour le changer,
+
+[controller_buttons 6]
+My buttons
+Mes boutons
+
+[controller_buttons 7]
+Preset {1}
+Préréglage {1}
+
+[controller_buttons 8]
+Left stick right
+Stick gauche à droite
+
+[controller_buttons 9]
+Left stick left
+Stick gauche à gauche
+
+[controller_buttons 10]
+Left stick up
+Stick gauche en haut
+
+[controller_buttons 11]
+Left stick down
+Stick gauche en bas
+
+[controller_buttons 12]
+Right stick right
+Stick droit à droite
+
+[controller_buttons 13]
+Right stick left
+Stick droit à gauche
+
+[controller_buttons 14]
+Right stick up
+Stick droit en haut
+
+[controller_buttons 15]
+Right stick down
+Stick droit en bas
+
+[controller_buttons 16]
+Copy this one
+Copier celui-ci
+
+[controller_buttons 17]
+Rename
+Renommer
+
+[controller_buttons 18]
+Sure? Press again
+Sûr ? Appuyez encore
+
+[controller_buttons 19]
+Delete
+Supprimer
+
+[controller_buttons 20]
+Open
+Ouvrir
+
+[controller_buttons 21]
+a second or let go
+un second ou relâchez
+
+[controller_buttons 22]
+Press a button
+Pressez un bouton
+
+[controller_buttons 23]
+or
+ou
+
+[controller_buttons 24]
+The set of buttons in use. Press it for the next one or use left and right. Every change you make goes in this one.
+Le jeu de boutons utilisé. Appuyez pour passer au suivant ou utilisez gauche et droite. Toutes vos modifications vont dans celui-ci.
+
+[controller_buttons 25]
+The game's control scheme this preset starts from. Every control you haven't changed uses the button it has there. Press it for the next one or use left and right.
+La configuration du jeu dont part ce préréglage. Chaque commande que vous n'avez pas changée garde son bouton. Appuyez pour passer à la suivante ou utilisez gauche et droite.
+
+[controller_buttons 26]
+Makes a new preset with the same buttons as this one and switches to it.
+Crée un nouveau préréglage avec les mêmes boutons que celui-ci et l'active.
+
+[controller_buttons 27]
+Gives this preset another name.
+Donne un autre nom à ce préréglage.
+
+[controller_buttons 28]
+Press it once more to delete {1}.
+Appuyez encore une fois pour supprimer {1}.
+
+[controller_buttons 29]
+Deletes this preset and its buttons. Press it twice. The others stay.
+Supprime ce préréglage et ses boutons. Appuyez deux fois. Les autres restent.
+
+[controller_buttons 30]
+Choose a button for each control. Switch between presets and the game's control schemes.
+Choisissez un bouton pour chaque commande. Passez d'un préréglage à l'autre et aux configurations du jeu.
+
+[controller_buttons 31]
+Press it and then the new button. For two together hold the first and press the second.
+Appuyez dessus, puis sur le nouveau bouton. Pour en combiner deux, maintenez le premier et appuyez sur le second.
+
+[controller_buttons 32]
+A direction on a stick works too.
+Une direction de stick marche aussi.
+
+[controller_buttons 33]
+Hold left for the control scheme's button. Hold right for none.
+Maintenez gauche pour le bouton de la configuration du jeu. Maintenez droite pour aucun.
+
+[controller_buttons 34]
+On the keyboard while choosing: Esc keeps the old one. Delete is the control scheme's. Backspace is none.
+Au clavier pendant le choix : Esc garde l'ancien. Delete prend celui de la configuration du jeu. Backspace n'en met aucun.
+
+[controller_buttons 35]
+The same button is also {1}.
+Le même bouton sert aussi à : {1}.
+
+[controller_buttons 36]
+Holding the first button also does {1}.
+Maintenir le premier bouton déclenche aussi : {1}.
+
+[controller_buttons 37]
+Also held for {1}.
+Aussi maintenu pour : {1}.
+
+[controller_buttons 38]
+Change buttons
+Changer les boutons
+
+[controller_buttons 39]
+The preset's name
+Nom du préréglage
+
+[controller_buttons 40]
+Type the preset's name. Enter saves it. Esc keeps the old one.
+Saisissez le nom du préréglage. Enter l'enregistre. Esc garde l'ancien.
+
+[controller_buttons 41]
+CONTROLS
+COMMANDES
+
+[controller_buttons 42]
+Driving
+Conduite
+
+[controller_buttons 43]
+Throttle
+Accélérer
+
+[controller_buttons 44]
+Brake and reverse
+Frein et marche arrière
+
+[controller_buttons 45]
+Steer left
+Tourner à gauche
+
+[controller_buttons 46]
+Steer right
+Tourner à droite
+
+[controller_buttons 47]
+Handbrake
+Frein à main
+
+[controller_buttons 48]
+Clutch: hold for the gears
+Embrayage : maintenir (vitesses)
+
+[controller_buttons 49]
+Horn
+Klaxon
+
+[controller_buttons 50]
+Quick winch
+Treuil rapide
+
+[controller_buttons 51]
+Functions
+Fonctions
+
+[controller_buttons 52]
+Navigation map
+Carte de navigation
+
+[controller_buttons 53]
+Player's profile
+Profil joueur
+
+[controller_buttons 54]
+Hide the HUD
+Masquer le HUD
+
+[controller_buttons 55]
+Camera
+Caméra
+
+[controller_buttons 56]
+Change camera
+Changer de caméra
+
+[controller_buttons 57]
+Look up
+Regarder en haut
+
+[controller_buttons 58]
+Look down
+Regarder en bas
+
+[controller_buttons 59]
+Look left
+Regarder à gauche
+
+[controller_buttons 60]
+Look right
+Regarder à droite
+
+[controller_buttons 61]
+Zoom in
+Zoom avant
+
+[controller_buttons 62]
+Zoom out
+Zoom arrière
+
+[controller_buttons 63]
+Truck
+Camion
+
+[controller_buttons 64]
+AWD
+AWD
+
+[controller_buttons 65]
+Diff. lock
+Bloc diff
+
+[controller_buttons 66]
+Headlights
+Phares
+
+[controller_buttons 67]
+Engine on or off
+Moteur M/A
+
+[controller_buttons 68]
+While the clutch button is held
+Bouton d'embrayage maintenu
+
+[controller_buttons 69]
+Gears without the gear selector
+Vitesses sans le sélecteur
+
+[controller_buttons 70]
+Auto
+Auto
+
+[controller_buttons 71]
+High
+Haute
+
+[controller_buttons 72]
+Neutral
+Neutre
+
+[controller_buttons 73]
+Reverse
+Marche arrière
+
+[controller_buttons 74]
+Low minus
+Basse moins
+
+[controller_buttons 75]
+Low
+Basse
+
+[controller_buttons 76]
+Low plus
+Basse plus
+
+[controller_buttons 77]
+Winch and cargo
+Treuil et cargaison
+
+[controller_buttons 78]
+Release the winch
+Libérer le treuil
+
+[controller_buttons 79]
+Zone and cargo menu
+Menu zone et cargaison
+
+[controller_buttons 80]
+Remove cargo
+Enlever cargaison
+
+[controller_buttons 81]
+Stop removing cargo
+Arrêter d'enlever
+
+[controller_buttons 82]
+Show damage
+Afficher les dégâts
+
+[controller_buttons 83]
+Seismic vibrator
+Vibrateur sismique
+
+[controller_buttons 84]
+Metal detector
+Détecteur de métaux
+
+[controller_buttons 85]
+Choosing a winch point
+Choix du point de treuil
+
+[controller_buttons 86]
+Point to the left
+Point à gauche
+
+[controller_buttons 87]
+Point to the right
+Point à droite
+
+[controller_buttons 88]
+Point above
+Point au-dessus
+
+[controller_buttons 89]
+Point below
+Point en dessous
+
+[controller_buttons 90]
+Crane
+Grue
+
+[controller_buttons 91]
+Start using the crane
+Utiliser la grue
+
+[controller_buttons 92]
+Move away
+Éloigner
+
+[controller_buttons 93]
+Move closer
+Rapprocher
+
+[controller_buttons 94]
+Move left
+Vers la gauche
+
+[controller_buttons 95]
+Move right
+Vers la droite
+
+[controller_buttons 96]
+Raise
+Lever
+
+[controller_buttons 97]
+Lower
+Baisser
+
+[controller_buttons 98]
+Cable in
+Enrouler câble
+
+[controller_buttons 99]
+Cable out
+Dérouler câble
+
+[controller_buttons 100]
+Turn the hook left
+Crochet vers la gauche
+
+[controller_buttons 101]
+Turn the hook right
+Crochet vers la droite
+
+[controller_buttons 102]
+Attach or drop cargo
+Fixer/détacher cargaison
+
+[controller_buttons 103]
+Outriggers
+Ancre
+
+[controller_buttons 104]
+Leave the crane
+Quitter la grue
+
+[controller_buttons 105]
+Show or hide the help
+Afficher/masquer l'aide
+
+[controller_buttons 106]
+Addons: what each does depends on the addon
+Modules : l'effet dépend du module
+
+[controller_buttons 107]
+Pause menu
+Menu pause
+
+[controller_buttons 108]
+Preset
+Préréglage
+
+[controller_buttons 109]
+Based on
+Basé sur
+
+[controller_buttons 110]
+New preset
+Nouveau préréglage
+
+[controller_buttons 111]
+Name
+Nom
+
+[controller_buttons 112]
+Delete this preset
+Supprimer ce préréglage
+
+[controller_buttons 113]
+Pick a control to change its button
+Choisissez une commande pour changer son bouton
+
+[controller_buttons 114]
+Action {1}
+Action {1}
+
+[controller_buttons 115]
+Action {1} forward
+Action {1} avant
+
+[controller_buttons 116]
+Action {1} back
+Action {1} arrière

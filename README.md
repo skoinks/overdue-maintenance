@@ -138,6 +138,13 @@ On a controller, the crane uses every button, so leave it with B. Restoring it w
 
 In the shops on a controller, the left stick opens the search. In the trailer shop, the right stick opens the filters.
 
+## Languages
+
+The pack follows the game's language: English, Brazilian Portuguese, Chinese (Simplified and Traditional), Czech, French, German, Italian, Japanese, Korean, Polish and Spanish.
+
+The translations are made by AI, and corrections are welcome. The texts are in [translations](translations): open an issue here or leave a
+comment on mod.io with the better wording.
+
 ## Problems
 
 - **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in

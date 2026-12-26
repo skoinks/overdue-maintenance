@@ -1,0 +1,1486 @@
+Traditional Chinese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+只能在主選單的「模組」中變更。
+
+[core 2]
+Press a key
+請按一個按鍵
+
+[core 3]
+or
+或
+
+[core 4]
+D-pad up
+方向鍵上
+
+[core 5]
+D-pad down
+方向鍵下
+
+[core 6]
+D-pad left
+方向鍵左
+
+[core 7]
+D-pad right
+方向鍵右
+
+[core 8]
+left stick
+左搖桿
+
+[core 9]
+right stick
+右搖桿
+
+[core 10]
+Cross
+叉鈕
+
+[core 11]
+Circle
+圓圈鈕
+
+[core 12]
+Square
+方塊鈕
+
+[core 13]
+Triangle
+三角鈕
+
+[core 14]
+The same key is also {1}.
+此按鍵也用於「{1}」。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+用左右選擇鍵盤或控制器，然後按下進行變更。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+鍵盤：按下新按鍵。Esc保留原按鍵，Delete恢復預設，Backspace清除按鍵。
+
+[core 17]
+To change the controller button
+變更控制器按鈕：
+
+[core 18]
+Press a button
+請按一個按鈕
+
+[core 19]
+Keyboard
+鍵盤
+
+[core 20]
+Controller
+控制器
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+尚未安裝模組。請將.srmod檔案放入scripts/srmods資料夾，然後重新啟動遊戲。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+按下新按鈕。如需組合鍵，按住第一個再按第二個。不按則保留原按鈕。在此列按住左可恢復預設，按住右可清除按鈕。
+
+[core 23]
+The same controller button is also {1}.
+此控制器按鈕也用於「{1}」。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+只在卡車外有效，因此可以使用駕駛時另有用途的按鈕。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+單獨使用一個按鈕時，駕駛中該按鈕原有的遊戲功能會失效。
+
+[core 26]
+Can't use {1}
+無法使用{1}
+
+[core 27]
+{1} had an error and is off until you load again
+「{1}」發生錯誤，重新載入前將保持關閉
+
+[core 28]
+type
+輸入
+
+[core 29]
+delete
+刪除
+
+[core 30]
+space
+空格
+
+[core 31]
+capital
+大寫
+
+[core 32]
+done
+完成
+
+[core 33]
+cancel
+取消
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+支援開啟時，由Next Gen Gameplay負責此功能。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+「Next Gen Gameplay支援」開啟時不使用。
+
+[core 36]
+Needs Clutch on.
+需要開啟「離合器」。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+需要開啟「離合器」或「Next Gen Gameplay支援」。
+
+[core 38]
+Needs Stall in high gears on.
+需要開啟「高檔位熄火」。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+「離合器」關閉時，踩踏板一律會發動引擎。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+「Next Gen Gameplay支援」開啟時，踩踏板一律會發動引擎。
+
+[core 41]
+Not used with the Automatic shift pattern.
+換檔配置為「自排」時不使用。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+換檔配置為「自排」且「Next Gen Gameplay支援」開啟時，踩踏板一律會發動引擎。
+
+[core 43]
+Needs Money shift damage on.
+需要開啟「錯檔超轉損壞」。
+
+[core 44]
+Not used with Hold brake to reverse on.
+「按住剎車倒車」開啟時不使用。
+
+[compass 1]
+Compass
+指南針
+
+[compass 2]
+Shows a compass beside the fuel panel or anywhere on the screen.
+在燃油面板旁或螢幕任意位置顯示指南針。
+
+[compass 3]
+Camera
+鏡頭
+
+[compass 4]
+Truck
+卡車
+
+[compass 5]
+Compass turns with
+指南針轉動依據
+
+[compass 6]
+Camera: north as seen from the camera like the map's compass. Truck: north as seen from the front of the truck.
+鏡頭：與地圖的指南針一樣，以鏡頭方向為準顯示北方。卡車：以車頭方向為準顯示北方。
+
+[compass 7]
+Compass size
+指南針大小
+
+[compass 8]
+How big the compass is.
+指南針的大小。
+
+[compass 9]
+Default position
+預設位置
+
+[compass 10]
+Custom position
+自訂位置
+
+[compass 11]
+Compass position
+指南針位置
+
+[compass 12]
+Default position is beside the fuel panel. Custom position is where Compass X and Compass Y say.
+「預設位置」在燃油面板旁。「自訂位置」由「指南針X」和「指南針Y」決定。
+
+[compass 13]
+Compass X
+指南針X
+
+[compass 14]
+How far across the screen the compass is: 0 is the left edge and 100 is the right. For Custom position.
+指南針的水平位置：0為最左，100為最右。用於「自訂位置」。
+
+[compass 15]
+Compass Y
+指南針Y
+
+[compass 16]
+How far down the screen the compass is: 0 is the top and 100 is the bottom. For Custom position.
+指南針的垂直位置：0為最上，100為最下。用於「自訂位置」。
+
+[inclinometer 1]
+Inclinometer
+傾斜儀
+
+[inclinometer 2]
+Shows how steeply the truck points up or down and how far it leans left or right in degrees.
+以度數顯示卡車前後和左右傾斜的程度。
+
+[inclinometer 3]
+Pitch and roll
+俯仰和側傾
+
+[inclinometer 4]
+Pitch
+俯仰
+
+[inclinometer 5]
+Roll
+側傾
+
+[inclinometer 6]
+Inclinometer shows
+傾斜儀顯示內容
+
+[inclinometer 7]
+Pitch: nose up or down. It's below 0 with the nose down. Roll: leaning left (L) or right (R). The number is yellow from 30 degrees and orange from 35 and red from 40.
+俯仰：車頭上仰或下俯，下俯時小於0。側傾：向左（L）或向右（R）傾斜。數字從30度起為黃色，35度起為橘色，40度起為紅色。
+
+[inclinometer 8]
+Inclinometer size
+傾斜儀大小
+
+[inclinometer 9]
+How big the inclinometer is.
+傾斜儀的大小。
+
+[inclinometer 10]
+Default position
+預設位置
+
+[inclinometer 11]
+Custom position
+自訂位置
+
+[inclinometer 12]
+Inclinometer position
+傾斜儀位置
+
+[inclinometer 13]
+Default position is beside the fuel panel and the compass. Custom position is where Inclinometer X and Inclinometer Y say.
+「預設位置」在燃油面板和指南針旁。「自訂位置」由「傾斜儀X」和「傾斜儀Y」決定。
+
+[inclinometer 14]
+Inclinometer X
+傾斜儀X
+
+[inclinometer 15]
+How far across the screen the inclinometer is: 0 is the left edge and 100 is the right. For Custom position.
+傾斜儀的水平位置：0為最左，100為最右。用於「自訂位置」。
+
+[inclinometer 16]
+Inclinometer Y
+傾斜儀Y
+
+[inclinometer 17]
+How far down the screen the inclinometer is: 0 is the top and 100 is the bottom. For Custom position.
+傾斜儀的垂直位置：0為最上，100為最下。用於「自訂位置」。
+
+[shop_search 1]
+Shop search
+商店搜尋
+
+[shop_search 2]
+Adds a search box to the truck shop and the trailer shop and truck storage.
+為卡車商店、拖車商店和卡車倉庫新增搜尋欄。
+
+[shop_search 3]
+Clear all
+全部清除
+
+[shop_search 4]
+Right stick: filters
+右搖桿：篩選器
+
+[shop_search 5]
+Left stick: search
+左搖桿：搜尋
+
+[shop_search 6]
+Search
+搜尋
+
+[shop_search 7]
+Connection
+連接方式
+
+[shop_search 8]
+Saddle high
+車座（高）
+
+[shop_search 9]
+Saddle low
+車座（低）
+
+[shop_search 10]
+Motorized saddle
+動力車座
+
+[shop_search 11]
+Special saddle
+特殊車座
+
+[shop_search 12]
+Hitch
+掛鉤
+
+[shop_search 13]
+Scout hitch
+偵察車掛鉤
+
+[shop_search 14]
+Log hitch
+木材拖車掛鉤
+
+[shop_search 15]
+Coupler
+聯接器
+
+[shop_search 16]
+Carries
+可載運
+
+[shop_search 17]
+Cargo
+貨物
+
+[shop_search 18]
+Fuel
+燃油
+
+[shop_search 19]
+Water
+水
+
+[shop_search 20]
+Repair points
+修理點數
+
+[shop_search 21]
+Short logs
+短木材
+
+[shop_search 22]
+Medium logs
+中型木材
+
+[shop_search 23]
+Long logs
+長木材
+
+[shop_search 24]
+Features
+特色
+
+[shop_search 25]
+Ramps
+斜板
+
+[shop_search 26]
+Fits truck
+適合目前卡車
+
+[recover_all 1]
+Recover all
+全部救援
+
+[recover_all 2]
+Adds a button to the map that recovers every truck on the map to the garage for the sum of their recovery costs.
+在地圖上新增一個按鈕，將地圖上的所有卡車救援回車庫，費用為各車救援費用的總和。
+
+[recover_all 3]
+RECOVER ALL
+全部救援
+
+[recover_all 4]
+There are no trucks here that can be recovered.
+這裡沒有可以救援的卡車。
+
+[recover_all 5]
+Recovering {1} trucks costs {2} and you have {3}.
+救援{1}輛卡車需要{2}，你有{3}。
+
+[recover_all 6]
+Recover 1 truck to the garage for {1}?
+花費{1}將1輛卡車救援回車庫？
+
+[recover_all 7]
+Recover 1 truck to the garage for free?
+免費將1輛卡車救援回車庫？
+
+[recover_all 8]
+Recover {1} trucks to the garage for {2}?
+將{1}輛卡車救援回車庫？費用：{2}
+
+[recover_all 9]
+Recover {1} trucks to the garage for free?
+免費將{1}輛卡車救援回車庫？
+
+[recover_all 10]
+Their cargo will be lost and any trailers stay behind.
+車上的貨物會遺失，拖車會留在原地。
+
+[recover_all 11]
+The truck you're in stays here.
+你所在的卡車會留在這裡。
+
+[recover_all 12]
+You'll go to the garage on another map.
+你將前往另一張地圖的車庫。
+
+[recover_all 13]
+The truck storage only takes scouts in this mode so {1} will stay here.
+此模式下卡車倉庫只能存放偵察車輛，因此有{1}輛會留在這裡。
+
+[recover_all 14]
+The truck storage is short of room so {1} will stay here.
+卡車倉庫空間不足，因此有{1}輛會留在這裡。
+
+[recover_all 15]
+Recover All
+全部救援
+
+[recover_all 16]
+Recover all trucks (map)
+救援所有卡車（地圖）
+
+[map_rotation 1]
+Map rotation
+地圖旋轉
+
+[map_rotation 2]
+Makes turning the map with the right mouse button much less sensitive.
+大幅降低用滑鼠右鍵旋轉地圖時的靈敏度。
+
+[map_rotation 3]
+Very slow
+很慢
+
+[map_rotation 4]
+Slow
+慢
+
+[map_rotation 5]
+Medium
+中
+
+[map_rotation 6]
+Fast
+快
+
+[map_rotation 7]
+Turning speed
+旋轉速度
+
+[map_rotation 8]
+How far the map turns for the same mouse movement.
+滑鼠移動相同距離時地圖旋轉的幅度。
+
+[garage_button 1]
+Garage button
+車庫按鈕
+
+[garage_button 2]
+Adds a button and a J key to the map that go into the garage, and J while driving opens this map's garage without moving the truck.
+在地圖上新增進入車庫的按鈕和J鍵。駕駛時按J可直接開啟此地圖的車庫，卡車不會移動。
+
+[garage_button 3]
+GARAGE
+車庫
+
+[garage_button 4]
+This map has no open garage to go into.
+此地圖沒有可進入的車庫。
+
+[garage_button 5]
+This map has no open garage
+此地圖沒有可用的車庫
+
+[garage_button 6]
+Garage
+車庫
+
+[garage_button 7]
+Go to the garage (map)
+前往車庫（地圖）
+
+[garage_button 8]
+Go to the garage (driving)
+前往車庫（駕駛中）
+
+[task_briefs 1]
+Task briefs
+任務簡介
+
+[task_briefs 2]
+Lists tasks you haven't activated yet on the map so you can read them before you activate them.
+在地圖上列出尚未啟用的任務，讓你在啟用前先查看內容。
+
+[map_list 1]
+Map list order
+地圖清單順序
+
+[map_list 2]
+Puts the garage at the top of the map's list. Then come the trucks by name and then the trailers by name.
+將車庫放在地圖清單最上方，接著依序是按名稱排列的卡車和拖車。
+
+[truck_status 1]
+Truck status
+卡車狀況
+
+[truck_status 2]
+A damaged truck's condition shows as a percentage when you hover over it on the map.
+在地圖上將滑鼠移到受損的卡車上時，以百分比顯示其狀況。
+
+[truck_contents 1]
+Truck contents
+卡車載貨
+
+[truck_contents 2]
+Adds what a truck and its trailer are carrying to its name when you hover over it on the map.
+在地圖上將滑鼠移到卡車上時，在名稱旁顯示卡車和拖車所載的貨物。
+
+[truck_names 1]
+Truck names
+卡車名稱
+
+[truck_names 2]
+Press R on the map to name a truck: the one under the mouse, or the one you're in. The name shows on the map, the HUD, the garage and storage.
+在地圖上按R，為滑鼠所指的卡車或你所在的卡車命名。名稱會顯示在地圖、HUD、車庫和倉庫中。
+
+[truck_names 3]
+Show only the name
+只顯示名稱
+
+[truck_names 4]
+A truck with a name shows it instead of its model on the map and HUD and in the garage and storage. Off shows both.
+已命名的卡車在地圖、HUD、車庫和倉庫中顯示名稱而不是型號。關閉則兩者都顯示。
+
+[truck_names 5]
+TRUCK NAMES
+卡車名稱
+
+[truck_names 6]
+Hover over a truck on the map to name it, or get in one.
+要為卡車命名，請在地圖上將滑鼠移到卡車上，或坐進卡車。
+
+[truck_names 7]
+Name the {1}: empty removes it
+為{1}命名：留空則移除
+
+[truck_names 8]
+Name the {1}: Enter saves, Esc cancels, empty removes it
+為{1}命名：Enter儲存，Esc取消，留空則移除
+
+[truck_names 9]
+Name truck
+為卡車命名
+
+[truck_names 10]
+Name a truck (map)
+為卡車命名（地圖）
+
+[mission_info 1]
+Better mission info
+任務資訊加強
+
+[mission_info 2]
+Contracts and tasks on the map show each cargo's slots and mass and the places you've found where it can be picked up.
+地圖上的合約和任務會顯示每種貨物的欄位和重量，以及你已發現的取貨地點。
+
+[mission_info 3]
+Cargo slots and mass
+貨物欄位和重量
+
+[mission_info 4]
+A line under each cargo with its slots and mass.
+在每種貨物下方用一行顯示欄位和重量。
+
+[mission_info 5]
+Pickup places
+取貨地點
+
+[mission_info 6]
+Lines under each cargo naming the places you've found where it can be picked up.
+在每種貨物下方列出你已發現的取貨地點。
+
+[mission_info 7]
+Pick up at {1}
+取貨地點：{1}
+
+[mission_info 8]
+and {1} more places
+以及另外{1}處
+
+[mission_info 9]
+1 slot
+1個欄位
+
+[mission_info 10]
+{1} slots
+{1}個欄位
+
+[mission_info 11]
+{1} - {2} kg each
+{1} - 每件{2} kg
+
+[saddle_swap 1]
+Saddle swap
+車座更換
+
+[saddle_swap 2]
+Changes the truck's saddle from the V menu or with a key. The trailer store can also put the right one on by itself. Free as saddles cost nothing.
+透過V選單或按鍵更換卡車的車座，拖車商店也可以自動裝上合適的車座。車座本身免費，因此不收費。
+
+[saddle_swap 3]
+Swap in the trailer store
+在拖車商店更換
+
+[saddle_swap 4]
+The trailer store puts the right saddle on when you buy or attach a trailer that needs another one.
+購買或連接需要其他車座的拖車時，拖車商店會裝上合適的車座。
+
+[saddle_swap 5]
+Saddle quick swap
+車座快速更換
+
+[saddle_swap 6]
+Adds Change saddle to the V menu next to Attach trailer. The Change the saddle key does the same anywhere. It goes round the saddles that fit the truck.
+在V選單的「連接拖車」旁新增「變更車座」。使用「換車座」按鍵可在任何地方變更。會依序切換適合該卡車的車座。
+
+[saddle_swap 7]
+CHANGE SADDLE: HIGH
+變更車座：高
+
+[saddle_swap 8]
+CHANGE SADDLE: LOW
+變更車座：低
+
+[saddle_swap 9]
+CHANGE SADDLE: MOTORIZED
+變更車座：動力
+
+[saddle_swap 10]
+CHANGE SADDLE
+變更車座
+
+[saddle_swap 11]
+Change the saddle
+換車座
+
+[gate_trucks 1]
+Trucks through gates
+卡車一起過通道
+
+[gate_trucks 2]
+Asks to bring your other trucks parked at a tunnel or gate when you go through to another map. Their trailers and cargo come too. Single player only.
+通過隧道或通道前往另一張地圖時，詢問是否帶上停在那裡的其他卡車。拖車和貨物也會一起過去。僅限單人遊戲。
+
+[gate_trucks 3]
+Another of your trucks is parked at this gate. Bring it too?
+你還有1輛卡車停在此通道。要一起帶走嗎？
+
+[gate_trucks 4]
+{1} more of your trucks are parked at this gate. Bring them too?
+你還有{1}輛卡車停在此通道。要一起帶走嗎？
+
+[gate_trucks 5]
+1 more stays here because its trailer isn't straight.
+有1輛因拖車沒有擺正而留在這裡。
+
+[gate_trucks 6]
+{1} more stay here because their trailers aren't straight.
+有{1}輛因拖車沒有擺正而留在這裡。
+
+[gate_trucks 7]
+TRUCKS AT THE GATE
+通道處的卡車
+
+[addon_excludes 1]
+Excluded addons fix
+裝備排除修正
+
+[addon_excludes 2]
+Fixes the game not hiding some trailers and addons its designers ruled out for a truck.
+有些拖車和裝備已被設計者排除在某輛卡車之外，遊戲卻沒有隱藏。此模組可修正該問題。
+
+[jat_lock 1]
+JAT tyres at rank 7
+JAT輪胎等級7解鎖
+
+[jat_lock 2]
+The JAT tyres, the premium line that's open from the start, unlock at a higher rank instead.
+JAT輪胎是一開始就能使用的高級輪胎，此模組將其改為在更高等級解鎖。
+
+[jat_lock 3]
+Unlock rank
+解鎖等級
+
+[jat_lock 4]
+The rank the JAT tyres unlock at.
+JAT輪胎解鎖所需的等級。
+
+[logging_guide 1]
+Logging guide
+木材運輸指南
+
+[logging_guide 2]
+Adds a page on logs and log loads to the codex under cargo operations.
+在規章的「貨物」中新增一頁，介紹木頭和成捆的木材。
+
+[logging_guide 3]
+Logging
+木材運輸
+
+[logging_guide 4]
+Logs come in three lengths: short and medium and long. A log bunk or log trailer only carries the lengths it was built for. The filters in the trailer shop show which.
+
+A load of logs is one piece of cargo. It is what a logging delivery asks for. At a log station you load a whole load in one go.
+
+A single log is not a load. Single logs are put on one at a time with a crane. Most loads take three single logs and some long log trailers take two.
+
+Once the bunk has all its logs use Pack Cargo in the V menu to turn them into a load. Deliver packed loads because single logs don't count as a load.
+木頭有短、中、長三種長度。木材架和木材拖車只能裝載對應長度的木頭，可在拖車商店的篩選器中查看。
+
+一捆木材算一件貨物，木材運送任務要的就是它。在木材裝載站可以一次裝上一整捆。
+
+單根木頭不算一捆，需要用起重機一根一根地裝。大多數一捆需要三根，部分長木材拖車只需兩根。
+
+木頭裝滿後，用V選單中的「包裝貨物」將其包裝成捆。單根木頭不算成捆的木材，請包裝後再運送。
+
+[winch_let_out 1]
+Winch let out
+絞車放繩
+
+[winch_let_out 2]
+Hold T to let a winch's rope out slowly so a truck can come down a steep hill under control.
+按住T可緩慢放出絞車的繩索，讓卡車平穩地下陡坡。
+
+[winch_let_out 3]
+Let Out Winch
+放出繩索
+
+[winch_let_out 4]
+Let the winch out
+放出絞車繩索
+
+[winch_circle 1]
+Hide winch circle
+隱藏絞車範圍圈
+
+[winch_circle 2]
+Hides the green circle on the ground that shows how far the winch reaches. The winch points and the reach stay the same.
+隱藏地面上表示絞車範圍的綠色圓圈。絞車點和範圍不變。
+
+[v_keys 1]
+V menu keys
+V選單按鍵
+
+[v_keys 2]
+Direct keys for the V menu: trailer and cargo and crane and repair and refuel and more. Each does what the menu would and only when the menu offers it.
+V選單功能的直接按鍵：拖車、貨物、起重機、修理、加油等。效果與選單相同，且只在選單提供該選項時有效。
+
+[v_keys 3]
+Attach or detach the trailer
+連接或解開拖車
+
+[v_keys 4]
+Pack or unpack cargo
+包裝或打開貨物
+
+[v_keys 5]
+Unload cargo on and off
+開啟或關閉卸貨
+
+[v_keys 6]
+Repair
+修理
+
+[v_keys 7]
+Refuel
+加油
+
+[v_keys 8]
+Recover
+救援
+
+[v_keys 9]
+Change truck
+變更卡車
+
+[v_keys 10]
+Suspension mode
+懸吊模式
+
+[v_keys 11]
+Strap or unstrap trucks on a carrier
+固定或鬆開運輸車上的卡車
+
+[v_keys 12]
+Flare beacon on or off
+打開或關閉警示燈
+
+[v_keys 13]
+Crane on or off
+開啟或關閉起重機
+
+[v_keys 14]
+Restore the crane
+修復起重機
+
+[save_now 1]
+Save now
+立即儲存
+
+[save_now 2]
+A key that saves the game on the spot. F5 unless you change it below.
+隨時儲存遊戲的按鍵。預設為F5，可在下方變更。
+
+[save_now 3]
+Already saving
+正在儲存中
+
+[save_now 4]
+The game can't save right now
+遊戲現在無法儲存
+
+[save_now 5]
+Saving is off here
+此處不能儲存
+
+[save_now 7]
+Game saved
+遊戲已儲存
+
+[save_now 8]
+Your progress is saved. The map isn't yours to save
+你的進度已儲存。這張地圖不屬於你，無法儲存
+
+[save_now 6]
+Save the game
+儲存遊戲
+
+[photo_keep 1]
+Photo mode keeps its settings
+照片模式保留設定
+
+[photo_keep 2]
+Photo mode opens with the settings you left it with. Its reset button puts the game's back.
+照片模式會以你上次離開時的設定開啟。其重設按鈕可恢復遊戲的設定。
+
+[photo_keep 3]
+Keep time and weather
+保留時間和天氣
+
+[photo_keep 4]
+Time of day and weather stay as you set them in photo mode too. Off: they start as they are in the game.
+時間和天氣也會保持你在照片模式中的設定。關閉則以遊戲中目前的時間和天氣開始。
+
+[photo_keep 5]
+Wider zoom
+更大縮放範圍
+
+[photo_keep 6]
+The zoom slider goes from 10 to 120 degrees. Takes a restart to change.
+縮放滑桿的範圍變為10到120度。變更後需要重新啟動遊戲。
+
+[map_notes 1]
+Map notes
+地圖筆記
+
+[map_notes 2]
+Press N on the map to leave a note on a spot. Notes stay in their own file and never touch the save.
+在地圖上按N可在該處留下筆記。筆記儲存在獨立的檔案中，不會影響存檔。
+
+[map_notes 3]
+MAP NOTES
+地圖筆記
+
+[map_notes 4]
+This map already has {1} notes.
+此地圖已有{1}則筆記。
+
+[map_notes 5]
+Empty text deletes.
+留空則刪除。
+
+[map_notes 6]
+Enter saves. Esc cancels. Empty text deletes.
+Enter儲存，Esc取消，留空則刪除。
+
+[map_notes 7]
+Note
+筆記
+
+[map_notes 8]
+Add or change a note (map)
+新增或變更筆記（地圖）
+
+[fair_damage 1]
+Fair damage
+合理損壞
+
+[fair_damage 2]
+Wheel hits scale with how heavy the thing is and how hard the hit was, in place of the game's all-or-nothing step at 29 km/h.
+車輪損壞取決於撞擊物的重量和撞擊力道，取代遊戲以29 km/h為界、不是沒有就是全額的方式。
+
+[fair_damage 3]
+Light objects
+輕型物體
+
+[fair_damage 4]
+A wheel hitting something light does damage in proportion to its mass. The game gives a 200 kg plank 60% of a boulder's damage.
+車輪撞到輕的物體時，損壞與其重量成正比。原遊戲中，200 kg的木板會造成巨石60%的損壞。
+
+[fair_damage 5]
+Speed ramp
+隨速度增加
+
+[fair_damage 6]
+Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
+車輪損壞隨撞擊力道增加，從29 km/h時為零到50 km/h時為全額。原遊戲從29 km/h起就是全額。
+
+[speedometers 1]
+Speedometer fix
+時速表修正
+
+[speedometers 2]
+Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
+讓遊戲中75輛卡車的駕駛室時速表顯示正確的速度。變更後需要重新啟動遊戲。
+
+[no_visual_damage 1]
+No visual damage
+無外觀損壞
+
+[no_visual_damage 2]
+New hits leave no dents or scrapes and break no lights. The truck still takes damage. Marks it already has stay until it's repaired in the garage.
+新的撞擊不會留下凹痕和刮痕，也不會撞破車燈。卡車仍會受到損壞。已有的痕跡會保留到在車庫修理為止。
+
+[damage_popups 1]
+Damage popups
+損壞數字
+
+[damage_popups 2]
+The damage number beside a hit part shows yellow, orange or red by how much it is, and 1 or 2 points don't show.
+受撞部位旁的損壞數字依大小顯示為黃色、橘色或紅色，1點或2點不顯示。
+
+[damage_popups 3]
+Hide small hits
+隱藏輕微損壞
+
+[damage_popups 4]
+1 or 2 points of damage don't pop up a number.
+1點或2點損壞不顯示數字。
+
+[damage_popups 5]
+Colour by size
+依大小上色
+
+[damage_popups 6]
+Yellow for 3 to 9 points, orange for 10 to 20, red over 20. The game shows them all red.
+3到9點為黃色，10到20點為橘色，超過20點為紅色。原遊戲全部顯示為紅色。
+
+[hard_trailer_fuel 1]
+Hard mode trailer fuel
+困難模式燃油拖車
+
+[hard_trailer_fuel 2]
+On hard mode a fuel trailer delivered for a job must still be at least 80 percent full.
+在困難模式下，為任務運送的燃油拖車必須至少還有80%的燃油。
+
+[controller_buttons 1]
+Controller buttons
+控制器按鈕
+
+[controller_buttons 2]
+Choose your own controller buttons. Open Settings then the controller tab and turn on Custom buttons.
+自行選擇控制器按鈕。開啟「設定」中的控制器分頁，然後開啟「自訂按鈕」。
+
+[controller_buttons 3]
+Custom buttons
+自訂按鈕
+
+[controller_buttons 4]
+Uses your own buttons in place of the game's control scheme. Choose them under Change buttons.
+用你自己的按鈕取代遊戲的控制方案。在「變更按鈕」中設定。
+
+[controller_buttons 5]
+To change it
+變更方法：
+
+[controller_buttons 6]
+My buttons
+我的按鈕
+
+[controller_buttons 7]
+Preset {1}
+預設{1}
+
+[controller_buttons 8]
+Left stick right
+左搖桿向右
+
+[controller_buttons 9]
+Left stick left
+左搖桿向左
+
+[controller_buttons 10]
+Left stick up
+左搖桿向上
+
+[controller_buttons 11]
+Left stick down
+左搖桿向下
+
+[controller_buttons 12]
+Right stick right
+右搖桿向右
+
+[controller_buttons 13]
+Right stick left
+右搖桿向左
+
+[controller_buttons 14]
+Right stick up
+右搖桿向上
+
+[controller_buttons 15]
+Right stick down
+右搖桿向下
+
+[controller_buttons 16]
+Copy this one
+複製此預設
+
+[controller_buttons 17]
+Rename
+重新命名
+
+[controller_buttons 18]
+Sure? Press again
+確定？請再按一次
+
+[controller_buttons 19]
+Delete
+刪除
+
+[controller_buttons 20]
+Open
+開啟
+
+[controller_buttons 21]
+a second or let go
+按第二個鈕或放開
+
+[controller_buttons 22]
+Press a button
+請按一個按鈕
+
+[controller_buttons 23]
+or
+或
+
+[controller_buttons 24]
+The set of buttons in use. Press it for the next one or use left and right. Every change you make goes in this one.
+正在使用的按鈕組。按下切換到下一組，或用左右切換。你的所有變更都會儲存在這一組中。
+
+[controller_buttons 25]
+The game's control scheme this preset starts from. Every control you haven't changed uses the button it has there. Press it for the next one or use left and right.
+此預設所依據的遊戲控制方案。未變更的操作使用該方案的按鈕。按下切換到下一個，或用左右切換。
+
+[controller_buttons 26]
+Makes a new preset with the same buttons as this one and switches to it.
+建立一個按鈕與此相同的新預設，並切換過去。
+
+[controller_buttons 27]
+Gives this preset another name.
+為此預設更換名稱。
+
+[controller_buttons 28]
+Press it once more to delete {1}.
+再按一次即可刪除「{1}」。
+
+[controller_buttons 29]
+Deletes this preset and its buttons. Press it twice. The others stay.
+刪除此預設及其按鈕。需要按兩次。其他預設會保留。
+
+[controller_buttons 30]
+Choose a button for each control. Switch between presets and the game's control schemes.
+為每項操作選擇按鈕。可在預設和遊戲的控制方案之間切換。
+
+[controller_buttons 31]
+Press it and then the new button. For two together hold the first and press the second.
+先按下它，再按新按鈕。如需組合鍵，按住第一個再按第二個。
+
+[controller_buttons 32]
+A direction on a stick works too.
+也可以使用搖桿的方向。
+
+[controller_buttons 33]
+Hold left for the control scheme's button. Hold right for none.
+按住左恢復控制方案的按鈕，按住右清除按鈕。
+
+[controller_buttons 34]
+On the keyboard while choosing: Esc keeps the old one. Delete is the control scheme's. Backspace is none.
+選擇時可用鍵盤：Esc保留原按鈕，Delete恢復控制方案的按鈕，Backspace清除按鈕。
+
+[controller_buttons 35]
+The same button is also {1}.
+此按鈕也用於「{1}」。
+
+[controller_buttons 36]
+Holding the first button also does {1}.
+按住第一個按鈕時也會觸發「{1}」。
+
+[controller_buttons 37]
+Also held for {1}.
+「{1}」也需要按住此按鈕。
+
+[controller_buttons 38]
+Change buttons
+變更按鈕
+
+[controller_buttons 39]
+The preset's name
+預設名稱
+
+[controller_buttons 40]
+Type the preset's name. Enter saves it. Esc keeps the old one.
+輸入預設名稱。Enter儲存，Esc保留原名稱。
+
+[controller_buttons 41]
+CONTROLS
+控制選項
+
+[controller_buttons 42]
+Driving
+駕駛
+
+[controller_buttons 43]
+Throttle
+油門
+
+[controller_buttons 44]
+Brake and reverse
+剎車和倒車
+
+[controller_buttons 45]
+Steer left
+向左轉向
+
+[controller_buttons 46]
+Steer right
+向右轉向
+
+[controller_buttons 47]
+Handbrake
+手剎車
+
+[controller_buttons 48]
+Clutch: hold for the gears
+離合器：按住以換檔
+
+[controller_buttons 49]
+Horn
+喇叭
+
+[controller_buttons 50]
+Quick winch
+快速使用絞車
+
+[controller_buttons 51]
+Functions
+功能
+
+[controller_buttons 52]
+Navigation map
+導覽地圖
+
+[controller_buttons 53]
+Player's profile
+玩家檔案
+
+[controller_buttons 54]
+Hide the HUD
+隱藏HUD
+
+[controller_buttons 55]
+Camera
+鏡頭
+
+[controller_buttons 56]
+Change camera
+切換視角
+
+[controller_buttons 57]
+Look up
+向上看
+
+[controller_buttons 58]
+Look down
+向下看
+
+[controller_buttons 59]
+Look left
+向左看
+
+[controller_buttons 60]
+Look right
+向右看
+
+[controller_buttons 61]
+Zoom in
+放大
+
+[controller_buttons 62]
+Zoom out
+縮小
+
+[controller_buttons 63]
+Truck
+卡車
+
+[controller_buttons 64]
+AWD
+四輪傳動
+
+[controller_buttons 65]
+Diff. lock
+差速器鎖
+
+[controller_buttons 66]
+Headlights
+車頭燈
+
+[controller_buttons 67]
+Engine on or off
+發動或關閉引擎
+
+[controller_buttons 68]
+While the clutch button is held
+按住離合器鈕時
+
+[controller_buttons 69]
+Gears without the gear selector
+不使用檔位選擇器換檔
+
+[controller_buttons 70]
+Auto
+自動
+
+[controller_buttons 71]
+High
+高速檔
+
+[controller_buttons 72]
+Neutral
+空檔
+
+[controller_buttons 73]
+Reverse
+倒車檔
+
+[controller_buttons 74]
+Low minus
+低速檔 -
+
+[controller_buttons 75]
+Low
+低速檔
+
+[controller_buttons 76]
+Low plus
+低速檔 +
+
+[controller_buttons 77]
+Winch and cargo
+絞車和貨物
+
+[controller_buttons 78]
+Release the winch
+鬆開絞車
+
+[controller_buttons 79]
+Zone and cargo menu
+區域和貨物選單
+
+[controller_buttons 80]
+Remove cargo
+移除貨物
+
+[controller_buttons 81]
+Stop removing cargo
+停止移除貨物
+
+[controller_buttons 82]
+Show damage
+顯示損壞
+
+[controller_buttons 83]
+Seismic vibrator
+地震振動器
+
+[controller_buttons 84]
+Metal detector
+金屬探測器
+
+[controller_buttons 85]
+Choosing a winch point
+選擇絞車點
+
+[controller_buttons 86]
+Point to the left
+左側絞車點
+
+[controller_buttons 87]
+Point to the right
+右側絞車點
+
+[controller_buttons 88]
+Point above
+上方絞車點
+
+[controller_buttons 89]
+Point below
+下方絞車點
+
+[controller_buttons 90]
+Crane
+起重機
+
+[controller_buttons 91]
+Start using the crane
+開始使用起重機
+
+[controller_buttons 92]
+Move away
+移遠
+
+[controller_buttons 93]
+Move closer
+移近
+
+[controller_buttons 94]
+Move left
+左移
+
+[controller_buttons 95]
+Move right
+右移
+
+[controller_buttons 96]
+Raise
+升起
+
+[controller_buttons 97]
+Lower
+降下
+
+[controller_buttons 98]
+Cable in
+收回纜繩
+
+[controller_buttons 99]
+Cable out
+放出纜繩
+
+[controller_buttons 100]
+Turn the hook left
+向左轉動吊鉤
+
+[controller_buttons 101]
+Turn the hook right
+向右轉動吊鉤
+
+[controller_buttons 102]
+Attach or drop cargo
+連接或放下貨物
+
+[controller_buttons 103]
+Outriggers
+支撐腳
+
+[controller_buttons 104]
+Leave the crane
+離開起重機
+
+[controller_buttons 105]
+Show or hide the help
+顯示或隱藏說明
+
+[controller_buttons 106]
+Addons: what each does depends on the addon
+裝備：實際作用因裝備而異
+
+[controller_buttons 107]
+Pause menu
+暫停選單
+
+[controller_buttons 108]
+Preset
+預設
+
+[controller_buttons 109]
+Based on
+依據
+
+[controller_buttons 110]
+New preset
+新增預設
+
+[controller_buttons 111]
+Name
+名稱
+
+[controller_buttons 112]
+Delete this preset
+刪除此預設
+
+[controller_buttons 113]
+Pick a control to change its button
+選擇一項操作來變更按鈕
+
+[controller_buttons 114]
+Action {1}
+動作{1}
+
+[controller_buttons 115]
+Action {1} forward
+動作{1}（向前）
+
+[controller_buttons 116]
+Action {1} back
+動作{1}（向後）

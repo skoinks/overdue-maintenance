@@ -1,0 +1,1486 @@
+Czech. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Lze změnit pouze v hlavní nabídce v části MODY.
+
+[core 2]
+Press a key
+Stiskni klávesu
+
+[core 3]
+or
+nebo
+
+[core 4]
+D-pad up
+D-pad nahoru
+
+[core 5]
+D-pad down
+D-pad dolů
+
+[core 6]
+D-pad left
+D-pad doleva
+
+[core 7]
+D-pad right
+D-pad doprava
+
+[core 8]
+left stick
+levá páčka
+
+[core 9]
+right stick
+pravá páčka
+
+[core 10]
+Cross
+Křížek
+
+[core 11]
+Circle
+Kolečko
+
+[core 12]
+Square
+Čtverec
+
+[core 13]
+Triangle
+Trojúhelník
+
+[core 14]
+The same key is also {1}.
+Stejná klávesa je také: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Doleva a doprava vybereš klávesnici nebo ovladač. Stisknutím pak změníš.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Klávesnice: stiskni novou klávesu. Esc ponechá starou. Delete vrátí původní. Backspace nenechá žádnou.
+
+[core 17]
+To change the controller button
+Chceš-li změnit tlačítko ovladače,
+
+[core 18]
+Press a button
+Stiskni tlačítko
+
+[core 19]
+Keyboard
+Klávesnice
+
+[core 20]
+Controller
+Ovladač
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Nejsou nainstalované žádné mody. Vlož soubory .srmod do složky scripts/srmods a restartuj hru.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+stiskni nové. Pro dvě najednou podrž první a stiskni druhé. Počkej, chceš-li ponechat staré. Na tomto řádku podrž doleva pro původní nebo doprava pro žádné.
+
+[core 23]
+The same controller button is also {1}.
+Stejné tlačítko ovladače je také: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Funguje jen mimo auto, takže to může být tlačítko, které při jízdě dělá něco jiného.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Samostatné tlačítko přestane při jízdě dělat to, k čemu ho používá hra.
+
+[core 26]
+Can't use {1}
+Nelze použít: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: došlo k chybě, vypnuto do dalšího načtení
+
+[core 28]
+type
+napsat
+
+[core 29]
+delete
+smazat
+
+[core 30]
+space
+mezera
+
+[core 31]
+capital
+velké písmeno
+
+[core 32]
+done
+hotovo
+
+[core 33]
+cancel
+zrušit
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Nepoužívá se při zapnuté volbě „Podpora Next Gen Gameplay“.
+
+[core 36]
+Needs Clutch on.
+Vyžaduje volbu „Spojka“.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Vyžaduje volbu „Spojka“ nebo „Podpora Next Gen Gameplay“.
+
+[core 38]
+Needs Stall in high gears on.
+Vyžaduje volbu „Zhasínání na vysoký stupeň“.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Při vypnuté volbě „Spojka“ pedály vždy nastartují motor.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Při zapnuté volbě „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Nepoužívá se se schématem řazení „Automatické“.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Se schématem řazení „Automatické“ a volbou „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 43]
+Needs Money shift damage on.
+Vyžaduje volbu „Poškození špatným podřazením“.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Nepoužívá se při zapnuté volbě „Couvání brzdou“.
+
+[compass 1]
+Compass
+Kompas
+
+[compass 2]
+Shows a compass beside the fuel panel or anywhere on the screen.
+Zobrazí kompas vedle panelu paliva nebo kdekoli na obrazovce.
+
+[compass 3]
+Camera
+Kamera
+
+[compass 4]
+Truck
+Auto
+
+[compass 5]
+Compass turns with
+Kompas se otáčí podle
+
+[compass 6]
+Camera: north as seen from the camera like the map's compass. Truck: north as seen from the front of the truck.
+Kamera: sever z pohledu kamery jako u kompasu na mapě. Auto: sever z pohledu přídě auta.
+
+[compass 7]
+Compass size
+Velikost kompasu
+
+[compass 8]
+How big the compass is.
+Jak velký je kompas.
+
+[compass 9]
+Default position
+Výchozí poloha
+
+[compass 10]
+Custom position
+Vlastní poloha
+
+[compass 11]
+Compass position
+Poloha kompasu
+
+[compass 12]
+Default position is beside the fuel panel. Custom position is where Compass X and Compass Y say.
+Výchozí poloha je vedle panelu paliva. Vlastní polohu určují „Kompas X“ a „Kompas Y“.
+
+[compass 13]
+Compass X
+Kompas X
+
+[compass 14]
+How far across the screen the compass is: 0 is the left edge and 100 is the right. For Custom position.
+Vodorovná poloha kompasu: 0 je levý okraj obrazovky a 100 pravý. Pro vlastní polohu.
+
+[compass 15]
+Compass Y
+Kompas Y
+
+[compass 16]
+How far down the screen the compass is: 0 is the top and 100 is the bottom. For Custom position.
+Svislá poloha kompasu: 0 je horní okraj obrazovky a 100 dolní. Pro vlastní polohu.
+
+[inclinometer 1]
+Inclinometer
+Sklonoměr
+
+[inclinometer 2]
+Shows how steeply the truck points up or down and how far it leans left or right in degrees.
+Ukazuje ve stupních, jak prudce auto míří nahoru nebo dolů a jak moc se naklání doleva nebo doprava.
+
+[inclinometer 3]
+Pitch and roll
+Sklon a náklon
+
+[inclinometer 4]
+Pitch
+Sklon
+
+[inclinometer 5]
+Roll
+Náklon
+
+[inclinometer 6]
+Inclinometer shows
+Sklonoměr ukazuje
+
+[inclinometer 7]
+Pitch: nose up or down. It's below 0 with the nose down. Roll: leaning left (L) or right (R). The number is yellow from 30 degrees and orange from 35 and red from 40.
+Sklon: příď nahoru nebo dolů. S přídí dolů je číslo menší než 0. Náklon: doleva (L) nebo doprava (R). Číslo je od 30 stupňů žluté, od 35 oranžové a od 40 červené.
+
+[inclinometer 8]
+Inclinometer size
+Velikost sklonoměru
+
+[inclinometer 9]
+How big the inclinometer is.
+Jak velký je sklonoměr.
+
+[inclinometer 10]
+Default position
+Výchozí poloha
+
+[inclinometer 11]
+Custom position
+Vlastní poloha
+
+[inclinometer 12]
+Inclinometer position
+Poloha sklonoměru
+
+[inclinometer 13]
+Default position is beside the fuel panel and the compass. Custom position is where Inclinometer X and Inclinometer Y say.
+Výchozí poloha je vedle panelu paliva a kompasu. Vlastní polohu určují „Sklonoměr X“ a „Sklonoměr Y“.
+
+[inclinometer 14]
+Inclinometer X
+Sklonoměr X
+
+[inclinometer 15]
+How far across the screen the inclinometer is: 0 is the left edge and 100 is the right. For Custom position.
+Vodorovná poloha sklonoměru: 0 je levý okraj obrazovky a 100 pravý. Pro vlastní polohu.
+
+[inclinometer 16]
+Inclinometer Y
+Sklonoměr Y
+
+[inclinometer 17]
+How far down the screen the inclinometer is: 0 is the top and 100 is the bottom. For Custom position.
+Svislá poloha sklonoměru: 0 je horní okraj obrazovky a 100 dolní. Pro vlastní polohu.
+
+[shop_search 1]
+Shop search
+Hledání v prodejnách
+
+[shop_search 2]
+Adds a search box to the truck shop and the trailer shop and truck storage.
+Přidá vyhledávací pole do prodejny aut, prodeje přívěsů a skladiště aut.
+
+[shop_search 3]
+Clear all
+Vymazat vše
+
+[shop_search 4]
+Right stick: filters
+Pravá páčka: filtry
+
+[shop_search 5]
+Left stick: search
+Levá páčka: hledat
+
+[shop_search 6]
+Search
+Hledat
+
+[shop_search 7]
+Connection
+Připojení
+
+[shop_search 8]
+Saddle high
+Vysoká točnice
+
+[shop_search 9]
+Saddle low
+Nízká točnice
+
+[shop_search 10]
+Motorized saddle
+Hydraulická točnice
+
+[shop_search 11]
+Special saddle
+Speciální točnice
+
+[shop_search 12]
+Hitch
+Tažný hák
+
+[shop_search 13]
+Scout hitch
+Tažný hák scout
+
+[shop_search 14]
+Log hitch
+Tažný hák na klády
+
+[shop_search 15]
+Coupler
+Spřáhlo
+
+[shop_search 16]
+Carries
+Veze
+
+[shop_search 17]
+Cargo
+Náklad
+
+[shop_search 18]
+Fuel
+Palivo
+
+[shop_search 19]
+Water
+Voda
+
+[shop_search 20]
+Repair points
+Opravárenské body
+
+[shop_search 21]
+Short logs
+Krátké klády
+
+[shop_search 22]
+Medium logs
+Střední klády
+
+[shop_search 23]
+Long logs
+Dlouhé klády
+
+[shop_search 24]
+Features
+Vlastnosti
+
+[shop_search 25]
+Ramps
+Rampy
+
+[shop_search 26]
+Fits truck
+Pasuje k autu
+
+[recover_all 1]
+Recover all
+Vrátit všechna
+
+[recover_all 2]
+Adds a button to the map that recovers every truck on the map to the garage for the sum of their recovery costs.
+Přidá na mapu tlačítko, které vrátí do garáže všechna auta na mapě za součet cen jejich vrácení.
+
+[recover_all 3]
+RECOVER ALL
+VRÁTIT VŠECHNA
+
+[recover_all 4]
+There are no trucks here that can be recovered.
+Nejsou tu žádná auta, která by šlo vrátit.
+
+[recover_all 5]
+Recovering {1} trucks costs {2} and you have {3}.
+Počet aut k vrácení: {1}. Stojí to {2} a máš {3}.
+
+[recover_all 6]
+Recover 1 truck to the garage for {1}?
+Vrátit 1 auto do garáže za {1}?
+
+[recover_all 7]
+Recover 1 truck to the garage for free?
+Vrátit 1 auto do garáže zdarma?
+
+[recover_all 8]
+Recover {1} trucks to the garage for {2}?
+Vrátit auta ({1}) do garáže za {2}?
+
+[recover_all 9]
+Recover {1} trucks to the garage for free?
+Vrátit auta ({1}) do garáže zdarma?
+
+[recover_all 10]
+Their cargo will be lost and any trailers stay behind.
+O jejich náklad přijdeš a přívěsy zůstanou na místě.
+
+[recover_all 11]
+The truck you're in stays here.
+Auto, ve kterém sedíš, zůstane tady.
+
+[recover_all 12]
+You'll go to the garage on another map.
+Přesuneš se do garáže na jiné mapě.
+
+[recover_all 13]
+The truck storage only takes scouts in this mode so {1} will stay here.
+Skladiště aut v tomto režimu bere jen průzkumná vozidla. Počet aut, která tu zůstanou: {1}.
+
+[recover_all 14]
+The truck storage is short of room so {1} will stay here.
+Ve skladišti aut není dost místa. Počet aut, která tu zůstanou: {1}.
+
+[recover_all 15]
+Recover All
+Vrátit všechna
+
+[recover_all 16]
+Recover all trucks (map)
+Vrátit všechna auta (mapa)
+
+[map_rotation 1]
+Map rotation
+Otáčení mapy
+
+[map_rotation 2]
+Makes turning the map with the right mouse button much less sensitive.
+Výrazně sníží citlivost otáčení mapy pravým tlačítkem myši.
+
+[map_rotation 3]
+Very slow
+Velmi pomalu
+
+[map_rotation 4]
+Slow
+Pomalu
+
+[map_rotation 5]
+Medium
+Středně
+
+[map_rotation 6]
+Fast
+Rychle
+
+[map_rotation 7]
+Turning speed
+Rychlost otáčení
+
+[map_rotation 8]
+How far the map turns for the same mouse movement.
+Jak moc se mapa otočí při stejném pohybu myši.
+
+[garage_button 1]
+Garage button
+Tlačítko garáže
+
+[garage_button 2]
+Adds a button and a J key to the map that go into the garage, and J while driving opens this map's garage without moving the truck.
+Přidá na mapu tlačítko a klávesu J, které tě přesunou do garáže. Při jízdě J otevře garáž této mapy, aniž by se auto pohnulo.
+
+[garage_button 3]
+GARAGE
+GARÁŽ
+
+[garage_button 4]
+This map has no open garage to go into.
+Na této mapě není žádná otevřená garáž, do které by šlo vstoupit.
+
+[garage_button 5]
+This map has no open garage
+Na této mapě není otevřená garáž
+
+[garage_button 6]
+Garage
+Garáž
+
+[garage_button 7]
+Go to the garage (map)
+Do garáže (mapa)
+
+[garage_button 8]
+Go to the garage (driving)
+Do garáže (při jízdě)
+
+[task_briefs 1]
+Task briefs
+Popisy úkolů
+
+[task_briefs 2]
+Lists tasks you haven't activated yet on the map so you can read them before you activate them.
+Na mapě vypíše i úkoly, které ještě nemáš aktivované, takže si je můžeš přečíst předem.
+
+[map_list 1]
+Map list order
+Pořadí seznamu na mapě
+
+[map_list 2]
+Puts the garage at the top of the map's list. Then come the trucks by name and then the trailers by name.
+Dá garáž na začátek seznamu na mapě. Pak jsou auta podle názvu a po nich přívěsy podle názvu.
+
+[truck_status 1]
+Truck status
+Stav auta
+
+[truck_status 2]
+A damaged truck's condition shows as a percentage when you hover over it on the map.
+Po najetí na poškozené auto na mapě uvidíš jeho stav v procentech.
+
+[truck_contents 1]
+Truck contents
+Obsah auta
+
+[truck_contents 2]
+Adds what a truck and its trailer are carrying to its name when you hover over it on the map.
+Po najetí na auto na mapě uvidíš vedle jeho názvu, co veze ono a jeho přívěs.
+
+[truck_names 1]
+Truck names
+Jména aut
+
+[truck_names 2]
+Press R on the map to name a truck: the one under the mouse, or the one you're in. The name shows on the map, the HUD, the garage and storage.
+Stiskem R na mapě pojmenuješ auto: to pod kurzorem, nebo to, ve kterém sedíš. Jméno je vidět na mapě, v rozhraní, v garáži a ve skladišti.
+
+[truck_names 3]
+Show only the name
+Zobrazit jen jméno
+
+[truck_names 4]
+A truck with a name shows it instead of its model on the map and HUD and in the garage and storage. Off shows both.
+Pojmenované auto má na mapě, v rozhraní, v garáži a ve skladišti jméno místo modelu. Vypnuto: je vidět obojí.
+
+[truck_names 5]
+TRUCK NAMES
+JMÉNA AUT
+
+[truck_names 6]
+Hover over a truck on the map to name it, or get in one.
+Najeď na mapě na auto, které chceš pojmenovat, nebo do něj nasedni.
+
+[truck_names 7]
+Name the {1}: empty removes it
+Jméno pro {1}: prázdné ho odstraní
+
+[truck_names 8]
+Name the {1}: Enter saves, Esc cancels, empty removes it
+Jméno pro {1}: Enter uloží, Esc zruší, prázdné ho odstraní
+
+[truck_names 9]
+Name truck
+Pojmenovat auto
+
+[truck_names 10]
+Name a truck (map)
+Pojmenovat auto (mapa)
+
+[mission_info 1]
+Better mission info
+Lepší informace o misích
+
+[mission_info 2]
+Contracts and tasks on the map show each cargo's slots and mass and the places you've found where it can be picked up.
+Zakázky a úkoly na mapě ukazují pozice a hmotnost každého nákladu a objevená místa, kde se dá vyzvednout.
+
+[mission_info 3]
+Cargo slots and mass
+Pozice a hmotnost nákladu
+
+[mission_info 4]
+A line under each cargo with its slots and mass.
+Řádek pod každým nákladem s počtem pozic a hmotností.
+
+[mission_info 5]
+Pickup places
+Místa vyzvednutí
+
+[mission_info 6]
+Lines under each cargo naming the places you've found where it can be picked up.
+Řádky pod každým nákladem s názvy objevených míst, kde se dá vyzvednout.
+
+[mission_info 7]
+Pick up at {1}
+Vyzvednutí: {1}
+
+[mission_info 8]
+and {1} more places
+a další místa: {1}
+
+[mission_info 9]
+1 slot
+1 pozice
+
+[mission_info 10]
+{1} slots
+pozice: {1}
+
+[mission_info 11]
+{1} - {2} kg each
+{1} - {2} kg za kus
+
+[saddle_swap 1]
+Saddle swap
+Výměna točnice
+
+[saddle_swap 2]
+Changes the truck's saddle from the V menu or with a key. The trailer store can also put the right one on by itself. Free as saddles cost nothing.
+Vymění točnici auta z nabídky V nebo klávesou. Správnou může nasadit i sám prodej přívěsů. Zdarma, protože točnice nic nestojí.
+
+[saddle_swap 3]
+Swap in the trailer store
+Výměna v prodeji přívěsů
+
+[saddle_swap 4]
+The trailer store puts the right saddle on when you buy or attach a trailer that needs another one.
+Prodej přívěsů nasadí správnou točnici, když koupíš nebo připojíš přívěs, který potřebuje jinou.
+
+[saddle_swap 5]
+Saddle quick swap
+Rychlá výměna točnice
+
+[saddle_swap 6]
+Adds Change saddle to the V menu next to Attach trailer. The Change the saddle key does the same anywhere. It goes round the saddles that fit the truck.
+Přidá „Vyměnit točnici“ do nabídky V vedle „Připojit přívěs“. Klávesa „Vyměnit točnici“ dělá totéž kdekoli. Postupně střídá točnice, které k autu pasují.
+
+[saddle_swap 7]
+CHANGE SADDLE: HIGH
+VYMĚNIT TOČNICI: VYSOKÁ
+
+[saddle_swap 8]
+CHANGE SADDLE: LOW
+VYMĚNIT TOČNICI: NÍZKÁ
+
+[saddle_swap 9]
+CHANGE SADDLE: MOTORIZED
+VYMĚNIT TOČNICI: HYDRAULICKÁ
+
+[saddle_swap 10]
+CHANGE SADDLE
+VYMĚNIT TOČNICI
+
+[saddle_swap 11]
+Change the saddle
+Vyměnit točnici
+
+[gate_trucks 1]
+Trucks through gates
+Auta přes brány
+
+[gate_trucks 2]
+Asks to bring your other trucks parked at a tunnel or gate when you go through to another map. Their trailers and cargo come too. Single player only.
+Když projíždíš tunelem nebo bránou na jinou mapu, zeptá se, jestli vzít i tvoje další auta, která u ní stojí. Jejich přívěsy a náklad jedou taky. Jen pro jednoho hráče.
+
+[gate_trucks 3]
+Another of your trucks is parked at this gate. Bring it too?
+U této brány stojí ještě jedno tvoje auto. Vzít ho taky?
+
+[gate_trucks 4]
+{1} more of your trucks are parked at this gate. Bring them too?
+U této brány stojí i další tvoje auta: {1}. Vzít je taky?
+
+[gate_trucks 5]
+1 more stays here because its trailer isn't straight.
+Ještě 1 tu zůstane, protože jeho přívěs nestojí rovně.
+
+[gate_trucks 6]
+{1} more stay here because their trailers aren't straight.
+Zůstanou tu, protože jejich přívěsy nestojí rovně: {1}.
+
+[gate_trucks 7]
+TRUCKS AT THE GATE
+AUTA U BRÁNY
+
+[addon_excludes 1]
+Excluded addons fix
+Oprava vyloučených nástaveb
+
+[addon_excludes 2]
+Fixes the game not hiding some trailers and addons its designers ruled out for a truck.
+Hra neskrývá některé přívěsy a nástavby, které její tvůrci pro dané auto vyloučili. Tento mod to opravuje.
+
+[jat_lock 1]
+JAT tyres at rank 7
+Pneumatiky JAT na úrovni 7
+
+[jat_lock 2]
+The JAT tyres, the premium line that's open from the start, unlock at a higher rank instead.
+Pneumatiky JAT, prémiová řada dostupná hned od začátku, se místo toho odemknou až na vyšší úrovni.
+
+[jat_lock 3]
+Unlock rank
+Úroveň odemčení
+
+[jat_lock 4]
+The rank the JAT tyres unlock at.
+Úroveň, na které se odemknou pneumatiky JAT.
+
+[logging_guide 1]
+Logging guide
+Průvodce svozem klád
+
+[logging_guide 2]
+Adds a page on logs and log loads to the codex under cargo operations.
+Přidá do kodexu k práci s nákladem stránku o kládách a jejich přepravě.
+
+[logging_guide 3]
+Logging
+Svoz klád
+
+[logging_guide 4]
+Logs come in three lengths: short and medium and long. A log bunk or log trailer only carries the lengths it was built for. The filters in the trailer shop show which.
+
+A load of logs is one piece of cargo. It is what a logging delivery asks for. At a log station you load a whole load in one go.
+
+A single log is not a load. Single logs are put on one at a time with a crane. Most loads take three single logs and some long log trailers take two.
+
+Once the bunk has all its logs use Pack Cargo in the V menu to turn them into a load. Deliver packed loads because single logs don't count as a load.
+Klády mají tři délky: krátké, střední a dlouhé. Nástavba nebo přívěs na klády uveze jen ty, pro které je určený. Které to jsou, ukážou filtry v prodeji přívěsů.
+
+Balík klád je jeden kus nákladu. Právě ten chtějí dodávky dřeva. V dřevorubecké stanici naložíš celý balík najednou.
+
+Jedna kláda ještě není balík. Jednotlivé klády se nakládají po jedné jeřábem. Většina balíků potřebuje tři klády a některé přívěsy na dlouhé klády dvě.
+
+Až budou všechny klády na místě, dej v nabídce V „Zabalit náklad“ a vznikne z nich balík. Doručuj zabalené balíky, protože jednotlivé klády se nepočítají.
+
+[winch_let_out 1]
+Winch let out
+Popouštění navijáku
+
+[winch_let_out 2]
+Hold T to let a winch's rope out slowly so a truck can come down a steep hill under control.
+Podržením T pomalu popouštíš lano navijáku, takže auto může bezpečně sjet z prudkého kopce.
+
+[winch_let_out 3]
+Let Out Winch
+Popustit naviják
+
+[winch_let_out 4]
+Let the winch out
+Popustit naviják
+
+[winch_circle 1]
+Hide winch circle
+Skrýt kruh navijáku
+
+[winch_circle 2]
+Hides the green circle on the ground that shows how far the winch reaches. The winch points and the reach stay the same.
+Skryje zelený kruh na zemi, který ukazuje dosah navijáku. Body navijáku a dosah se nemění.
+
+[v_keys 1]
+V menu keys
+Klávesy nabídky V
+
+[v_keys 2]
+Direct keys for the V menu: trailer and cargo and crane and repair and refuel and more. Each does what the menu would and only when the menu offers it.
+Přímé klávesy pro nabídku V: přívěs, náklad, jeřáb, oprava, tankování a další. Každá dělá totéž co nabídka a jen tehdy, když to nabídka umožňuje.
+
+[v_keys 3]
+Attach or detach the trailer
+Připojit nebo odpojit přívěs
+
+[v_keys 4]
+Pack or unpack cargo
+Zabalit nebo vybalit náklad
+
+[v_keys 5]
+Unload cargo on and off
+Vykládání nákladu zap./vyp.
+
+[v_keys 6]
+Repair
+Opravit
+
+[v_keys 7]
+Refuel
+Dotankovat
+
+[v_keys 8]
+Recover
+Vrátit
+
+[v_keys 9]
+Change truck
+Vyměnit auto
+
+[v_keys 10]
+Suspension mode
+Režim zavěšení
+
+[v_keys 11]
+Strap or unstrap trucks on a carrier
+Upevnit nebo uvolnit auta na přepravníku
+
+[v_keys 12]
+Flare beacon on or off
+Majáky zap./vyp.
+
+[v_keys 13]
+Crane on or off
+Jeřáb zap./vyp.
+
+[v_keys 14]
+Restore the crane
+Opravit jeřáb
+
+[save_now 1]
+Save now
+Uložit hned
+
+[save_now 2]
+A key that saves the game on the spot. F5 unless you change it below.
+Klávesa, která okamžitě uloží hru. Je to F5, pokud ji níže nezměníš.
+
+[save_now 3]
+Already saving
+Už se ukládá
+
+[save_now 4]
+The game can't save right now
+Hra teď nemůže ukládat
+
+[save_now 5]
+Saving is off here
+Ukládání je tu vypnuté
+
+[save_now 7]
+Game saved
+Hra uložena
+
+[save_now 8]
+Your progress is saved. The map isn't yours to save
+Tvůj postup je uložen. Tuhle mapu neukládáš ty
+
+[save_now 6]
+Save the game
+Uložit hru
+
+[photo_keep 1]
+Photo mode keeps its settings
+Foto režim si pamatuje nastavení
+
+[photo_keep 2]
+Photo mode opens with the settings you left it with. Its reset button puts the game's back.
+Foto režim se otevře s nastavením, se kterým ho opustíš. Jeho tlačítko pro reset vrátí nastavení hry.
+
+[photo_keep 3]
+Keep time and weather
+Ponechat čas a počasí
+
+[photo_keep 4]
+Time of day and weather stay as you set them in photo mode too. Off: they start as they are in the game.
+I denní doba a počasí zůstanou tak, jak je ve foto režimu nastavíš. Vypnuto: začínají tak, jak jsou ve hře.
+
+[photo_keep 5]
+Wider zoom
+Širší zoom
+
+[photo_keep 6]
+The zoom slider goes from 10 to 120 degrees. Takes a restart to change.
+Posuvník zoomu jde od 10 do 120 stupňů. Změna vyžaduje restart.
+
+[map_notes 1]
+Map notes
+Poznámky na mapě
+
+[map_notes 2]
+Press N on the map to leave a note on a spot. Notes stay in their own file and never touch the save.
+Stiskem N na mapě necháš na daném místě poznámku. Poznámky jsou ve vlastním souboru a nezasahují do uložené hry.
+
+[map_notes 3]
+MAP NOTES
+POZNÁMKY NA MAPĚ
+
+[map_notes 4]
+This map already has {1} notes.
+Počet poznámek na této mapě je už {1}.
+
+[map_notes 5]
+Empty text deletes.
+Prázdný text maže.
+
+[map_notes 6]
+Enter saves. Esc cancels. Empty text deletes.
+Enter uloží. Esc zruší. Prázdný text maže.
+
+[map_notes 7]
+Note
+Poznámka
+
+[map_notes 8]
+Add or change a note (map)
+Přidat nebo změnit poznámku (mapa)
+
+[fair_damage 1]
+Fair damage
+Spravedlivé poškození
+
+[fair_damage 2]
+Wheel hits scale with how heavy the thing is and how hard the hit was, in place of the game's all-or-nothing step at 29 km/h.
+Poškození kol záleží na hmotnosti překážky a síle nárazu, místo aby přišlo celé naráz od 29 km/h jako ve hře.
+
+[fair_damage 3]
+Light objects
+Lehké předměty
+
+[fair_damage 4]
+A wheel hitting something light does damage in proportion to its mass. The game gives a 200 kg plank 60% of a boulder's damage.
+Když kolo narazí do něčeho lehkého, poškození odpovídá hmotnosti předmětu. Ve hře způsobí 200kg prkno 60 % poškození od balvanu.
+
+[fair_damage 5]
+Speed ramp
+Růst s rychlostí
+
+[fair_damage 6]
+Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
+Poškození kol roste se silou nárazu, od žádného při 29 km/h po plné při 50 km/h. Ve hře je plné už od 29 km/h.
+
+[speedometers 1]
+Speedometer fix
+Oprava rychloměrů
+
+[speedometers 2]
+Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
+Rychloměry v kabině ukazují správnou rychlost u 75 aut ze hry. Změna vyžaduje restart.
+
+[no_visual_damage 1]
+No visual damage
+Bez viditelného poškození
+
+[no_visual_damage 2]
+New hits leave no dents or scrapes and break no lights. The truck still takes damage. Marks it already has stay until it's repaired in the garage.
+Nové nárazy nenechávají promáčkliny ani škrábance a nerozbíjejí světla. Auto se přesto poškozuje. Stávající stopy zůstanou, dokud ho neopravíš v garáži.
+
+[damage_popups 1]
+Damage popups
+Čísla poškození
+
+[damage_popups 2]
+The damage number beside a hit part shows yellow, orange or red by how much it is, and 1 or 2 points don't show.
+Číslo poškození u zasažené části je podle velikosti žluté, oranžové nebo červené a 1 nebo 2 body se nezobrazí.
+
+[damage_popups 3]
+Hide small hits
+Skrýt malé nárazy
+
+[damage_popups 4]
+1 or 2 points of damage don't pop up a number.
+U poškození za 1 nebo 2 body se číslo neukáže.
+
+[damage_popups 5]
+Colour by size
+Barva podle velikosti
+
+[damage_popups 6]
+Yellow for 3 to 9 points, orange for 10 to 20, red over 20. The game shows them all red.
+Žlutá pro 3 až 9 bodů, oranžová pro 10 až 20, červená nad 20. Ve hře jsou všechna červená.
+
+[hard_trailer_fuel 1]
+Hard mode trailer fuel
+Plná cisterna v těžkém režimu
+
+[hard_trailer_fuel 2]
+On hard mode a fuel trailer delivered for a job must still be at least 80 percent full.
+V těžkém režimu musí být přívěs s palivem dodaný v rámci zakázky plný alespoň z 80 procent.
+
+[controller_buttons 1]
+Controller buttons
+Tlačítka ovladače
+
+[controller_buttons 2]
+Choose your own controller buttons. Open Settings then the controller tab and turn on Custom buttons.
+Zvol si vlastní tlačítka ovladače. Otevři Nastavení, pak kartu ovladače, a zapni „Vlastní tlačítka“.
+
+[controller_buttons 3]
+Custom buttons
+Vlastní tlačítka
+
+[controller_buttons 4]
+Uses your own buttons in place of the game's control scheme. Choose them under Change buttons.
+Použije tvoje tlačítka místo rozložení ovládání ze hry. Vybereš je v „Změnit tlačítka“.
+
+[controller_buttons 5]
+To change it
+Chceš-li změnit,
+
+[controller_buttons 6]
+My buttons
+Moje tlačítka
+
+[controller_buttons 7]
+Preset {1}
+Předvolba {1}
+
+[controller_buttons 8]
+Left stick right
+Levá páčka doprava
+
+[controller_buttons 9]
+Left stick left
+Levá páčka doleva
+
+[controller_buttons 10]
+Left stick up
+Levá páčka nahoru
+
+[controller_buttons 11]
+Left stick down
+Levá páčka dolů
+
+[controller_buttons 12]
+Right stick right
+Pravá páčka doprava
+
+[controller_buttons 13]
+Right stick left
+Pravá páčka doleva
+
+[controller_buttons 14]
+Right stick up
+Pravá páčka nahoru
+
+[controller_buttons 15]
+Right stick down
+Pravá páčka dolů
+
+[controller_buttons 16]
+Copy this one
+Kopírovat tuto
+
+[controller_buttons 17]
+Rename
+Přejmenovat
+
+[controller_buttons 18]
+Sure? Press again
+Opravdu? Stiskni znovu
+
+[controller_buttons 19]
+Delete
+Smazat
+
+[controller_buttons 20]
+Open
+Otevřít
+
+[controller_buttons 21]
+a second or let go
+druhé nebo pusť
+
+[controller_buttons 22]
+Press a button
+Stiskni tlačítko
+
+[controller_buttons 23]
+or
+nebo
+
+[controller_buttons 24]
+The set of buttons in use. Press it for the next one or use left and right. Every change you make goes in this one.
+Používaná sada tlačítek. Stiskem přejdeš na další, nebo přepínej doleva a doprava. Ukládají se do ní všechny tvoje změny.
+
+[controller_buttons 25]
+The game's control scheme this preset starts from. Every control you haven't changed uses the button it has there. Press it for the next one or use left and right.
+Rozložení ovládání ze hry, ze kterého tato předvolba vychází. Každá činnost, kterou nezměníš, má tlačítko podle něj. Stiskem přejdeš na další, nebo přepínej doleva a doprava.
+
+[controller_buttons 26]
+Makes a new preset with the same buttons as this one and switches to it.
+Vytvoří novou předvolbu se stejnými tlačítky a přepne na ni.
+
+[controller_buttons 27]
+Gives this preset another name.
+Dá této předvolbě jiný název.
+
+[controller_buttons 28]
+Press it once more to delete {1}.
+Dalším stiskem smažeš: {1}.
+
+[controller_buttons 29]
+Deletes this preset and its buttons. Press it twice. The others stay.
+Smaže tuto předvolbu a její tlačítka. Stiskni dvakrát. Ostatní zůstanou.
+
+[controller_buttons 30]
+Choose a button for each control. Switch between presets and the game's control schemes.
+Vyber tlačítko pro každou činnost. Přepínej mezi předvolbami a rozloženími ovládání ze hry.
+
+[controller_buttons 31]
+Press it and then the new button. For two together hold the first and press the second.
+Stiskni a pak stiskni nové tlačítko. Pro dvě najednou podrž první a stiskni druhé.
+
+[controller_buttons 32]
+A direction on a stick works too.
+Může to být i směr páčky.
+
+[controller_buttons 33]
+Hold left for the control scheme's button. Hold right for none.
+Podrž doleva pro tlačítko z rozložení ovládání. Podrž doprava pro žádné.
+
+[controller_buttons 34]
+On the keyboard while choosing: Esc keeps the old one. Delete is the control scheme's. Backspace is none.
+Na klávesnici při výběru: Esc ponechá staré. Delete dá tlačítko z rozložení ovládání. Backspace nenechá žádné.
+
+[controller_buttons 35]
+The same button is also {1}.
+Stejné tlačítko je také: {1}.
+
+[controller_buttons 36]
+Holding the first button also does {1}.
+Podržení prvního tlačítka je také: {1}.
+
+[controller_buttons 37]
+Also held for {1}.
+Drží se také pro: {1}.
+
+[controller_buttons 38]
+Change buttons
+Změnit tlačítka
+
+[controller_buttons 39]
+The preset's name
+Název předvolby
+
+[controller_buttons 40]
+Type the preset's name. Enter saves it. Esc keeps the old one.
+Napiš název předvolby. Enter ho uloží. Esc ponechá starý.
+
+[controller_buttons 41]
+CONTROLS
+OVLÁDÁNÍ
+
+[controller_buttons 42]
+Driving
+Jízda
+
+[controller_buttons 43]
+Throttle
+Plyn
+
+[controller_buttons 44]
+Brake and reverse
+Brzda a zpátečka
+
+[controller_buttons 45]
+Steer left
+Zatočit doleva
+
+[controller_buttons 46]
+Steer right
+Zatočit doprava
+
+[controller_buttons 47]
+Handbrake
+Ruční brzda
+
+[controller_buttons 48]
+Clutch: hold for the gears
+Spojka: podržet pro řazení
+
+[controller_buttons 49]
+Horn
+Klakson
+
+[controller_buttons 50]
+Quick winch
+Rychlý naviják
+
+[controller_buttons 51]
+Functions
+Funkce
+
+[controller_buttons 52]
+Navigation map
+Navigační mapa
+
+[controller_buttons 53]
+Player's profile
+Profil hráče
+
+[controller_buttons 54]
+Hide the HUD
+Skrýt rozhraní
+
+[controller_buttons 55]
+Camera
+Kamera
+
+[controller_buttons 56]
+Change camera
+Změnit kameru
+
+[controller_buttons 57]
+Look up
+Pohled nahoru
+
+[controller_buttons 58]
+Look down
+Pohled dolů
+
+[controller_buttons 59]
+Look left
+Pohled doleva
+
+[controller_buttons 60]
+Look right
+Pohled doprava
+
+[controller_buttons 61]
+Zoom in
+Přiblížit
+
+[controller_buttons 62]
+Zoom out
+Oddálit
+
+[controller_buttons 63]
+Truck
+Auto
+
+[controller_buttons 64]
+AWD
+AWD
+
+[controller_buttons 65]
+Diff. lock
+Diferenciál
+
+[controller_buttons 66]
+Headlights
+Světla
+
+[controller_buttons 67]
+Engine on or off
+Motor zap./vyp.
+
+[controller_buttons 68]
+While the clutch button is held
+Při podrženém tlačítku spojky
+
+[controller_buttons 69]
+Gears without the gear selector
+Rychlosti bez voliče
+
+[controller_buttons 70]
+Auto
+Automatika
+
+[controller_buttons 71]
+High
+Vyšší
+
+[controller_buttons 72]
+Neutral
+Neutrál
+
+[controller_buttons 73]
+Reverse
+Zpátečka
+
+[controller_buttons 74]
+Low minus
+Nižší minus
+
+[controller_buttons 75]
+Low
+Nižší
+
+[controller_buttons 76]
+Low plus
+Nižší plus
+
+[controller_buttons 77]
+Winch and cargo
+Naviják a náklad
+
+[controller_buttons 78]
+Release the winch
+Uvolnit naviják
+
+[controller_buttons 79]
+Zone and cargo menu
+Nabídka zóny a nákladu
+
+[controller_buttons 80]
+Remove cargo
+Odstranit náklad
+
+[controller_buttons 81]
+Stop removing cargo
+Přestat odstraňovat náklad
+
+[controller_buttons 82]
+Show damage
+Zobrazit poškození
+
+[controller_buttons 83]
+Seismic vibrator
+Seizmický vibrátor
+
+[controller_buttons 84]
+Metal detector
+Detektor kovu
+
+[controller_buttons 85]
+Choosing a winch point
+Výběr bodu navijáku
+
+[controller_buttons 86]
+Point to the left
+Bod vlevo
+
+[controller_buttons 87]
+Point to the right
+Bod vpravo
+
+[controller_buttons 88]
+Point above
+Bod nahoře
+
+[controller_buttons 89]
+Point below
+Bod dole
+
+[controller_buttons 90]
+Crane
+Jeřáb
+
+[controller_buttons 91]
+Start using the crane
+Začít ovládat jeřáb
+
+[controller_buttons 92]
+Move away
+Od sebe
+
+[controller_buttons 93]
+Move closer
+K sobě
+
+[controller_buttons 94]
+Move left
+Doleva
+
+[controller_buttons 95]
+Move right
+Doprava
+
+[controller_buttons 96]
+Raise
+Zvednout
+
+[controller_buttons 97]
+Lower
+Spustit
+
+[controller_buttons 98]
+Cable in
+Navinout lano
+
+[controller_buttons 99]
+Cable out
+Odvinout lano
+
+[controller_buttons 100]
+Turn the hook left
+Otočit hák doleva
+
+[controller_buttons 101]
+Turn the hook right
+Otočit hák doprava
+
+[controller_buttons 102]
+Attach or drop cargo
+Upevnit nebo pustit náklad
+
+[controller_buttons 103]
+Outriggers
+Kotvy
+
+[controller_buttons 104]
+Leave the crane
+Opustit jeřáb
+
+[controller_buttons 105]
+Show or hide the help
+Zobrazit nebo skrýt nápovědu
+
+[controller_buttons 106]
+Addons: what each does depends on the addon
+Nástavby: funkce tlačítek záleží na nástavbě
+
+[controller_buttons 107]
+Pause menu
+Pozastavení
+
+[controller_buttons 108]
+Preset
+Předvolba
+
+[controller_buttons 109]
+Based on
+Vychází z
+
+[controller_buttons 110]
+New preset
+Nová předvolba
+
+[controller_buttons 111]
+Name
+Název
+
+[controller_buttons 112]
+Delete this preset
+Smazat tuto předvolbu
+
+[controller_buttons 113]
+Pick a control to change its button
+Vyber činnost, jejíž tlačítko chceš změnit
+
+[controller_buttons 114]
+Action {1}
+Akce {1}
+
+[controller_buttons 115]
+Action {1} forward
+Akce {1} dopředu
+
+[controller_buttons 116]
+Action {1} back
+Akce {1} dozadu

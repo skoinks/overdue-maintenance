@@ -1,7 +1,8 @@
 # Changelog
 
-## 1.20
+## 1.21
 
+- New: the pack follows the game's language, with 11 translations next to English. They're made by AI, and corrections are welcome.
 - New: Speedometer fix. The needle in the cab shows the right speed on 75 of the game's trucks that had it wrong. It can be switched off, from
   the next start of the game.
 
