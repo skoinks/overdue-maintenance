@@ -3,6 +3,7 @@
 ## 1.22
 
 - Speedometer fix is grayed out when Gauges Overhaul does the same.
+- Speedometer fix: the Freightliner M916A1's needle rests lower when the truck stands still. It showed about 15 mph.
 
 ## 1.21
 
