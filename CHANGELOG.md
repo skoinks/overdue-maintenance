@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.22
+
+- Speedometer fix is grayed out when Exterior Gauges does the same.
+
 ## 1.21
 
 - New: the pack follows the game's language, with 11 translations next to English. They're made by AI, and corrections are welcome.
