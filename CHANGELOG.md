@@ -2,7 +2,7 @@
 
 ## 1.22
 
-- Speedometer fix is grayed out when Exterior Gauges does the same.
+- Speedometer fix is grayed out when Gauges Overhaul does the same.
 
 ## 1.21
 

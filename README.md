@@ -58,7 +58,7 @@ QoL and bugfix pack for SnowRunner: 29 small mods. Each can be switched off by i
 **Fixes and balance**
 - **Speedometer fix:** the needle in the cab shows the right speed. On 75 of the game's trucks it's wrong, by 20 km/h or more on half of them,
   often because the dial is in mph. Works with Gearbox Overhaul. Takes a restart to change.
-  Exterior Gauges 1.2 has the same fix. With both installed that one does it, and this option is grayed out.
+  Gauges Overhaul 1.2 has the same fix. With both installed that one does it, and this option is grayed out.
 - **Excluded addons fix:** the game no longer offers trailers and addons that its designers ruled out for a truck.
 - **Fair damage:** wheel hits scale with mass and impact, and roots stop counting as boulders.
 - **No visual damage:** hits leave no dents, scrapes or broken lights. Trucks still take damage. Marks a truck already has stay until it's
@@ -158,7 +158,7 @@ Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log
 
 - [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
 - [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
-- [Exterior Gauges](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
+- [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
 
