@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.23
+
+- New: the keys can go on steering wheel buttons too.
+- The newest loader (Sideloader 1.23).
+
 ## 1.22
 
 - Speedometer fix is grayed out when Gauges Overhaul does the same.
