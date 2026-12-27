@@ -3,7 +3,7 @@
 ## 1.23
 
 - New: the keys can go on steering wheel buttons too.
-- The newest loader (Sideloader 1.23).
+- The newest loader (Sideloader 1.23). Weather Effects Overhaul needs it.
 
 ## 1.22
 
