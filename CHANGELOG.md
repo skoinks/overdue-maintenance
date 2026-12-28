@@ -2,7 +2,7 @@
 
 ## 1.25
 
-- New: Safe diff lock. The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
+- `srloader.log` says more, which helps with reports: the game's version, the other plugins, the mods that are switched off.
 - The newest loader (Sideloader 1.26).
 
 ## 1.24

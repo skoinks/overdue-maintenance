@@ -1009,14 +1009,6 @@ Escala por velocidade
 Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
 O dano nas rodas cresce com a força da batida, de nenhum a 29 km/h até o total a 50 km/h. O jogo aplica o total já a partir de 29 km/h.
 
-[safe_diff_lock 1]
-Safe diff lock
-Bloqueio de diferencial seguro
-
-[safe_diff_lock 2]
-The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
-O bloqueio de diferencial não danifica o câmbio enquanto você dirige em linha reta. Fazer curvas em solo duro ainda danifica.
-
 [speedometers 1]
 Speedometer fix
 Correção do velocímetro

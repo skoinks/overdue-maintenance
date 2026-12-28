@@ -1009,14 +1009,6 @@ Wzrost z prędkością
 Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
 Uszkodzenia kół rosną z siłą uderzenia, od zera przy 29 km/h do pełnych przy 50 km/h. W grze są pełne już od 29 km/h.
 
-[safe_diff_lock 1]
-Safe diff lock
-Bezpieczna blokada dyferencjału
-
-[safe_diff_lock 2]
-The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
-Blokada dyferencjału nie uszkadza skrzyni biegów podczas jazdy na wprost. Skręcanie na twardym podłożu nadal ją uszkadza.
-
 [speedometers 1]
 Speedometer fix
 Poprawka prędkościomierzy

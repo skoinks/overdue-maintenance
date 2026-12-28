@@ -1009,14 +1009,6 @@ Speed ramp
 Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
 車輪損壞隨撞擊力道增加，從29 km/h時為零到50 km/h時為全額。原遊戲從29 km/h起就是全額。
 
-[safe_diff_lock 1]
-Safe diff lock
-安全差速器鎖
-
-[safe_diff_lock 2]
-The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
-直線行駛時，差速器鎖不會損壞變速箱。在硬地上轉彎仍會造成損壞。
-
 [speedometers 1]
 Speedometer fix
 時速表修正

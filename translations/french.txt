@@ -1009,14 +1009,6 @@ Selon la vitesse
 Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
 Les dégâts aux roues augmentent avec la force du choc, d'aucun à 29 km/h à la totalité à 50 km/h. Le jeu les donne en totalité dès 29 km/h.
 
-[safe_diff_lock 1]
-Safe diff lock
-Blocage du différentiel sans risque
-
-[safe_diff_lock 2]
-The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
-Le blocage du différentiel n'abîme pas la boîte de vitesses tant que vous roulez tout droit. Tourner sur un sol dur l'abîme toujours.
-
 [speedometers 1]
 Speedometer fix
 Correctif compteurs
