@@ -1341,8 +1341,8 @@ Marce senza il selettore marce
 Auto
 Automatica
 
-[controller_buttons 71]
-High
+[controller_buttons 117]
+High gear
 Alta
 
 [controller_buttons 72]
@@ -1357,8 +1357,8 @@ Retromarcia
 Low minus
 Bassa meno
 
-[controller_buttons 75]
-Low
+[controller_buttons 118]
+Low gear
 Bassa
 
 [controller_buttons 76]

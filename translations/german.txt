@@ -1341,8 +1341,8 @@ Gänge ohne Gangwähler
 Auto
 Auto
 
-[controller_buttons 71]
-High
+[controller_buttons 117]
+High gear
 Schnellgang
 
 [controller_buttons 72]
@@ -1357,8 +1357,8 @@ Rückwärts
 Low minus
 Lastgang minus
 
-[controller_buttons 75]
-Low
+[controller_buttons 118]
+Low gear
 Lastgang
 
 [controller_buttons 76]

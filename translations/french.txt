@@ -1341,8 +1341,8 @@ Vitesses sans le sélecteur
 Auto
 Auto
 
-[controller_buttons 71]
-High
+[controller_buttons 117]
+High gear
 Haute
 
 [controller_buttons 72]
@@ -1357,8 +1357,8 @@ Marche arrière
 Low minus
 Basse moins
 
-[controller_buttons 75]
-Low
+[controller_buttons 118]
+Low gear
 Basse
 
 [controller_buttons 76]

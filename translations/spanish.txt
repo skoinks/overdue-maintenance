@@ -1341,8 +1341,8 @@ Marchas sin el selector de marchas
 Auto
 Auto
 
-[controller_buttons 71]
-High
+[controller_buttons 117]
+High gear
 Alta
 
 [controller_buttons 72]
@@ -1357,8 +1357,8 @@ Reversa
 Low minus
 Baja menos
 
-[controller_buttons 75]
-Low
+[controller_buttons 118]
+Low gear
 Baja
 
 [controller_buttons 76]
