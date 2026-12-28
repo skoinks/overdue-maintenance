@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.27
+
+- In the list of controller buttons, High and Low are now High gear and Low gear.
+- Small fixes in the translations.
+- The newest loader (Sideloader 1.28).
+
 ## 1.26
 
 - Installs through Spotter Launcher too. Add Sideloader there as well.

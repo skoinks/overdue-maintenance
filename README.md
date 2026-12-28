@@ -163,6 +163,7 @@ Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log
 - [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
 - [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
 - [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): working wipers, and weather that changes by itself
+- [Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps): a minimap in the corner and a GPS on the dash
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
 
