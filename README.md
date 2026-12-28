@@ -2,7 +2,7 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 29 small mods. Each can be switched off by itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 30 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
 
@@ -63,6 +63,7 @@ QoL and bugfix pack for SnowRunner: 29 small mods. Each can be switched off by i
 - **Fair damage:** wheel hits scale with mass and impact, and roots stop counting as boulders.
 - **No visual damage:** hits leave no dents, scrapes or broken lights. Trucks still take damage. Marks a truck already has stay until it's
   repaired in the garage. Off by default.
+- **Safe diff lock:** the diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
 - **JAT tyres at rank 7:** in place of open from the start.
 - **Hard mode trailer fuel:** on hard mode, a fuel trailer you deliver for a job must be at least 80% full. Originally the game asks
   for 10%.
@@ -150,6 +151,7 @@ comment on mod.io with the better wording.
 
 - **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
   `Sources\Bin\scripts`.
+- **The game's Mod Browser says it failed to install the mod:** it can't install this kind of mod. Unsubscribe on mod.io and install it by hand.
 - **A mod is missing:** the message at startup says why. After a game update, some may need an update too.
 
 Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log`.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.25
+
+- New: Safe diff lock. The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
+- The newest loader (Sideloader 1.26).
+
 ## 1.24
 
 - Fixed: with some ASI loaders the mod didn't start, or only on some starts of the game.

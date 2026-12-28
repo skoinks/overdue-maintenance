@@ -209,6 +209,10 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 仅在“天气”设为“按地图原样”时使用。
 
+[core 56]
+Only used while your truck is shown as an arrow.
+仅在您的卡车显示为箭头时使用。
+
 [compass 1]
 Compass
 指南针
@@ -1004,6 +1008,14 @@ Speed ramp
 [fair_damage 6]
 Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
 车轮损坏随撞击力度增加，从29 km/h时为零到50 km/h时为全额。原游戏从29 km/h起就是全额。
+
+[safe_diff_lock 1]
+Safe diff lock
+安全差速器锁
+
+[safe_diff_lock 2]
+The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
+直线行驶时，差速器锁不会损坏变速箱。在硬路面上转弯仍会造成损坏。
 
 [speedometers 1]
 Speedometer fix

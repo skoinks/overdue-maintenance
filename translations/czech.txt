@@ -209,6 +209,10 @@ Vyžaduje volbu „Jemnější déšť a sníh“.
 Only used with Weather on As the map has it.
 Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Používá se jen tehdy, když je váš vůz zobrazen jako šipka.
+
 [compass 1]
 Compass
 Kompas
@@ -1004,6 +1008,14 @@ Růst s rychlostí
 [fair_damage 6]
 Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
 Poškození kol roste se silou nárazu, od žádného při 29 km/h po plné při 50 km/h. Ve hře je plné už od 29 km/h.
+
+[safe_diff_lock 1]
+Safe diff lock
+Bezpečná uzávěrka diferenciálu
+
+[safe_diff_lock 2]
+The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
+Uzávěrka diferenciálu nepoškozuje převodovku, když jedeš rovně. Zatáčení na tvrdém povrchu ji poškozuje dál.
 
 [speedometers 1]
 Speedometer fix

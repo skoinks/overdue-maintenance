@@ -209,6 +209,10 @@ Requiere «Lluvia y nieve más finas» activado.
 Only used with Weather on As the map has it.
 Solo se usa con «Tiempo» en «El del mapa».
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Solo se usa cuando tu camión se muestra como una flecha.
+
 [compass 1]
 Compass
 Brújula
@@ -1004,6 +1008,14 @@ Escala por velocidad
 [fair_damage 6]
 Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
 El daño en las ruedas crece con la fuerza del golpe, desde ninguno a 29 km/h hasta el total a 50 km/h. El juego aplica el total desde 29 km/h.
+
+[safe_diff_lock 1]
+Safe diff lock
+Bloqueo de diferencial seguro
+
+[safe_diff_lock 2]
+The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
+El bloqueo de diferencial no daña la caja de cambios mientras conduces en línea recta. Girar en suelo duro sigue dañándola.
 
 [speedometers 1]
 Speedometer fix

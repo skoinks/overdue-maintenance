@@ -209,6 +209,10 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 '날씨'가 '맵 그대로'일 때만 사용됩니다.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+내 트럭이 화살표로 표시될 때만 사용됩니다.
+
 [compass 1]
 Compass
 나침반
@@ -1004,6 +1008,14 @@ Speed ramp
 [fair_damage 6]
 Wheel damage grows with how hard the hit was, from none at 29 km/h to all of it at 50 km/h. The game gives all of it from 29 km/h.
 바퀴 손상이 충격의 세기에 따라 29 km/h의 0에서 50 km/h의 최대치까지 늘어납니다. 원래 게임에서는 29 km/h부터 최대 손상을 받습니다.
+
+[safe_diff_lock 1]
+Safe diff lock
+안전한 차동 잠금
+
+[safe_diff_lock 2]
+The diff lock doesn't damage the gearbox while you drive straight. Turning on hard ground still does.
+직진하는 동안에는 차동 잠금이 기어박스를 손상시키지 않습니다. 단단한 지면에서 방향을 틀면 여전히 손상됩니다.
 
 [speedometers 1]
 Speedometer fix
