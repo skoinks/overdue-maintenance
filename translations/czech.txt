@@ -1524,3 +1524,35 @@ Akce {1} dopředu
 [controller_buttons 116]
 Action {1} back
 Akce {1} dozadu
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Vystup z auta a choď klávesami pro jízdu. Numpad 9 slouží k vystoupení a u kabiny k nastoupení do kteréhokoli odemčeného auta. Podržením se vrátíš do předchozího auta. Ctrl je sprint a Shift zobrazí kurzor. Na ovladači se levou páčkou chodí a pravou rozhlíží. Tlačítka jsou níže.
+
+[walk_around 3]
+Get in: {1}
+Nastoupit: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+Nastoupíš, když stojíš u kabiny auta. Podržením klávesy se vrátíš do předchozího auta.
+
+[walk_around 5]
+Get out and in
+Vystoupit a nastoupit
+
+[walk_around 6]
+Get in when outside
+Nastoupit, když jsi venku
+
+[walk_around 7]
+Sprint
+Sprint
+
+[walk_around 8]
+Show the cursor
+Zobrazit kurzor

@@ -1524,3 +1524,35 @@ Action {1} forward
 [controller_buttons 116]
 Action {1} back
 アクション {1}（後ろ）
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+トラックを降りて、運転用のキーで歩き回れます。テンキーの9で降り、アンロック済みのトラックのキャブの横に立って押すと乗れます。長押しすると、降りたトラックに戻ります。Ctrlでダッシュ、Shiftでカーソルを表示します。コントローラーでは左スティックで歩き、右スティックで見回します。ボタンは下にあります。
+
+[walk_around 3]
+Get in: {1}
+乗る: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+トラックのキャブの横に立つと乗れます。キーを長押しすると、降りたトラックに戻ります。
+
+[walk_around 5]
+Get out and in
+乗り降り
+
+[walk_around 6]
+Get in when outside
+外にいるときに乗る
+
+[walk_around 7]
+Sprint
+ダッシュ
+
+[walk_around 8]
+Show the cursor
+カーソルを表示

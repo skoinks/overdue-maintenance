@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.28
+
+- New: Walk Around is part of the pack. Get out of the truck and walk, with Numpad 9. If you had it as a mod of its own, its settings are kept.
+- The newest loader (Sideloader 1.29).
+
 ## 1.27
 
 - In the list of controller buttons, High and Low are now High gear and Low gear.

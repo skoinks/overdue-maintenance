@@ -1524,3 +1524,35 @@ Action {1} avant
 [controller_buttons 116]
 Action {1} back
 Action {1} arrière
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Descendez du camion et marchez avec les touches de conduite. Numpad 9 vous fait descendre, et monter dans tout camion débloqué quand vous êtes près de sa cabine. Maintenez la touche pour revenir au camion que vous avez quitté. Ctrl fait courir et Shift affiche le curseur. À la manette, le stick gauche fait marcher et le stick droit regarde autour. Les boutons sont ci-dessous.
+
+[walk_around 3]
+Get in: {1}
+Monter : {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+Placez-vous près de la cabine d'un camion pour monter. Maintenez la touche pour revenir à celui que vous avez quitté.
+
+[walk_around 5]
+Get out and in
+Descendre et monter
+
+[walk_around 6]
+Get in when outside
+Monter depuis l'extérieur
+
+[walk_around 7]
+Sprint
+Courir
+
+[walk_around 8]
+Show the cursor
+Afficher le curseur

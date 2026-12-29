@@ -2,7 +2,7 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 29 small mods. Each can be switched off by itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 30 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
 
@@ -38,6 +38,14 @@ QoL and bugfix pack for SnowRunner: 29 small mods. Each can be switched off by i
 - **Save now:** a key that saves the game on the spot.
 - **Damage popups:** the damage number is coloured by how big it is, and 1 to 2 point hits don't show.
 - **Photo mode keeps its settings:** and has a wider zoom. Its reset button restores the game's.
+
+**On foot**
+
+![Getting out of a truck, walking around it and getting back in](images/walking.gif)
+
+- **Walk Around:** get out of the truck and walk around in first person. There is no character model. Trucks, buildings and rocks are solid,
+  steep slopes can't be climbed and deep water stops you. Stand by the cab of any truck you've unlocked to get in. The truck you left stays
+  where it is, with the handbrake on. You can't winch, repair or load cargo on foot.
 
 **Controller**
 
@@ -94,6 +102,9 @@ WINEDLLOVERRIDES="dinput8=n,b" %command%
 To update, copy the new `scripts` folder over the old one, also over SnowRunner QoL mods (the old name). Your settings, truck names and
 notes are kept.
 
+If you had Walk Around as a mod of its own, its settings are kept too. You can delete `scripts\walk_around.asi`, `scripts\walk_around.modinfo.json`
+and `scripts\walk_around.banner.png`: they aren't needed any more.
+
 `srloader.asi` is the same file in all my mods, so replace the one you have. The newest version is always on the
 [Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
 
@@ -137,6 +148,21 @@ for none.
 | Strap or unstrap trucks on a carrier | ' | none |
 | Flare beacon on or off | [ | none |
 
+**On foot**
+
+| What | Keyboard and mouse | Controller |
+|---|---|---|
+| Get out | Numpad 9 | D-pad left + left stick press |
+| Get in by a cab | Numpad 9 | Y |
+| Go back to the truck you left | Hold Numpad 9 | Hold Y |
+| Walk | The driving keys | Left stick |
+| Look around | Mouse | Right stick |
+| Sprint | Hold Ctrl | Left stick press, until you stand still |
+| Show the cursor | Hold Shift | none |
+
+On foot, the other controller buttons do nothing but open the map and the pause menu. On a PlayStation controller, D-pad left is the game's
+engine button, so getting out has no button at first. Choose one in MODS.
+
 On a controller, the crane uses every button, so leave it with B. Restoring it works while driving.
 
 In the shops on a controller, the left stick opens the search. In the trailer shop, the right stick opens the filters.
@@ -160,7 +186,6 @@ Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log
 ## My other mods
 
 - [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
-- [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
 - [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
 - [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): working wipers, and weather that changes by itself
 - [Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps): a minimap in the corner and a GPS on the dash

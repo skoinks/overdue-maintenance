@@ -1524,3 +1524,35 @@ Action {1} forward
 [controller_buttons 116]
 Action {1} back
 动作{1}（向后）
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+下车并用驾驶按键四处走动。小键盘9用于下车，站在任意已解锁卡车的驾驶室旁按下即可上车，按住则回到你离开的卡车。Ctrl冲刺，Shift显示光标。使用控制器时，左摇杆行走，右摇杆环顾四周。按键见下方。
+
+[walk_around 3]
+Get in: {1}
+上车：{1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+站在卡车驾驶室旁即可上车。按住此键可回到你离开的卡车。
+
+[walk_around 5]
+Get out and in
+下车和上车
+
+[walk_around 6]
+Get in when outside
+在车外时上车
+
+[walk_around 7]
+Sprint
+冲刺
+
+[walk_around 8]
+Show the cursor
+显示光标
