@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 Lenkradtaste {1}
 
+[core 59]
+Gearbox
+Getriebe
+
+[core 58]
+Weather
+Wetter
+
+[core 66]
+Graphics
+Grafik
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Anzeigen
+
+[core 68]
+Trucks
+Trucks
+
+[core 69]
+Map and menus
+Karte und Menüs
+
+[core 70]
+Other
+Sonstiges
+
 [core 28]
 type
 tippen
@@ -768,6 +800,38 @@ An diesem Portal parken noch {1} deiner Trucks. Auch mitnehmen?
 [gate_trucks 7]
 TRUCKS AT THE GATE
 TRUCKS AM PORTAL
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Steig aus dem Truck und lauf mit den Fahrtasten herum. Mit Numpad 9 steigst du aus und in jeden freigeschalteten Truck ein, wenn du an seinem Fahrerhaus stehst. Halte die Taste, um zum verlassenen Truck zurückzukehren. Mit Ctrl sprintest du, Shift zeigt den Mauszeiger. Am Controller läufst du mit dem linken Stick und siehst dich mit dem rechten um. Die Tasten stehen unten.
+
+[walk_around 3]
+Get in: {1}
+Einsteigen: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+Stell dich zum Einsteigen ans Fahrerhaus eines Trucks. Halte die Taste, um zu dem zurückzukehren, den du verlassen hast.
+
+[walk_around 5]
+Get out and in
+Aus- und einsteigen
+
+[walk_around 6]
+Get in when outside
+Von draußen einsteigen
+
+[walk_around 7]
+Sprint
+Sprinten
+
+[walk_around 8]
+Show the cursor
+Mauszeiger zeigen
 
 [addon_excludes 1]
 Excluded addons fix
@@ -1524,35 +1588,3 @@ Aktion {1} vor
 [controller_buttons 116]
 Action {1} back
 Aktion {1} zurück
-
-[walk_around 1]
-Walk Around
-Walk Around
-
-[walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-Steig aus dem Truck und lauf mit den Fahrtasten herum. Mit Numpad 9 steigst du aus und in jeden freigeschalteten Truck ein, wenn du an seinem Fahrerhaus stehst. Halte die Taste, um zum verlassenen Truck zurückzukehren. Mit Ctrl sprintest du, Shift zeigt den Mauszeiger. Am Controller läufst du mit dem linken Stick und siehst dich mit dem rechten um. Die Tasten stehen unten.
-
-[walk_around 3]
-Get in: {1}
-Einsteigen: {1}
-
-[walk_around 4]
-Stand by a truck's cab to get in. Hold the key to go back to the one you left.
-Stell dich zum Einsteigen ans Fahrerhaus eines Trucks. Halte die Taste, um zu dem zurückzukehren, den du verlassen hast.
-
-[walk_around 5]
-Get out and in
-Aus- und einsteigen
-
-[walk_around 6]
-Get in when outside
-Von draußen einsteigen
-
-[walk_around 7]
-Sprint
-Sprinten
-
-[walk_around 8]
-Show the cursor
-Mauszeiger zeigen

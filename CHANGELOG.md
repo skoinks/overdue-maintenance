@@ -3,7 +3,9 @@
 ## 1.28
 
 - New: Walk Around is part of the pack. Get out of the truck and walk, with Numpad 9. If you had it as a mod of its own, its settings are kept.
-- The newest loader (Sideloader 1.29).
+- Fixed: on 21:9 screens a new map note was beside the mouse, not under it.
+- MODS has a tab for each kind of mod instead of one long list, with each mod's keys under its options.
+- The newest loader (Sideloader 1.30).
 
 ## 1.27
 

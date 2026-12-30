@@ -117,6 +117,38 @@ No se puede usar {1}
 Wheel button {1}
 Botón {1} del volante
 
+[core 59]
+Gearbox
+Cambios
+
+[core 58]
+Weather
+Tiempo
+
+[core 66]
+Graphics
+Gráficos
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Indicadores
+
+[core 68]
+Trucks
+Camiones
+
+[core 69]
+Map and menus
+Mapa y menús
+
+[core 70]
+Other
+Otros
+
 [core 28]
 type
 escribir
@@ -768,6 +800,38 @@ Otros {1} de tus camiones están aparcados en este umbral. ¿Llevarlos también?
 [gate_trucks 7]
 TRUCKS AT THE GATE
 CAMIONES EN EL UMBRAL
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Baja del camión y camina con las teclas de conducir. El 9 del teclado numérico te hace bajar y subir a cualquier camión desbloqueado cuando estás junto a su cabina. Mantenlo para volver al camión que dejaste. Ctrl corre y Shift muestra el cursor. En el mando, el stick izquierdo camina y el derecho mira alrededor. Los botones están abajo.
+
+[walk_around 3]
+Get in: {1}
+Subir: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+Ponte junto a la cabina de un camión para subir. Mantén la tecla para volver al que dejaste.
+
+[walk_around 5]
+Get out and in
+Bajar y subir
+
+[walk_around 6]
+Get in when outside
+Subir estando fuera
+
+[walk_around 7]
+Sprint
+Correr
+
+[walk_around 8]
+Show the cursor
+Mostrar el cursor
 
 [addon_excludes 1]
 Excluded addons fix
@@ -1524,35 +1588,3 @@ Acción {1} adelante
 [controller_buttons 116]
 Action {1} back
 Acción {1} atrás
-
-[walk_around 1]
-Walk Around
-Walk Around
-
-[walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-Baja del camión y camina con las teclas de conducir. El 9 del teclado numérico te hace bajar y subir a cualquier camión desbloqueado cuando estás junto a su cabina. Mantenlo para volver al camión que dejaste. Ctrl corre y Shift muestra el cursor. En el mando, el stick izquierdo camina y el derecho mira alrededor. Los botones están abajo.
-
-[walk_around 3]
-Get in: {1}
-Subir: {1}
-
-[walk_around 4]
-Stand by a truck's cab to get in. Hold the key to go back to the one you left.
-Ponte junto a la cabina de un camión para subir. Mantén la tecla para volver al que dejaste.
-
-[walk_around 5]
-Get out and in
-Bajar y subir
-
-[walk_around 6]
-Get in when outside
-Subir estando fuera
-
-[walk_around 7]
-Sprint
-Correr
-
-[walk_around 8]
-Show the cursor
-Mostrar el cursor

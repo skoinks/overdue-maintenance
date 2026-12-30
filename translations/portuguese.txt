@@ -117,6 +117,38 @@ Não é possível usar {1}
 Wheel button {1}
 Botão {1} do volante
 
+[core 59]
+Gearbox
+Câmbio
+
+[core 58]
+Weather
+Clima
+
+[core 66]
+Graphics
+Gráficos
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Medidores
+
+[core 68]
+Trucks
+Veículos
+
+[core 69]
+Map and menus
+Mapa e menus
+
+[core 70]
+Other
+Outros
+
 [core 28]
 type
 digitar
@@ -768,6 +800,38 @@ Mais {1} ficam aqui porque os implementos não estão alinhados.
 [gate_trucks 7]
 TRUCKS AT THE GATE
 VEÍCULOS NO ACESSO
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Saia do veículo e ande com as teclas de dirigir. O 9 do teclado numérico faz você sair e entrar em qualquer veículo desbloqueado quando está ao lado da cabine. Segure para voltar ao veículo que você deixou. Ctrl corre e Shift mostra o cursor. No controle, o analógico esquerdo anda e o direito olha em volta. Os botões estão abaixo.
+
+[walk_around 3]
+Get in: {1}
+Entrar: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+Fique ao lado da cabine de um veículo para entrar. Segure a tecla para voltar ao que você deixou.
+
+[walk_around 5]
+Get out and in
+Sair e entrar
+
+[walk_around 6]
+Get in when outside
+Entrar quando estiver fora
+
+[walk_around 7]
+Sprint
+Correr
+
+[walk_around 8]
+Show the cursor
+Mostrar o cursor
 
 [addon_excludes 1]
 Excluded addons fix
@@ -1524,35 +1588,3 @@ Ação {1} para a frente
 [controller_buttons 116]
 Action {1} back
 Ação {1} para trás
-
-[walk_around 1]
-Walk Around
-Walk Around
-
-[walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-Saia do veículo e ande com as teclas de dirigir. O 9 do teclado numérico faz você sair e entrar em qualquer veículo desbloqueado quando está ao lado da cabine. Segure para voltar ao veículo que você deixou. Ctrl corre e Shift mostra o cursor. No controle, o analógico esquerdo anda e o direito olha em volta. Os botões estão abaixo.
-
-[walk_around 3]
-Get in: {1}
-Entrar: {1}
-
-[walk_around 4]
-Stand by a truck's cab to get in. Hold the key to go back to the one you left.
-Fique ao lado da cabine de um veículo para entrar. Segure a tecla para voltar ao que você deixou.
-
-[walk_around 5]
-Get out and in
-Sair e entrar
-
-[walk_around 6]
-Get in when outside
-Entrar quando estiver fora
-
-[walk_around 7]
-Sprint
-Correr
-
-[walk_around 8]
-Show the cursor
-Mostrar o cursor

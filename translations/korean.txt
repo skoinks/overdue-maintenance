@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 휠 버튼 {1}
 
+[core 59]
+Gearbox
+변속기
+
+[core 58]
+Weather
+날씨
+
+[core 66]
+Graphics
+그래픽
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+계기판
+
+[core 68]
+Trucks
+트럭
+
+[core 69]
+Map and menus
+지도 및 메뉴
+
+[core 70]
+Other
+기타
+
 [core 28]
 type
 입력
@@ -768,6 +800,38 @@ Another of your trucks is parked at this gate. Bring it too?
 [gate_trucks 7]
 TRUCKS AT THE GATE
 게이트의 트럭
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+트럭에서 내려 운전 키로 걸어 다닙니다. 숫자 패드 9로 내리고, 잠금 해제된 트럭의 운전석 옆에 서서 누르면 탑니다. 길게 누르면 내렸던 트럭으로 돌아갑니다. Ctrl은 달리기, Shift는 커서 표시입니다. 컨트롤러에서는 왼쪽 스틱으로 걷고 오른쪽 스틱으로 둘러봅니다. 버튼은 아래에 있습니다.
+
+[walk_around 3]
+Get in: {1}
+타기: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+타려면 트럭의 운전석 옆에 서세요. 키를 길게 누르면 내렸던 트럭으로 돌아갑니다.
+
+[walk_around 5]
+Get out and in
+내리기 및 타기
+
+[walk_around 6]
+Get in when outside
+밖에 있을 때 타기
+
+[walk_around 7]
+Sprint
+달리기
+
+[walk_around 8]
+Show the cursor
+커서 표시
 
 [addon_excludes 1]
 Excluded addons fix
@@ -1524,35 +1588,3 @@ Action {1} forward
 [controller_buttons 116]
 Action {1} back
 동작 {1} (뒤)
-
-[walk_around 1]
-Walk Around
-Walk Around
-
-[walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-트럭에서 내려 운전 키로 걸어 다닙니다. 숫자 패드 9로 내리고, 잠금 해제된 트럭의 운전석 옆에 서서 누르면 탑니다. 길게 누르면 내렸던 트럭으로 돌아갑니다. Ctrl은 달리기, Shift는 커서 표시입니다. 컨트롤러에서는 왼쪽 스틱으로 걷고 오른쪽 스틱으로 둘러봅니다. 버튼은 아래에 있습니다.
-
-[walk_around 3]
-Get in: {1}
-타기: {1}
-
-[walk_around 4]
-Stand by a truck's cab to get in. Hold the key to go back to the one you left.
-타려면 트럭의 운전석 옆에 서세요. 키를 길게 누르면 내렸던 트럭으로 돌아갑니다.
-
-[walk_around 5]
-Get out and in
-내리기 및 타기
-
-[walk_around 6]
-Get in when outside
-밖에 있을 때 타기
-
-[walk_around 7]
-Sprint
-달리기
-
-[walk_around 8]
-Show the cursor
-커서 표시
