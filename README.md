@@ -2,7 +2,7 @@
 
 ![Overdue Maintenance](images/banner.png)
 
-QoL and bugfix pack for SnowRunner: 30 small mods. Each can be switched off by itself in the game. Your game files are not changed.
+QoL and bugfix pack for SnowRunner: 31 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
 
@@ -37,6 +37,9 @@ QoL and bugfix pack for SnowRunner: 30 small mods. Each can be switched off by i
   trailers and cargo come too. Winches between them come off. Single player only.
 - **Save now:** a key that saves the game on the spot.
 - **Damage popups:** the damage number is coloured by how big it is, and 1 to 2 point hits don't show.
+- **Unchained Camera:** the mouse turns the driving camera smoothly and in every direction at once, in the cab and outside. The game's own
+  camera lags behind the mouse and turns one way at a time. Mouse speed can be set for the cab and outside. As an option, the cab view goes
+  back to straight ahead while you drive.
 - **Photo mode keeps its settings:** and has a wider zoom. Its reset button restores the game's.
 
 **On foot**
@@ -45,7 +48,8 @@ QoL and bugfix pack for SnowRunner: 30 small mods. Each can be switched off by i
 
 - **Walk Around:** get out of the truck and walk around in first person. There is no character model. Trucks, buildings and rocks are solid,
   steep slopes can't be climbed and deep water stops you. Stand by the cab of any truck you've unlocked to get in. The truck you left stays
-  where it is, with the handbrake on. You can't winch, repair or load cargo on foot.
+  where it is, with the handbrake on. You can jump, and set the field of view from 60 to 120 degrees. You can't winch, repair or load
+  cargo on foot. Buildings and rocks are only solid within about 10 m of a truck.
 
 **Controller**
 
@@ -108,7 +112,7 @@ and `scripts\walk_around.banner.png`: they aren't needed any more.
 `srloader.asi` is the same file in all my mods, so replace the one you have. The newest version is always on the
 [Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
 
-To uninstall, delete `scripts\srloader.asi`, `scripts\sr_winch_circle.asi` and `scripts\srmods`. If you use other Sideloader mods, switch these off in MODS instead.
+To uninstall, delete `scripts\srloader.asi`, `scripts\sr_winch_circle.asi`, `scripts\sr_walk_around.asi`, `scripts\sr_mouse.asi` and `scripts\srmods`. If you use other Sideloader mods, switch these off in MODS instead.
 
 ## Keys
 
@@ -157,6 +161,7 @@ for none.
 | Go back to the truck you left | Hold Numpad 9 | Hold Y |
 | Walk | The driving keys | Left stick |
 | Look around | Mouse | Right stick |
+| Jump | Space | A |
 | Sprint | Hold Ctrl | Left stick press, until you stand still |
 | Show the cursor | Hold Shift | none |
 
@@ -181,14 +186,16 @@ comment on mod.io with the better wording.
 - **The game's Mod Browser says it failed to install the mod:** it can't install this kind of mod. Unsubscribe on mod.io and install it by hand.
 - **A mod is missing:** the message at startup says why. After a game update, some may need an update too.
 
-Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log`.
+Report problems in Issues and attach `srloader.log` from `Documents\My Games\SnowRunner`, and `sr_mouse.log` if it's about the camera.
 
 ## My other mods
 
 - [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
 - [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
-- [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): working wipers, and weather that changes by itself
+- [Weather and Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): weather, wipers, smoke, mud and headlights
 - [Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps): a minimap in the corner and a GPS on the dash
+- [Paint Shop Overhaul](https://github.com/skoinks/paint-shop-overhaul): paint for addons, rims and trailers
+- [Seat and Mirror Adjustment](https://github.com/skoinks/seat-and-mirror-adjustment): move the driver's seat and turn the mirrors
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
 

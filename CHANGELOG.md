@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.29
+
+- **New: Unchained Camera.** The mouse turns the driving camera smoothly and in every direction at once, in the cab and outside. Mouse speed can be set for both. As an option, the cab view goes back to straight ahead while you drive.
+- **Walk Around:** you can jump, with Space or A on a controller. New option Field of view, 60 to 120 degrees.
+- Walk Around: the driver is no longer seen in the truck you left.
+- Walk Around: pushing the right stick up looks up. An option turns it over.
+- Walk Around: poles, rails and thin walls are solid too, and the "Get in" line is gone.
+- The newest loader (Sideloader 1.31).
+
 ## 1.28
 
 - New: Walk Around is part of the pack. Get out of the truck and walk, with Numpad 9. If you had it as a mod of its own, its settings are kept.

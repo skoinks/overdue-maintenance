@@ -173,6 +173,34 @@ fatto
 cancel
 annulla
 
+[core 74]
+Smoke
+Fumo
+
+[core 75]
+Picture
+Immagine
+
+[core 76]
+Truck effects
+Effetti sui camion
+
+[core 77]
+Windshield
+Parabrezza
+
+[core 78]
+Time
+Ora
+
+[core 79]
+Ground
+Terreno
+
+[core 80]
+Testing
+Test
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Se ne occupa Next Gen Gameplay finché il suo supporto è attivo.
@@ -240,6 +268,18 @@ Richiede «Pioggia e neve più fini» attivo.
 [core 54]
 Only used with Weather on As the map has it.
 Usato solo con «Meteo» su «Quello della mappa».
+
+[core 71]
+Needs Free mouse in the cab on.
+Richiede «Mouse libero in cabina» attivo.
+
+[core 72]
+Needs Free mouse outside on.
+Richiede «Mouse libero nella visuale esterna» attivo.
+
+[core 73]
+Needs Center the cab view on.
+Richiede «Centra la visuale in cabina» attivo.
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -806,12 +846,24 @@ Walk Around
 Walk Around
 
 [walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-Scendi dal camion e cammina con i tasti di guida. Il 9 del tastierino numerico ti fa scendere e salire su qualsiasi camion sbloccato quando sei accanto alla cabina. Tienilo premuto per tornare al camion che hai lasciato. Ctrl fa correre e Shift mostra il cursore. Sul controller lo stick sinistro cammina e il destro guarda intorno. I pulsanti sono qui sotto.
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints, Space jumps and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Scendi dal camion e cammina con i tasti di guida. Il 9 del tastierino numerico ti fa scendere e salire su qualsiasi camion sbloccato quando sei accanto alla cabina. Tienilo premuto per tornare al camion che hai lasciato. Ctrl fa correre, Space fa saltare e Shift mostra il cursore. Sul controller lo stick sinistro cammina e il destro guarda intorno. I pulsanti sono qui sotto.
 
-[walk_around 3]
-Get in: {1}
-Sali: {1}
+[walk_around 9]
+Field of view
+Campo visivo
+
+[walk_around 10]
+How wide the view is on foot, in degrees.
+L'ampiezza della visuale a piedi, in gradi.
+
+[walk_around 11]
+Invert up and down on a controller
+Inverti su e giù sul controller
+
+[walk_around 12]
+On foot, pushing the right stick up looks down. The game's own setting for this only counts in the truck.
+A piedi, spingendo lo stick destro in su si guarda in giù. L'impostazione del gioco per questo vale solo nel camion.
 
 [walk_around 4]
 Stand by a truck's cab to get in. Hold the key to go back to the one you left.
@@ -832,6 +884,78 @@ Corri
 [walk_around 8]
 Show the cursor
 Mostra il cursore
+
+[walk_around 13]
+Jump
+Salta
+
+[free_mouse 1]
+Unchained Camera
+Unchained Camera
+
+[free_mouse 2]
+The mouse turns the driving camera smoothly and in every direction. The game's mouse sensitivity counts too.
+Il mouse ruota la telecamera di guida in modo fluido e in ogni direzione. Conta anche la sensibilità del mouse del gioco.
+
+[free_mouse 3]
+Free mouse in the cab
+Mouse libero in cabina
+
+[free_mouse 4]
+The mouse turns the cab view in every direction at once and without delay. Off is the game's own.
+Il mouse ruota la visuale in cabina in tutte le direzioni insieme e senza ritardo. Disattivato: come nel gioco.
+
+[free_mouse 5]
+Mouse speed in the cab
+Velocità del mouse in cabina
+
+[free_mouse 6]
+How far the cab view turns for the same mouse movement.
+Quanto ruota la visuale in cabina a parità di movimento del mouse.
+
+[free_mouse 7]
+Free mouse outside
+Mouse libero nella visuale esterna
+
+[free_mouse 8]
+The mouse turns the outside view in every direction at once and without delay. Off is the game's own.
+Il mouse ruota la visuale esterna in tutte le direzioni insieme e senza ritardo. Disattivato: come nel gioco.
+
+[free_mouse 9]
+Mouse speed outside
+Velocità del mouse nella visuale esterna
+
+[free_mouse 10]
+How far the outside view turns for the same mouse movement.
+Quanto ruota la visuale esterna a parità di movimento del mouse.
+
+[free_mouse 11]
+Center the cab view
+Centra la visuale in cabina
+
+[free_mouse 12]
+The cab view goes back to straight ahead while you drive forward. Moving the mouse or the stick stops it.
+La visuale in cabina torna dritta davanti a te mentre guidi in avanti. Muovere il mouse o lo stick la ferma.
+
+[free_mouse 13]
+2 seconds
+2 secondi
+
+[free_mouse 14]
+3 seconds
+3 secondi
+
+[free_mouse 15]
+5 seconds
+5 secondi
+
+[free_mouse 16]
+Center after
+Centra dopo
+
+[free_mouse 17]
+How long the view stays where you left it.
+Per quanto tempo la visuale resta dove l'hai lasciata.
 
 [addon_excludes 1]
 Excluded addons fix

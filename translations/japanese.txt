@@ -173,6 +173,34 @@ done
 cancel
 キャンセル
 
+[core 74]
+Smoke
+煙
+
+[core 75]
+Picture
+画面
+
+[core 76]
+Truck effects
+トラックのエフェクト
+
+[core 77]
+Windshield
+フロントガラス
+
+[core 78]
+Time
+時間
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+テスト
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 対応がオンの間は、Next Gen Gameplayがこれを行います。
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 「天気」が「マップのまま」のときだけ使われます。
+
+[core 71]
+Needs Free mouse in the cab on.
+「車内視点のフリーマウス」をオンにする必要があります。
+
+[core 72]
+Needs Free mouse outside on.
+「車外視点のフリーマウス」をオンにする必要があります。
+
+[core 73]
+Needs Center the cab view on.
+「車内視点を正面に戻す」をオンにする必要があります。
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -806,12 +846,24 @@ Walk Around
 Walk Around
 
 [walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-トラックを降りて、運転用のキーで歩き回れます。テンキーの9で降り、アンロック済みのトラックのキャブの横に立って押すと乗れます。長押しすると、降りたトラックに戻ります。Ctrlでダッシュ、Shiftでカーソルを表示します。コントローラーでは左スティックで歩き、右スティックで見回します。ボタンは下にあります。
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints, Space jumps and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+トラックを降りて、運転用のキーで歩き回れます。テンキーの9で降り、アンロック済みのトラックのキャブの横に立って押すと乗れます。長押しすると、降りたトラックに戻ります。Ctrlでダッシュ、Spaceでジャンプ、Shiftでカーソルを表示します。コントローラーでは左スティックで歩き、右スティックで見回します。ボタンは下にあります。
 
-[walk_around 3]
-Get in: {1}
-乗る: {1}
+[walk_around 9]
+Field of view
+視野角
+
+[walk_around 10]
+How wide the view is on foot, in degrees.
+徒歩のときの視界の広さです（度）。
+
+[walk_around 11]
+Invert up and down on a controller
+コントローラーの上下を反転
+
+[walk_around 12]
+On foot, pushing the right stick up looks down. The game's own setting for this only counts in the truck.
+徒歩のとき、右スティックを上に倒すと下を向きます。ゲーム本体の反転設定はトラックの中だけで有効です。
 
 [walk_around 4]
 Stand by a truck's cab to get in. Hold the key to go back to the one you left.
@@ -832,6 +884,78 @@ Sprint
 [walk_around 8]
 Show the cursor
 カーソルを表示
+
+[walk_around 13]
+Jump
+ジャンプ
+
+[free_mouse 1]
+Unchained Camera
+Unchained Camera
+
+[free_mouse 2]
+The mouse turns the driving camera smoothly and in every direction. The game's mouse sensitivity counts too.
+運転中のカメラを、マウスで全方向になめらかに動かせます。ゲーム本体のマウス感度も影響します。
+
+[free_mouse 3]
+Free mouse in the cab
+車内視点のフリーマウス
+
+[free_mouse 4]
+The mouse turns the cab view in every direction at once and without delay. Off is the game's own.
+車内視点が、マウスの動きに合わせて全方向に遅れなく動きます。オフの場合はゲーム本来の動きです。
+
+[free_mouse 5]
+Mouse speed in the cab
+車内視点のマウス速度
+
+[free_mouse 6]
+How far the cab view turns for the same mouse movement.
+同じマウスの動きで車内視点がどれだけ動くかを決めます。
+
+[free_mouse 7]
+Free mouse outside
+車外視点のフリーマウス
+
+[free_mouse 8]
+The mouse turns the outside view in every direction at once and without delay. Off is the game's own.
+車外視点が、マウスの動きに合わせて全方向に遅れなく動きます。オフの場合はゲーム本来の動きです。
+
+[free_mouse 9]
+Mouse speed outside
+車外視点のマウス速度
+
+[free_mouse 10]
+How far the outside view turns for the same mouse movement.
+同じマウスの動きで車外視点がどれだけ動くかを決めます。
+
+[free_mouse 11]
+Center the cab view
+車内視点を正面に戻す
+
+[free_mouse 12]
+The cab view goes back to straight ahead while you drive forward. Moving the mouse or the stick stops it.
+前進中に車内視点が正面に戻ります。マウスかスティックを動かすと止まります。
+
+[free_mouse 13]
+2 seconds
+2秒
+
+[free_mouse 14]
+3 seconds
+3秒
+
+[free_mouse 15]
+5 seconds
+5秒
+
+[free_mouse 16]
+Center after
+正面に戻るまでの時間
+
+[free_mouse 17]
+How long the view stays where you left it.
+動かした視点がそのまま保たれる時間です。
 
 [addon_excludes 1]
 Excluded addons fix

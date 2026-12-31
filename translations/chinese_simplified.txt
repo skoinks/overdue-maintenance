@@ -173,6 +173,34 @@ done
 cancel
 取消
 
+[core 74]
+Smoke
+烟雾
+
+[core 75]
+Picture
+画面
+
+[core 76]
+Truck effects
+卡车效果
+
+[core 77]
+Windshield
+挡风玻璃
+
+[core 78]
+Time
+时间
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+测试
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 支持开启时，由Next Gen Gameplay负责此功能。
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 仅在“天气”设为“按地图原样”时使用。
+
+[core 71]
+Needs Free mouse in the cab on.
+需要开启“驾驶室内自由鼠标”。
+
+[core 72]
+Needs Free mouse outside on.
+需要开启“车外自由鼠标”。
+
+[core 73]
+Needs Center the cab view on.
+需要开启“驾驶室视角回正”。
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -806,12 +846,24 @@ Walk Around
 Walk Around
 
 [walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-下车并用驾驶按键四处走动。小键盘9用于下车，站在任意已解锁卡车的驾驶室旁按下即可上车，按住则回到你离开的卡车。Ctrl冲刺，Shift显示光标。使用控制器时，左摇杆行走，右摇杆环顾四周。按键见下方。
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints, Space jumps and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+下车并用驾驶按键四处走动。小键盘9用于下车，站在任意已解锁卡车的驾驶室旁按下即可上车，按住则回到你离开的卡车。Ctrl冲刺，Space跳跃，Shift显示光标。使用控制器时，左摇杆行走，右摇杆环顾四周。按键见下方。
 
-[walk_around 3]
-Get in: {1}
-上车：{1}
+[walk_around 9]
+Field of view
+视野
+
+[walk_around 10]
+How wide the view is on foot, in degrees.
+步行时视野的宽度，以度为单位。
+
+[walk_around 11]
+Invert up and down on a controller
+反转控制器的上下方向
+
+[walk_around 12]
+On foot, pushing the right stick up looks down. The game's own setting for this only counts in the truck.
+步行时，向上推右摇杆会向下看。游戏自带的反转设置只在卡车中有效。
 
 [walk_around 4]
 Stand by a truck's cab to get in. Hold the key to go back to the one you left.
@@ -832,6 +884,78 @@ Sprint
 [walk_around 8]
 Show the cursor
 显示光标
+
+[walk_around 13]
+Jump
+跳跃
+
+[free_mouse 1]
+Unchained Camera
+Unchained Camera
+
+[free_mouse 2]
+The mouse turns the driving camera smoothly and in every direction. The game's mouse sensitivity counts too.
+用鼠标向任意方向平滑转动驾驶镜头。游戏自带的鼠标灵敏度同样有效。
+
+[free_mouse 3]
+Free mouse in the cab
+驾驶室内自由鼠标
+
+[free_mouse 4]
+The mouse turns the cab view in every direction at once and without delay. Off is the game's own.
+驾驶室内视角随鼠标向任意方向转动，没有延迟。关闭则为游戏原有的方式。
+
+[free_mouse 5]
+Mouse speed in the cab
+驾驶室内鼠标速度
+
+[free_mouse 6]
+How far the cab view turns for the same mouse movement.
+鼠标移动同样距离时，驾驶室内视角转动的幅度。
+
+[free_mouse 7]
+Free mouse outside
+车外自由鼠标
+
+[free_mouse 8]
+The mouse turns the outside view in every direction at once and without delay. Off is the game's own.
+车外视角随鼠标向任意方向转动，没有延迟。关闭则为游戏原有的方式。
+
+[free_mouse 9]
+Mouse speed outside
+车外鼠标速度
+
+[free_mouse 10]
+How far the outside view turns for the same mouse movement.
+鼠标移动同样距离时，车外视角转动的幅度。
+
+[free_mouse 11]
+Center the cab view
+驾驶室视角回正
+
+[free_mouse 12]
+The cab view goes back to straight ahead while you drive forward. Moving the mouse or the stick stops it.
+向前行驶时，驾驶室内视角会转回正前方。移动鼠标或摇杆即可中止。
+
+[free_mouse 13]
+2 seconds
+2秒
+
+[free_mouse 14]
+3 seconds
+3秒
+
+[free_mouse 15]
+5 seconds
+5秒
+
+[free_mouse 16]
+Center after
+回正等待时间
+
+[free_mouse 17]
+How long the view stays where you left it.
+视角在你转到的位置停留多久。
 
 [addon_excludes 1]
 Excluded addons fix

@@ -173,6 +173,34 @@ hotovo
 cancel
 zrušit
 
+[core 74]
+Smoke
+Kouř
+
+[core 75]
+Picture
+Obraz
+
+[core 76]
+Truck effects
+Efekty na autech
+
+[core 77]
+Windshield
+Čelní sklo
+
+[core 78]
+Time
+Čas
+
+[core 79]
+Ground
+Terén
+
+[core 80]
+Testing
+Testování
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
@@ -240,6 +268,18 @@ Vyžaduje volbu „Jemnější déšť a sníh“.
 [core 54]
 Only used with Weather on As the map has it.
 Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
+
+[core 71]
+Needs Free mouse in the cab on.
+Vyžaduje volbu „Volná myš v kabině“.
+
+[core 72]
+Needs Free mouse outside on.
+Vyžaduje volbu „Volná myš venku“.
+
+[core 73]
+Needs Center the cab view on.
+Vyžaduje volbu „Vystředit pohled z kabiny“.
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -806,12 +846,24 @@ Walk Around
 Walk Around
 
 [walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-Vystup z auta a choď klávesami pro jízdu. Numpad 9 slouží k vystoupení a u kabiny k nastoupení do kteréhokoli odemčeného auta. Podržením se vrátíš do předchozího auta. Ctrl je sprint a Shift zobrazí kurzor. Na ovladači se levou páčkou chodí a pravou rozhlíží. Tlačítka jsou níže.
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints, Space jumps and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Vystup z auta a choď klávesami pro jízdu. Numpad 9 slouží k vystoupení a u kabiny k nastoupení do kteréhokoli odemčeného auta. Podržením se vrátíš do předchozího auta. Ctrl je sprint, Space skok a Shift zobrazí kurzor. Na ovladači se levou páčkou chodí a pravou rozhlíží. Tlačítka jsou níže.
 
-[walk_around 3]
-Get in: {1}
-Nastoupit: {1}
+[walk_around 9]
+Field of view
+Zorné pole
+
+[walk_around 10]
+How wide the view is on foot, in degrees.
+Šířka pohledu při chůzi, ve stupních.
+
+[walk_around 11]
+Invert up and down on a controller
+Obrátit nahoru a dolů na ovladači
+
+[walk_around 12]
+On foot, pushing the right stick up looks down. The game's own setting for this only counts in the truck.
+Při chůzi se vychýlením pravé páčky nahoru díváš dolů. Nastavení samotné hry pro to platí jen v autě.
 
 [walk_around 4]
 Stand by a truck's cab to get in. Hold the key to go back to the one you left.
@@ -832,6 +884,78 @@ Sprint
 [walk_around 8]
 Show the cursor
 Zobrazit kurzor
+
+[walk_around 13]
+Jump
+Skok
+
+[free_mouse 1]
+Unchained Camera
+Unchained Camera
+
+[free_mouse 2]
+The mouse turns the driving camera smoothly and in every direction. The game's mouse sensitivity counts too.
+Myš otáčí kameru při jízdě plynule a do všech směrů. Počítá se i citlivost myši nastavená ve hře.
+
+[free_mouse 3]
+Free mouse in the cab
+Volná myš v kabině
+
+[free_mouse 4]
+The mouse turns the cab view in every direction at once and without delay. Off is the game's own.
+Myš otáčí pohled z kabiny do všech směrů najednou a bez zpoždění. Vypnuto: jako ve hře.
+
+[free_mouse 5]
+Mouse speed in the cab
+Rychlost myši v kabině
+
+[free_mouse 6]
+How far the cab view turns for the same mouse movement.
+Jak moc se pohled z kabiny otočí při stejném pohybu myši.
+
+[free_mouse 7]
+Free mouse outside
+Volná myš venku
+
+[free_mouse 8]
+The mouse turns the outside view in every direction at once and without delay. Off is the game's own.
+Myš otáčí vnější pohled do všech směrů najednou a bez zpoždění. Vypnuto: jako ve hře.
+
+[free_mouse 9]
+Mouse speed outside
+Rychlost myši venku
+
+[free_mouse 10]
+How far the outside view turns for the same mouse movement.
+Jak moc se vnější pohled otočí při stejném pohybu myši.
+
+[free_mouse 11]
+Center the cab view
+Vystředit pohled z kabiny
+
+[free_mouse 12]
+The cab view goes back to straight ahead while you drive forward. Moving the mouse or the stick stops it.
+Při jízdě dopředu se pohled z kabiny vrací rovně před auto. Pohyb myší nebo páčkou to zastaví.
+
+[free_mouse 13]
+2 seconds
+2 sekundy
+
+[free_mouse 14]
+3 seconds
+3 sekundy
+
+[free_mouse 15]
+5 seconds
+5 sekund
+
+[free_mouse 16]
+Center after
+Čas do vystředění
+
+[free_mouse 17]
+How long the view stays where you left it.
+Jak dlouho pohled zůstane tam, kam ho natočíš.
 
 [addon_excludes 1]
 Excluded addons fix

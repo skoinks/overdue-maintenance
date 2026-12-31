@@ -173,6 +173,34 @@ terminé
 cancel
 annuler
 
+[core 74]
+Smoke
+Fumée
+
+[core 75]
+Picture
+Image
+
+[core 76]
+Truck effects
+Effets sur les camions
+
+[core 77]
+Windshield
+Pare-brise
+
+[core 78]
+Time
+Heure
+
+[core 79]
+Ground
+Sol
+
+[core 80]
+Testing
+Tests
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 Ne sert que si « Météo » est sur « Celle de la carte ».
+
+[core 71]
+Needs Free mouse in the cab on.
+« Souris libre en cabine » doit être activé.
+
+[core 72]
+Needs Free mouse outside on.
+« Souris libre en vue extérieure » doit être activé.
+
+[core 73]
+Needs Center the cab view on.
+« Recentrer la vue en cabine » doit être activé.
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -806,12 +846,24 @@ Walk Around
 Walk Around
 
 [walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-Descendez du camion et marchez avec les touches de conduite. Numpad 9 vous fait descendre, et monter dans tout camion débloqué quand vous êtes près de sa cabine. Maintenez la touche pour revenir au camion que vous avez quitté. Ctrl fait courir et Shift affiche le curseur. À la manette, le stick gauche fait marcher et le stick droit regarde autour. Les boutons sont ci-dessous.
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints, Space jumps and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Descendez du camion et marchez avec les touches de conduite. Numpad 9 vous fait descendre, et monter dans tout camion débloqué quand vous êtes près de sa cabine. Maintenez la touche pour revenir au camion que vous avez quitté. Ctrl fait courir, Space fait sauter et Shift affiche le curseur. À la manette, le stick gauche fait marcher et le stick droit regarde autour. Les boutons sont ci-dessous.
 
-[walk_around 3]
-Get in: {1}
-Monter : {1}
+[walk_around 9]
+Field of view
+Champ de vision
+
+[walk_around 10]
+How wide the view is on foot, in degrees.
+La largeur de la vue à pied, en degrés.
+
+[walk_around 11]
+Invert up and down on a controller
+Inverser le haut et le bas à la manette
+
+[walk_around 12]
+On foot, pushing the right stick up looks down. The game's own setting for this only counts in the truck.
+À pied, pousser le stick droit vers le haut fait regarder vers le bas. Le réglage du jeu pour cela ne compte que dans le camion.
 
 [walk_around 4]
 Stand by a truck's cab to get in. Hold the key to go back to the one you left.
@@ -832,6 +884,78 @@ Courir
 [walk_around 8]
 Show the cursor
 Afficher le curseur
+
+[walk_around 13]
+Jump
+Sauter
+
+[free_mouse 1]
+Unchained Camera
+Unchained Camera
+
+[free_mouse 2]
+The mouse turns the driving camera smoothly and in every direction. The game's mouse sensitivity counts too.
+La souris tourne la caméra de conduite en douceur et dans toutes les directions. La sensibilité de la souris du jeu compte aussi.
+
+[free_mouse 3]
+Free mouse in the cab
+Souris libre en cabine
+
+[free_mouse 4]
+The mouse turns the cab view in every direction at once and without delay. Off is the game's own.
+La souris tourne la vue en cabine dans toutes les directions à la fois et sans délai. Désactivé : comme dans le jeu.
+
+[free_mouse 5]
+Mouse speed in the cab
+Vitesse de la souris en cabine
+
+[free_mouse 6]
+How far the cab view turns for the same mouse movement.
+De combien la vue en cabine tourne pour un même mouvement de souris.
+
+[free_mouse 7]
+Free mouse outside
+Souris libre en vue extérieure
+
+[free_mouse 8]
+The mouse turns the outside view in every direction at once and without delay. Off is the game's own.
+La souris tourne la vue extérieure dans toutes les directions à la fois et sans délai. Désactivé : comme dans le jeu.
+
+[free_mouse 9]
+Mouse speed outside
+Vitesse de la souris en vue extérieure
+
+[free_mouse 10]
+How far the outside view turns for the same mouse movement.
+De combien la vue extérieure tourne pour un même mouvement de souris.
+
+[free_mouse 11]
+Center the cab view
+Recentrer la vue en cabine
+
+[free_mouse 12]
+The cab view goes back to straight ahead while you drive forward. Moving the mouse or the stick stops it.
+La vue en cabine revient droit devant quand vous roulez en marche avant. Bouger la souris ou le stick l'interrompt.
+
+[free_mouse 13]
+2 seconds
+2 secondes
+
+[free_mouse 14]
+3 seconds
+3 secondes
+
+[free_mouse 15]
+5 seconds
+5 secondes
+
+[free_mouse 16]
+Center after
+Recentrer après
+
+[free_mouse 17]
+How long the view stays where you left it.
+Combien de temps la vue reste là où vous l'avez laissée.
 
 [addon_excludes 1]
 Excluded addons fix

@@ -173,6 +173,34 @@ done
 cancel
 취소
 
+[core 74]
+Smoke
+연기
+
+[core 75]
+Picture
+화면
+
+[core 76]
+Truck effects
+트럭 효과
+
+[core 77]
+Windshield
+앞유리
+
+[core 78]
+Time
+시간
+
+[core 79]
+Ground
+땅
+
+[core 80]
+Testing
+테스트
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 '날씨'가 '맵 그대로'일 때만 사용됩니다.
+
+[core 71]
+Needs Free mouse in the cab on.
+'운전석 시점 자유 마우스'를 켜야 합니다.
+
+[core 72]
+Needs Free mouse outside on.
+'외부 시점 자유 마우스'를 켜야 합니다.
+
+[core 73]
+Needs Center the cab view on.
+'운전석 시점 정면 복귀'를 켜야 합니다.
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -806,12 +846,24 @@ Walk Around
 Walk Around
 
 [walk_around 2]
-Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
-트럭에서 내려 운전 키로 걸어 다닙니다. 숫자 패드 9로 내리고, 잠금 해제된 트럭의 운전석 옆에 서서 누르면 탑니다. 길게 누르면 내렸던 트럭으로 돌아갑니다. Ctrl은 달리기, Shift는 커서 표시입니다. 컨트롤러에서는 왼쪽 스틱으로 걷고 오른쪽 스틱으로 둘러봅니다. 버튼은 아래에 있습니다.
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints, Space jumps and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+트럭에서 내려 운전 키로 걸어 다닙니다. 숫자 패드 9로 내리고, 잠금 해제된 트럭의 운전석 옆에 서서 누르면 탑니다. 길게 누르면 내렸던 트럭으로 돌아갑니다. Ctrl은 달리기, Space는 점프, Shift는 커서 표시입니다. 컨트롤러에서는 왼쪽 스틱으로 걷고 오른쪽 스틱으로 둘러봅니다. 버튼은 아래에 있습니다.
 
-[walk_around 3]
-Get in: {1}
-타기: {1}
+[walk_around 9]
+Field of view
+시야각
+
+[walk_around 10]
+How wide the view is on foot, in degrees.
+걸어 다닐 때 시야의 너비입니다(도).
+
+[walk_around 11]
+Invert up and down on a controller
+컨트롤러 위아래 반전
+
+[walk_around 12]
+On foot, pushing the right stick up looks down. The game's own setting for this only counts in the truck.
+걸어 다닐 때 오른쪽 스틱을 위로 밀면 아래를 봅니다. 게임 자체의 반전 설정은 트럭에서만 적용됩니다.
 
 [walk_around 4]
 Stand by a truck's cab to get in. Hold the key to go back to the one you left.
@@ -832,6 +884,78 @@ Sprint
 [walk_around 8]
 Show the cursor
 커서 표시
+
+[walk_around 13]
+Jump
+점프
+
+[free_mouse 1]
+Unchained Camera
+Unchained Camera
+
+[free_mouse 2]
+The mouse turns the driving camera smoothly and in every direction. The game's mouse sensitivity counts too.
+마우스로 주행 카메라를 모든 방향으로 부드럽게 돌립니다. 게임의 마우스 감도도 함께 적용됩니다.
+
+[free_mouse 3]
+Free mouse in the cab
+운전석 시점 자유 마우스
+
+[free_mouse 4]
+The mouse turns the cab view in every direction at once and without delay. Off is the game's own.
+운전석 시점이 마우스를 따라 모든 방향으로 지연 없이 움직입니다. 끄면 게임의 원래 방식대로 움직입니다.
+
+[free_mouse 5]
+Mouse speed in the cab
+운전석 시점 마우스 속도
+
+[free_mouse 6]
+How far the cab view turns for the same mouse movement.
+마우스를 같은 만큼 움직일 때 운전석 시점이 얼마나 돌아가는지 정합니다.
+
+[free_mouse 7]
+Free mouse outside
+외부 시점 자유 마우스
+
+[free_mouse 8]
+The mouse turns the outside view in every direction at once and without delay. Off is the game's own.
+외부 시점이 마우스를 따라 모든 방향으로 지연 없이 움직입니다. 끄면 게임의 원래 방식대로 움직입니다.
+
+[free_mouse 9]
+Mouse speed outside
+외부 시점 마우스 속도
+
+[free_mouse 10]
+How far the outside view turns for the same mouse movement.
+마우스를 같은 만큼 움직일 때 외부 시점이 얼마나 돌아가는지 정합니다.
+
+[free_mouse 11]
+Center the cab view
+운전석 시점 정면 복귀
+
+[free_mouse 12]
+The cab view goes back to straight ahead while you drive forward. Moving the mouse or the stick stops it.
+앞으로 주행하는 동안 운전석 시점이 정면으로 돌아옵니다. 마우스나 스틱을 움직이면 멈춥니다.
+
+[free_mouse 13]
+2 seconds
+2초
+
+[free_mouse 14]
+3 seconds
+3초
+
+[free_mouse 15]
+5 seconds
+5초
+
+[free_mouse 16]
+Center after
+정면 복귀 대기 시간
+
+[free_mouse 17]
+How long the view stays where you left it.
+돌려 놓은 시점이 그대로 유지되는 시간입니다.
 
 [addon_excludes 1]
 Excluded addons fix
