@@ -2,6 +2,8 @@
 
 ![Overdue Maintenance](images/banner.png)
 
+**Discord: [Skoinks's Tech Emporium](https://discord.gg/5sax6hjRY)**
+
 QoL and bugfix pack for SnowRunner: 31 small mods. Each can be switched off by itself in the game. Your game files are not changed.
 
 ## Mods in the pack
